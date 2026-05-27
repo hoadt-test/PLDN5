@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kho Câu hỏi — PM hỗ trợ pháp lý doanh nghiệp</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/design-system.css"><link rel="stylesheet" href="../css/layout.css"><link rel="stylesheet" href="../css/components.css">
+  <script src="../js/shell.js" defer></script><script src="../js/app.js" defer></script>
+  <meta name="description" content="Kho câu hỏi tư vấn nhanh">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Bỏ qua đến nội dung chính</a>
+<div class="viewport-warning"><span class="icon">🖥️</span><div class="message">Yêu cầu ≥ 1024px</div></div>
+<div class="app-shell">
+  <aside class="sidebar" data-shell></aside><header class="topbar" data-shell></header>
+  <main class="content" id="main-content">
+    <nav class="breadcrumb" aria-label="Breadcrumb"><a href="../dashboard.html">Trang chủ</a><span class="separator">›</span><a href="#">Quản lý tư vấn</a><span class="separator">›</span><span class="current">Kho câu hỏi thường gặp</span></nav>
+    <div class="page-header"><h1 class="page-title">Kho câu hỏi thường gặp</h1><div class="page-actions"><button class="btn btn-secondary btn-sm">Nhập Excel</button><button class="btn btn-primary">+ Thêm mới</button></div></div>
+    <!-- 2 Tabs: Kho Q&A + Phiên tư vấn (§MH-13.1 + 13.3) -->
+    <div class="tabs">
+      <div class="tab active">Kho câu hỏi <span class="count">248</span></div>
+      <div class="tab">Phiên tư vấn <span class="count" style="background:var(--color-danger);color:#fff;padding:1px 6px;border-radius:10px">5</span></div>
+    </div>
+    <div class="filter-bar">
+      <div class="filter-group" style="flex:1"><label>Tìm kiếm</label><input type="text" class="form-control search" placeholder="Câu hỏi, câu trả lời, từ khóa..."></div>
+      <div class="filter-group"><label>Lĩnh vực</label><select class="form-control"><option>Tất cả</option><option>Lao động</option><option>Đất đai</option></select></div>
+      <div class="filter-group"><label>Nguồn</label><select class="form-control"><option>Tất cả</option><option>Tự động</option><option>Thủ công</option><option>Nhập</option></select></div>
+      <div class="filter-group" style="align-self:flex-end"><button class="btn btn-primary btn-sm">Tìm kiếm</button></div>
+      <div class="filter-group" style="align-self:flex-end"><button class="btn btn-ghost btn-sm">↻ Xóa bộ lọc</button></div>
+    </div>
+    <div class="card">
+      <div class="data-table-wrapper">
+        <table class="data-table">
+          <thead><tr><th>Mã</th><th style="min-width:200px">Câu hỏi</th><th style="min-width:180px">Câu trả lời</th><th>Lĩnh vực</th><th>Từ khóa</th><th>Nguồn</th><th>Trạng thái</th><th style="text-align:center">Hiệu lực</th><th style="text-align:center">Điểm</th><th>Hành động</th></tr></thead>
+          <tbody>
+            <tr><td style="font-weight:500;font-size:12px">QA-20260115-042</td><td style="font-size:12px">Quyền lợi BHTNLĐ khi xảy ra TNLĐ tại nơi làm việc?</td><td style="font-size:12px">Theo Luật ATVSLĐ 2015, NLĐ bị TNLĐ được hưởng...</td><td>Lao động</td><td><span style="font-size:10px;padding:1px 4px;background:#E5E7EB;border-radius:3px;margin-right:2px">BHTNLĐ</span><span style="font-size:10px;padding:1px 4px;background:#E5E7EB;border-radius:3px">TNLĐ</span></td><td><span class="badge" style="background:#DBEAFE;color:#1D4ED8;font-size:10px">Tự động</span></td><td><span class="badge badge-success" style="font-size:10px">Đã duyệt</span></td><td style="text-align:center"><label style="position:relative;display:inline-block;width:32px;height:18px"><input type="checkbox" checked style="opacity:0;width:0"><span style="position:absolute;cursor:pointer;top:0;left:0;right:0;bottom:0;background:#22C55E;border-radius:9px"></span></label></td><td style="text-align:center">4.8</td><td class="cell-actions"><a href="#" class="action-btn">Xem</a><button class="action-btn">Sửa</button></td></tr>
+            <tr><td style="font-weight:500;font-size:12px">QA-20260201-018</td><td style="font-size:12px">Thủ tục khai báo TNLĐ cho cơ quan quản lý?</td><td style="font-size:12px">DN phải khai báo TNLĐ trong vòng 24h...</td><td>Lao động</td><td><span style="font-size:10px;padding:1px 4px;background:#E5E7EB;border-radius:3px">khai báo</span></td><td><span class="badge" style="background:#FEF3C7;color:#D97706;font-size:10px">Thủ công</span></td><td><span class="badge" style="background:#FEF3C7;color:#D97706;font-size:10px">Chờ duyệt</span></td><td style="text-align:center"><label style="position:relative;display:inline-block;width:32px;height:18px"><input type="checkbox" style="opacity:0;width:0"><span style="position:absolute;cursor:pointer;top:0;left:0;right:0;bottom:0;background:#D1D5DB;border-radius:9px"></span></label></td><td style="text-align:center">—</td><td class="cell-actions"><a href="#" class="action-btn">Xem</a><button class="action-btn">Sửa</button></td></tr>
+            <tr><td style="font-weight:500;font-size:12px">QA-20260301-005</td><td style="font-size:12px">Thuế đất phi nông nghiệp khi chuyển mục đích SDĐ?</td><td style="font-size:12px">Theo Luật Thuế sử dụng đất phi NN 2010...</td><td>Đất đai</td><td><span style="font-size:10px;padding:1px 4px;background:#E5E7EB;border-radius:3px">thuế đất</span><span style="font-size:10px;padding:1px 4px;background:#E5E7EB;border-radius:3px">chuyển MDĐ</span><span style="font-size:10px;padding:1px 4px;background:#E5E7EB;border-radius:3px">+1</span></td><td><span class="badge" style="background:#F3E8FF;color:#7C3AED;font-size:10px">Nhập</span></td><td><span class="badge badge-success" style="font-size:10px">Đã duyệt</span></td><td style="text-align:center"><label style="position:relative;display:inline-block;width:32px;height:18px"><input type="checkbox" checked style="opacity:0;width:0"><span style="position:absolute;cursor:pointer;top:0;left:0;right:0;bottom:0;background:#22C55E;border-radius:9px"></span></label></td><td style="text-align:center">4.5</td><td class="cell-actions"><a href="#" class="action-btn">Xem</a><button class="action-btn">Sửa</button></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div style="padding:0 24px"><div class="pagination"><div class="pagination-info">Hiển thị 1-20 / 248 bản ghi</div>
+          <div class="pagination-size"><label>Hiển thị</label><select class="form-control" style="width:auto;display:inline-block;padding:2px 8px;height:28px;font-size:12px"><option>10</option><option selected>20</option><option>50</option><option>100</option></select><span>/ trang</span></div><div class="pagination-pages"><button class="page-btn" disabled>‹</button><button class="page-btn active">1</button><button class="page-btn">2</button><button class="page-btn">...</button><button class="page-btn">13</button><button class="page-btn">›</button></div></div></div>
+    </div>
+  </main>
+</div>
+</body></html>

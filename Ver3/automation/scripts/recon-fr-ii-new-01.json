@@ -1,0 +1,757 @@
+{
+  "generatedAt": "2026-04-19T07:35:08.031Z",
+  "sections": [
+    {
+      "label": "after-login",
+      "url": "http://103.172.236.130:3000/dashboard",
+      "title": "Hệ thống Hỗ trợ Pháp lý Doanh nghiệp",
+      "h1": "",
+      "breadcrumb": "Trang chủ\n/\nTổng quan",
+      "tabs": [],
+      "buttons": [
+        {
+          "text": "Tổng quan",
+          "cls": "nav-item active",
+          "disabled": false,
+          "ariaLabel": null
+        },
+        {
+          "text": "Quản lý hỏi đáp pháp lý",
+          "cls": "nav-item",
+          "disabled": false,
+          "ariaLabel": null
+        },
+        {
+          "text": "Quản lý đào tạo, tập huấn\n▶",
+          "cls": "nav-item",
+          "disabled": false,
+          "ariaLabel": null
+        },
+        {
+          "text": "Chương trình đào tạo",
+          "cls": "nav-subitem",
+          "disabled": false,
+          "ariaLabel": null
+        },
+        {
+          "text": "Khóa học",
+          "cls": "nav-subitem",
+          "disabled": false,
+          "ariaLabel": null
+        },
+        {
+          "text": "Ngân hàng câu hỏi",
+          "cls": "nav-subitem",
+          "disabled": false,
+          "ariaLabel": null
+        },
+        {
+          "text": "Giảng viên",
+          "cls": "nav-subitem",
+          "disabled": false,
+          "ariaLabel": null
+        },
+        {
+          "text": "Quản lý chuyên gia / tư vấn viên",
+          "cls": "nav-item",
+          "disabled": false,
+          "ariaLabel": null
+        },
+        {
+          "text": "Quản lý vụ việc hỗ trợ pháp lý",
+          "cls": "nav-item",
+          "disabled": false,
+          "ariaLabel": null
+        },
+        {
+          "text": "Quản lý chi trả chi phí",
+          "cls": "nav-item",
+          "disabled": false,
+          "ariaLabel": null
+        },
+        {
+          "text": "Quản lý doanh nghiệp được hỗ trợ",
+          "cls": "nav-item",
+          "disabled": false,
+          "ariaLabel": null
+        },
+        {
+          "text": "Đánh giá hiệu quả hỗ trợ pháp lý",
+          "cls": "nav-item",
+          "disabled": false,
+          "ariaLabel": null
+        },
+        {
+          "text": "Quản lý thư viện biểu mẫu",
+          "cls": "nav-item",
+          "disabled": false,
+          "ariaLabel": null
+        },
+        {
+          "text": "Quản lý tư vấn\n▶",
+          "cls": "nav-item",
+          "disabled": false,
+          "ariaLabel": null
+        },
+        {
+          "text": "Tư vấn chuyên sâu",
+          "cls": "nav-subitem",
+          "disabled": false,
+          "ariaLabel": null
+        },
+        {
+          "text": "Tư vấn nhanh",
+          "cls": "nav-subitem",
+          "disabled": false,
+          "ariaLabel": null
+        },
+        {
+          "text": "Hợp đồng tư vấn",
+          "cls": "nav-subitem",
+          "disabled": false,
+          "ariaLabel": null
+        },
+        {
+          "text": "Quản lý chương trình hỗ trợ pháp lý doanh nghiệp",
+          "cls": "nav-item",
+          "disabled": false,
+          "ariaLabel": null
+        },
+        {
+          "text": "Báo cáo thống kê",
+          "cls": "nav-item",
+          "disabled": false,
+          "ariaLabel": null
+        },
+        {
+          "text": "Quản trị hệ thống\n▶",
+          "cls": "nav-item",
+          "disabled": false,
+          "ariaLabel": null
+        },
+        {
+          "text": "Danh mục dùng chung",
+          "cls": "nav-subitem",
+          "disabled": false,
+          "ariaLabel": null
+        },
+        {
+          "text": "Cấu hình SLA",
+          "cls": "nav-subitem",
+          "disabled": false,
+          "ariaLabel": null
+        },
+        {
+          "text": "Cấu hình phân công",
+          "cls": "nav-subitem",
+          "disabled": false,
+          "ariaLabel": null
+        },
+        {
+          "text": "Ngày lễ",
+          "cls": "nav-subitem",
+          "disabled": false,
+          "ariaLabel": null
+        },
+        {
+          "text": "Tiêu chí đánh giá hiệu quả",
+          "cls": "nav-subitem",
+          "disabled": false,
+          "ariaLabel": null
+        },
+        {
+          "text": "Tiêu chí đánh giá chi phí",
+          "cls": "nav-subitem",
+          "disabled": false,
+          "ariaLabel": null
+        },
+        {
+          "text": "Tài khoản & phân quyền",
+          "cls": "nav-subitem",
+          "disabled": false,
+          "ariaLabel": null
+        },
+        {
+          "text": "Quản lý API Consumer",
+          "cls": "nav-subitem",
+          "disabled": false,
+          "ariaLabel": null
+        },
+        {
+          "text": "25",
+          "cls": "topbar-btn",
+          "disabled": false,
+          "ariaLabel": "Thông báo"
+        },
+        {
+          "text": "Làm mới",
+          "cls": "ant-btn css-dev-only-do-not-override-ch9ese css-var-_r_0_ ant-btn-default ant-btn-color-default ant-btn-variant-outlined",
+          "disabled": false,
+          "ariaLabel": null
+        }
+      ],
+      "formFields": [],
+      "table": null,
+      "labels": []
+    },
+    {
+      "label": "cau-hinh-phan-cong-page",
+      "url": "http://103.172.236.130:3000/quan-tri/cau-hinh-phan-cong",
+      "title": "Hệ thống Hỗ trợ Pháp lý Doanh nghiệp",
+      "h1": "",
+      "breadcrumb": "",
+      "tabs": [],
+      "buttons": [
+        {
+          "text": "Tổng quan",
+          "cls": "nav-item",
+          "disabled": false,
+          "ariaLabel": null
+        },
+        {
+          "text": "Quản lý hỏi đáp pháp lý",
+          "cls": "nav-item",
+          "disabled": false,
+          "ariaLabel": null
+        },
+        {
+          "text": "Quản lý đào tạo, tập huấn\n▶",
+          "cls": "nav-item",
+          "disabled": false,
+          "ariaLabel": null
+        },
+        {
+          "text": "Chương trình đào tạo",
+          "cls": "nav-subitem",
+          "disabled": false,
+          "ariaLabel": null
+        },
+        {
+          "text": "Khóa học",
+          "cls": "nav-subitem",
+          "disabled": false,
+          "ariaLabel": null
+        },
+        {
+          "text": "Ngân hàng câu hỏi",
+          "cls": "nav-subitem",
+          "disabled": false,
+          "ariaLabel": null
+        },
+        {
+          "text": "Giảng viên",
+          "cls": "nav-subitem",
+          "disabled": false,
+          "ariaLabel": null
+        },
+        {
+          "text": "Quản lý chuyên gia / tư vấn viên",
+          "cls": "nav-item",
+          "disabled": false,
+          "ariaLabel": null
+        },
+        {
+          "text": "Quản lý vụ việc hỗ trợ pháp lý",
+          "cls": "nav-item",
+          "disabled": false,
+          "ariaLabel": null
+        },
+        {
+          "text": "Quản lý chi trả chi phí",
+          "cls": "nav-item",
+          "disabled": false,
+          "ariaLabel": null
+        },
+        {
+          "text": "Quản lý doanh nghiệp được hỗ trợ",
+          "cls": "nav-item",
+          "disabled": false,
+          "ariaLabel": null
+        },
+        {
+          "text": "Đánh giá hiệu quả hỗ trợ pháp lý",
+          "cls": "nav-item",
+          "disabled": false,
+          "ariaLabel": null
+        },
+        {
+          "text": "Quản lý thư viện biểu mẫu",
+          "cls": "nav-item",
+          "disabled": false,
+          "ariaLabel": null
+        },
+        {
+          "text": "Quản lý tư vấn\n▶",
+          "cls": "nav-item",
+          "disabled": false,
+          "ariaLabel": null
+        },
+        {
+          "text": "Tư vấn chuyên sâu",
+          "cls": "nav-subitem",
+          "disabled": false,
+          "ariaLabel": null
+        },
+        {
+          "text": "Tư vấn nhanh",
+          "cls": "nav-subitem",
+          "disabled": false,
+          "ariaLabel": null
+        },
+        {
+          "text": "Hợp đồng tư vấn",
+          "cls": "nav-subitem",
+          "disabled": false,
+          "ariaLabel": null
+        },
+        {
+          "text": "Quản lý chương trình hỗ trợ pháp lý doanh nghiệp",
+          "cls": "nav-item",
+          "disabled": false,
+          "ariaLabel": null
+        },
+        {
+          "text": "Báo cáo thống kê",
+          "cls": "nav-item",
+          "disabled": false,
+          "ariaLabel": null
+        },
+        {
+          "text": "Quản trị hệ thống\n▶",
+          "cls": "nav-item active expanded",
+          "disabled": false,
+          "ariaLabel": null
+        },
+        {
+          "text": "Danh mục dùng chung",
+          "cls": "nav-subitem",
+          "disabled": false,
+          "ariaLabel": null
+        },
+        {
+          "text": "Cấu hình SLA",
+          "cls": "nav-subitem",
+          "disabled": false,
+          "ariaLabel": null
+        },
+        {
+          "text": "Cấu hình phân công",
+          "cls": "nav-subitem active",
+          "disabled": false,
+          "ariaLabel": null
+        },
+        {
+          "text": "Ngày lễ",
+          "cls": "nav-subitem",
+          "disabled": false,
+          "ariaLabel": null
+        },
+        {
+          "text": "Tiêu chí đánh giá hiệu quả",
+          "cls": "nav-subitem",
+          "disabled": false,
+          "ariaLabel": null
+        },
+        {
+          "text": "Tiêu chí đánh giá chi phí",
+          "cls": "nav-subitem",
+          "disabled": false,
+          "ariaLabel": null
+        },
+        {
+          "text": "Tài khoản & phân quyền",
+          "cls": "nav-subitem",
+          "disabled": false,
+          "ariaLabel": null
+        },
+        {
+          "text": "Quản lý API Consumer",
+          "cls": "nav-subitem",
+          "disabled": false,
+          "ariaLabel": null
+        },
+        {
+          "text": "25",
+          "cls": "topbar-btn",
+          "disabled": false,
+          "ariaLabel": "Thông báo"
+        },
+        {
+          "text": "Thêm cấu hình",
+          "cls": "ant-btn css-dev-only-do-not-override-ch9ese css-var-_r_0_ ant-btn-primary ant-btn-color-primary ant-btn-variant-solid",
+          "disabled": false,
+          "ariaLabel": null
+        }
+      ],
+      "formFields": [
+        {
+          "tag": "div",
+          "type": null,
+          "name": null,
+          "id": "",
+          "placeholder": null,
+          "aria": null,
+          "ariaLabelledBy": null,
+          "role": null,
+          "cls": "ant-select ant-select-sm ant-select-outlined ant-pagination-options-size-changer css-var-_r_0_ ant-select-css-var css-dev-only-do-not-overri",
+          "visible": true
+        },
+        {
+          "tag": "input",
+          "type": "search",
+          "name": null,
+          "id": "_r_e_",
+          "placeholder": null,
+          "aria": "kích thước trang",
+          "ariaLabelledBy": null,
+          "role": "combobox",
+          "cls": "ant-select-input",
+          "disabled": false,
+          "visible": true
+        }
+      ],
+      "table": {
+        "headers": [
+          "Lĩnh vực",
+          "Người xử lý",
+          "Ưu tiên",
+          "Trạng thái",
+          "Hành động"
+        ],
+        "rowCount": 2
+      },
+      "labels": []
+    },
+    {
+      "label": "content-inner-html",
+      "html": "<div><h4 class=\"ant-typography css-dev-only-do-not-override-ch9ese css-var-_r_0_\" style=\"margin-bottom: 16px;\">Cấu hình phân công hỏi đáp</h4><div class=\"ptw-toolbar\" style=\"display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; gap: 12px; flex-wrap: wrap;\"><div style=\"display: flex; gap: 8px; align-items: center;\"></div><div style=\"display: flex; gap: 8px; align-items: center;\"><button type=\"button\" class=\"ant-btn css-dev-only-do-not-override-ch9ese css-var-_r_0_ ant-btn-primary ant-btn-color-primary ant-btn-variant-solid\"><span class=\"ant-btn-icon\"><span role=\"img\" aria-label=\"plus\" class=\"anticon anticon-plus\"><svg viewBox=\"64 64 896 896\" focusable=\"false\" data-icon=\"plus\" width=\"1em\" height=\"1em\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M482 152h60q8 0 8 8v704q0 8-8 8h-60q-8 0-8-8V160q0-8 8-8z\"></path><path d=\"M192 474h672q8 0 8 8v60q0 8-8 8H160q-8 0-8-8v-60q0-8 8-8z\"></path></svg></span></span><span>Thêm cấu hình</span></button></div></div><div class=\"ant-pro-table css-dev-only-do-not-override-ch9ese\"><div class=\"ant-pro-card css-dev-only-do-not-override-ch9ese\"><div class=\"ant-pro-card-body css-dev-only-do-not-override-ch9ese\" style=\"padding: 0px;\"><div class=\"css-var-_r_0_ ant-table-css-var ant-table-wrapper css-dev-only-do-not-override-ch9ese\"><div class=\"ant-spin css-dev-only-do-not-override-ch9ese css-var-_r_0_\" aria-live=\"polite\" aria-busy=\"false\"><div class=\"ant-spin-container\"><div class=\"ant-table ant-table-medium css-var-_r_0_ ant-table-css-var css-dev-only-do-not-override-ch9ese ant-table-fix-start-shadow ant-table-fix-end-shadow ant-table-fixed-header ant-table-fixed-column ant-table-scroll-horizontal ant-table-has-fix-end\" style=\"--columns-count: 5;\"><div class=\"ant-table-container\"><div class=\"ant-table-header ant-table-sticky-holder\" style=\"overflow: hidden; top: 0px;\"><table style=\"table-layout: fixed; min-width: 100%; width: 690px;\"><colgroup><col style=\"width: 333.906px;\"><col style=\"width: 333.906px;\"><col style=\"width: 208.688px;\"><col style=\"width: 292.172px;\"><col style=\"width: 271.328px;\"></colgroup><thead class=\"ant-table-thead\"><tr><th class=\"ant-table-cell ant-table-cell-ellipsis react-resizable\" scope=\"col\">Lĩnh vực<span class=\"react-resizable-handle\"></span></th><th class=\"ant-table-cell ant-table-cell-ellipsis react-resizable\" scope=\"col\">Người xử lý<span class=\"react-resizable-handle\"></span></th><th class=\"ant-table-cell react-resizable\" scope=\"col\">Ưu tiên<span class=\"react-resizable-handle\"></span></th><th class=\"ant-table-cell react-resizable\" scope=\"col\">Trạng thái<span class=\"react-resizable-handle\"></span></th><th class=\"ant-table-cell ant-table-cell-fix ant-table-cell-fix-end ant-table-cell-fix-end-shadow ant-table-cell-fix-sticky react-resizable\" scope=\"col\" style=\"inset-inline-end: 0px; --z-offset: 4; --z-offset-reverse: 1;\">Hành động<span class=\"react-resizable-handle\"></span></th></tr></thead></table></div><div class=\"ant-table-body\" style=\"overflow: auto scroll; max-height: calc(-320px + 100vh);\"><table style=\"width: 690px; min-width: 100%; table-layout: fixed;\"><colgroup><col style=\"width: 160px;\"><col style=\"width: 160px;\"><col style=\"width: 100px;\"><col style=\"width: 140px;\"><col style=\"width: 130px;\"></colgroup><tbody class=\"ant-table-tbody\"><tr aria-hidden=\"true\" class=\"ant-table-measure-row\" style=\"height: 0px;\"><td style=\"padding-top: 0px; padding-bottom: 0px; border-top: 0px; border-bottom: 0px; height: 0px;\"><div style=\"height: 0px; overflow: hidden; font-weight: bold;\">Lĩnh vực</div></td><td style=\"padding-top: 0px; padding-bottom: 0px; border-top: 0px; border-bottom: 0px; height: 0px;\"><div style=\"height: 0px; overflow: hidden; font-weight: bold;\">Người xử lý</div></td><td style=\"padding-top: 0px; padding-bottom: 0px; border-top: 0px; border-bottom: 0px; height: 0px;\"><div style=\"height: 0px; overflow: hidden; font-weight: bold;\">Ưu tiên</div></td><td style=\"padding-top: 0px; padding-bottom: 0px; border-top: 0px; border-bottom: 0px; height: 0px;\"><div style=\"height: 0px; overflow: hidden; font-weight: bold;\">Trạng thái</div></td><td style=\"padding-top: 0px; padding-bottom: 0px; border-top: 0px; border-bottom: 0px; height: 0px;\"><div style=\"height: 0px; overflow: hidden; font-weight: bold;\">Hành động</div></td></tr><tr class=\"ant-table-row ant-table-row-level-0\" data-row-key=\"f61286d3-4039-4a04-b404-209c899a2668\"><td class=\"ant-table-cell ant-table-cell-ellipsis\" title=\"Đất đai\">Đất đai</td><td class=\"ant-table-cell ant-table-cell-ellipsis\" title=\"Nguyễn Thành Công\">Nguyễn Thành Công</td><td class=\"ant-table-cell\">1</td><td class=\"ant-table-cell\"><span class=\"ant-tag ant-tag-filled ant-tag-success css-dev-only-do-not-override-ch9ese css-var-_r_0_\">Kích hoạt</span></td><td class=\"ant-table-cell ant-table-cell-fix ant-table-cell-fix-end ant-table-cell-fix-end-shadow\" style=\"inset-inline-end: 0px; --z-offset: 4; --z-offset-reverse: 1;\"><div class=\"ant-space css-dev-only-do-not-override-ch9ese ant-space-horizontal ant-space-align-center ant-space-gap-row-small ant-space-gap-col-small css-var-_r_0_\"><div class=\"ant-space-item\"><button type=\"button\" class=\"ant-btn css-dev-only-do-not-override-ch9ese css-var-_r_0_ ant-btn-link ant-btn-color-link ant-btn-variant-link ant-btn-sm ant-btn-icon-only\"><span class=\"ant-btn-icon\"><span role=\"img\" aria-label=\"edit\" class=\"anticon anticon-edit\"><svg viewBox=\"64 64 896 896\" focusable=\"false\" data-icon=\"edit\" width=\"1em\" height=\"1em\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M257.7 752c2 0 4-.2 6-.5L431.9 722c2-.4 3.9-1.3 5.3-2.8l423.9-423.9a9.96 9.96 0 000-14.1L694.9 114.9c-1.9-1.9-4.4-2.9-7.1-2.9s-5.2 1-7.1 2.9L256.8 538.8c-1.5 1.5-2.4 3.3-2.8 5.3l-29.5 168.2a33.5 33.5 0 009.4 29.8c6.6 6.4 14.9 9.9 23.8 9.9zm67.4-174.4L687.8 215l73.3 73.3-362.7 362.6-88.9 15.7 15.6-89zM880 836H144c-17.7 0-32 14.3-32 32v36c0 4.4 3.6 8 8 8h784c4.4 0 8-3.6 8-8v-36c0-17.7-14.3-32-32-32z\"></path></svg></span></span></button></div><div class=\"ant-space-item\"><button type=\"button\" class=\"ant-btn css-dev-only-do-not-override-ch9ese css-var-_r_0_ ant-btn-link ant-btn-dangerous ant-btn-color-dangerous ant-btn-variant-link ant-btn-sm ant-btn-icon-only\"><span class=\"ant-btn-icon\"><span role=\"img\" aria-label=\"poweroff\" class=\"anticon anticon-poweroff\"><svg viewBox=\"64 64 896 896\" focusable=\"false\" data-icon=\"poweroff\" width=\"1em\" height=\"1em\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M705.6 124.9a8 8 0 00-11.6 7.2v64.2c0 5.5 2.9 10.6 7.5 13.6a352.2 352.2 0 0162.2 49.8c32.7 32.8 58.4 70.9 76.3 113.3a355 355 0 0127.9 138.7c0 48.1-9.4 94.8-27.9 138.7a355.92 355.92 0 01-76.3 113.3 353.06 353.06 0 01-113.2 76.4c-43.8 18.6-90.5 28-138.5 28s-94.7-9.4-138.5-28a353.06 353.06 0 01-113.2-76.4A355.92 355.92 0 01184 650.4a355 355 0 01-27.9-138.7c0-48.1 9.4-94.8 27.9-138.7 17.9-42.4 43.6-80.5 76.3-113.3 19-19 39.8-35.6 62.2-49.8 4.7-2.9 7.5-8.1 7.5-13.6V132c0-6-6.3-9.8-11.6-7.2C178.5 195.2 82 339.3 80 506.3 77.2 745.1 272.5 943.5 511.2 944c239 .5 432.8-193.3 432.8-432.4 0-169.2-97-315.7-238.4-386.7zM480 560h64c4.4 0 8-3.6 8-8V88c0-4.4-3.6-8-8-8h-64c-4.4 0-8 3.6-8 8v464c0 4.4 3.6 8 8 8z\"></path></svg></span></span></button></div><div class=\"ant-space-item\"><button type=\"button\" class=\"ant-btn css-dev-only-do-not-override-ch9ese css-var-_r_0_ ant-btn-link ant-btn-dangerous ant-btn-color-dangerous ant-btn-variant-link ant-btn-sm ant-btn-icon-only\"><span class=\"ant-btn-icon\"><span role=\"img\" aria-label=\"delete\" class=\"anticon anticon-delete\"><svg viewBox=\"64 64 896 896\" focusable=\"false\" data-icon=\"delete\" width=\"1em\" height=\"1em\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M360 184h-8c4.4 0 8-3.6 8-8v8h304v-8c0 4.4 3.6 8 8 8h-8v72h72v-80c0-35.3-28.7-64-64-64H352c-35.3 0-64 28.7-64 64v80h72v-72zm504 72H160c-17.7 0-32 14.3-32 32v32c0 4.4 3.6 8 8 8h60.4l24.7 523c1.6 34.1 29.8 61 63.9 61h454c34.2 0 62.3-26.8 63.9-61l24.7-523H888c4.4 0 8-3.6 8-8v-32c0-17.7-14.3-32-32-32zM731.3 840H292.7l-24.2-512h487l-24.2 512z\"></path></svg></span></span></button></div></div></td></tr></tbody></table></div></div></div><ul class=\"ant-pagination ant-pagination-small ant-pagination-mini ant-table-pagination ant-table-pagination-end css-dev-only-do-not-override-ch9ese css-var-_r_0_\"><li class=\"ant-pagination-total-text\">1-1 / 1 mục</li><li title=\"Trang Trước\" class=\"ant-pagination-prev ant-pagination-disabled\" aria-disabled=\"true\"><button class=\"ant-pagination-item-link\" type=\"button\" tabindex=\"-1\" disabled=\"\"><span role=\"img\" aria-label=\"left\" class=\"anticon anticon-left\"><svg viewBox=\"64 64 896 896\" focusable=\"false\" data-icon=\"left\" width=\"1em\" height=\"1em\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M724 218.3V141c0-6.7-7.7-10.4-12.9-6.3L260.3 486.8a31.86 31.86 0 000 50.3l450.8 352.1c5.3 4.1 12.9.4 12.9-6.3v-77.3c0-4.9-2.3-9.6-6.1-12.6l-360-281 360-281.1c3.8-3 6.1-7.7 6.1-12.6z\"></path></svg></span></button></li><li title=\"1\" class=\"ant-pagination-item ant-pagination-item-1 ant-pagination-item-active\" tabindex=\"0\"><a rel=\"nofollow\">1</a></li><li title=\"Trang Kế\" class=\"ant-pagination-next ant-pagination-disabled\" aria-disabled=\"true\"><button class=\"ant-pagination-item-link\" type=\"button\" tabindex=\"-1\" disabled=\"\"><span role=\"img\" aria-label=\"right\" class=\"anticon anticon-right\"><svg viewBox=\"64 64 896 896\" focusable=\"false\" data-icon=\"right\" width=\"1em\" height=\"1em\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M765.7 486.8L314.9 134.7A7.97 7.97 0 00302 141v77.3c0 4.9 2.3 9.6 6.1 12.6l360 281.1-360 281.1c-3.9 3-6.1 7.7-6.1 12.6V883c0 6.7 7.7 10.4 12.9 6.3l450.8-352.1a31.96 31.96 0 000-50.4z\"></path></svg></span></button></li><li class=\"ant-pagination-options\"><div class=\"ant-select ant-select-sm ant-select-outlined ant-pagination-options-size-changer css-var-_r_0_ ant-select-css-var css-dev-only-do-not-override-ch9ese ant-select-single ant-select-show-arrow ant-select-show-search\"><div class=\"ant-select-content ant-select-content-has-value\" title=\"20 / trang\">20 / trang<input id=\"_r_e_\" aria-label=\"kích thước trang\" autocomplete=\"off\" class=\"ant-select-input\" role=\"combobox\" aria-expanded=\"false\" aria-haspopup=\"listbox\" aria-autocomplete=\"list\" type=\"search\" value=\"\"></div><div class=\"ant-select-suffix\"><span role=\"img\" aria-label=\"down\" class=\"anticon anticon-down\"><svg viewBox=\"64 64 896 896\" focusable=\"false\" data-icon=\"down\" width=\"1em\" height=\"1em\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z\"></path></svg></span></div></div></li></ul></div></div></div></div></div></div></div>"
+    },
+    {
+      "label": "modal-them-mapping",
+      "url": "http://103.172.236.130:3000/quan-tri/cau-hinh-phan-cong",
+      "title": "Hệ thống Hỗ trợ Pháp lý Doanh nghiệp",
+      "h1": "",
+      "breadcrumb": "",
+      "tabs": [],
+      "buttons": [
+        {
+          "text": "Tổng quan",
+          "cls": "nav-item",
+          "disabled": false,
+          "ariaLabel": null
+        },
+        {
+          "text": "Quản lý hỏi đáp pháp lý",
+          "cls": "nav-item",
+          "disabled": false,
+          "ariaLabel": null
+        },
+        {
+          "text": "Quản lý đào tạo, tập huấn\n▶",
+          "cls": "nav-item",
+          "disabled": false,
+          "ariaLabel": null
+        },
+        {
+          "text": "Chương trình đào tạo",
+          "cls": "nav-subitem",
+          "disabled": false,
+          "ariaLabel": null
+        },
+        {
+          "text": "Khóa học",
+          "cls": "nav-subitem",
+          "disabled": false,
+          "ariaLabel": null
+        },
+        {
+          "text": "Ngân hàng câu hỏi",
+          "cls": "nav-subitem",
+          "disabled": false,
+          "ariaLabel": null
+        },
+        {
+          "text": "Giảng viên",
+          "cls": "nav-subitem",
+          "disabled": false,
+          "ariaLabel": null
+        },
+        {
+          "text": "Quản lý chuyên gia / tư vấn viên",
+          "cls": "nav-item",
+          "disabled": false,
+          "ariaLabel": null
+        },
+        {
+          "text": "Quản lý vụ việc hỗ trợ pháp lý",
+          "cls": "nav-item",
+          "disabled": false,
+          "ariaLabel": null
+        },
+        {
+          "text": "Quản lý chi trả chi phí",
+          "cls": "nav-item",
+          "disabled": false,
+          "ariaLabel": null
+        },
+        {
+          "text": "Quản lý doanh nghiệp được hỗ trợ",
+          "cls": "nav-item",
+          "disabled": false,
+          "ariaLabel": null
+        },
+        {
+          "text": "Đánh giá hiệu quả hỗ trợ pháp lý",
+          "cls": "nav-item",
+          "disabled": false,
+          "ariaLabel": null
+        },
+        {
+          "text": "Quản lý thư viện biểu mẫu",
+          "cls": "nav-item",
+          "disabled": false,
+          "ariaLabel": null
+        },
+        {
+          "text": "Quản lý tư vấn\n▶",
+          "cls": "nav-item",
+          "disabled": false,
+          "ariaLabel": null
+        },
+        {
+          "text": "Tư vấn chuyên sâu",
+          "cls": "nav-subitem",
+          "disabled": false,
+          "ariaLabel": null
+        },
+        {
+          "text": "Tư vấn nhanh",
+          "cls": "nav-subitem",
+          "disabled": false,
+          "ariaLabel": null
+        },
+        {
+          "text": "Hợp đồng tư vấn",
+          "cls": "nav-subitem",
+          "disabled": false,
+          "ariaLabel": null
+        },
+        {
+          "text": "Quản lý chương trình hỗ trợ pháp lý doanh nghiệp",
+          "cls": "nav-item",
+          "disabled": false,
+          "ariaLabel": null
+        },
+        {
+          "text": "Báo cáo thống kê",
+          "cls": "nav-item",
+          "disabled": false,
+          "ariaLabel": null
+        },
+        {
+          "text": "Quản trị hệ thống\n▶",
+          "cls": "nav-item active expanded",
+          "disabled": false,
+          "ariaLabel": null
+        },
+        {
+          "text": "Danh mục dùng chung",
+          "cls": "nav-subitem",
+          "disabled": false,
+          "ariaLabel": null
+        },
+        {
+          "text": "Cấu hình SLA",
+          "cls": "nav-subitem",
+          "disabled": false,
+          "ariaLabel": null
+        },
+        {
+          "text": "Cấu hình phân công",
+          "cls": "nav-subitem active",
+          "disabled": false,
+          "ariaLabel": null
+        },
+        {
+          "text": "Ngày lễ",
+          "cls": "nav-subitem",
+          "disabled": false,
+          "ariaLabel": null
+        },
+        {
+          "text": "Tiêu chí đánh giá hiệu quả",
+          "cls": "nav-subitem",
+          "disabled": false,
+          "ariaLabel": null
+        },
+        {
+          "text": "Tiêu chí đánh giá chi phí",
+          "cls": "nav-subitem",
+          "disabled": false,
+          "ariaLabel": null
+        },
+        {
+          "text": "Tài khoản & phân quyền",
+          "cls": "nav-subitem",
+          "disabled": false,
+          "ariaLabel": null
+        },
+        {
+          "text": "Quản lý API Consumer",
+          "cls": "nav-subitem",
+          "disabled": false,
+          "ariaLabel": null
+        },
+        {
+          "text": "25",
+          "cls": "topbar-btn",
+          "disabled": false,
+          "ariaLabel": "Thông báo"
+        },
+        {
+          "text": "Thêm cấu hình",
+          "cls": "ant-btn css-dev-only-do-not-override-ch9ese css-var-_r_0_ ant-btn-primary ant-btn-color-primary ant-btn-variant-solid",
+          "disabled": false,
+          "ariaLabel": null
+        },
+        {
+          "text": "Hủy",
+          "cls": "ant-btn css-dev-only-do-not-override-ch9ese css-var-_r_0_ ant-btn-default ant-btn-color-default ant-btn-variant-outlined",
+          "disabled": false,
+          "ariaLabel": null
+        },
+        {
+          "text": "Đồng ý",
+          "cls": "ant-btn css-dev-only-do-not-override-ch9ese css-var-_r_0_ ant-btn-primary ant-btn-color-primary ant-btn-variant-solid",
+          "disabled": false,
+          "ariaLabel": null
+        }
+      ],
+      "formFields": [
+        {
+          "tag": "div",
+          "type": null,
+          "name": null,
+          "id": "",
+          "placeholder": null,
+          "aria": null,
+          "ariaLabelledBy": null,
+          "role": null,
+          "cls": "ant-select ant-select-sm ant-select-outlined ant-pagination-options-size-changer css-var-_r_0_ ant-select-css-var css-dev-only-do-not-overri",
+          "visible": true
+        },
+        {
+          "tag": "input",
+          "type": "search",
+          "name": null,
+          "id": "_r_e_",
+          "placeholder": null,
+          "aria": "kích thước trang",
+          "ariaLabelledBy": null,
+          "role": "combobox",
+          "cls": "ant-select-input",
+          "disabled": false,
+          "visible": true
+        },
+        {
+          "tag": "input",
+          "type": "text",
+          "name": null,
+          "id": "",
+          "placeholder": null,
+          "aria": null,
+          "ariaLabelledBy": null,
+          "role": null,
+          "cls": "",
+          "disabled": false,
+          "visible": false
+        },
+        {
+          "tag": "div",
+          "type": null,
+          "name": null,
+          "id": "",
+          "placeholder": null,
+          "aria": null,
+          "ariaLabelledBy": null,
+          "role": null,
+          "cls": "ant-select ant-select-outlined ant-select-in-form-item ant-pro-filed-search-select css-var-_r_0_ ant-select-css-var css-dev-only-do-not-over",
+          "visible": true
+        },
+        {
+          "tag": "input",
+          "type": "search",
+          "name": null,
+          "id": "linhVucId",
+          "placeholder": null,
+          "aria": null,
+          "ariaLabelledBy": null,
+          "role": "combobox",
+          "cls": "ant-select-input",
+          "disabled": false,
+          "visible": true
+        },
+        {
+          "tag": "div",
+          "type": null,
+          "name": null,
+          "id": "",
+          "placeholder": null,
+          "aria": null,
+          "ariaLabelledBy": null,
+          "role": null,
+          "cls": "ant-select ant-select-outlined ant-select-in-form-item ant-pro-filed-search-select css-var-_r_0_ ant-select-css-var css-dev-only-do-not-over",
+          "visible": true
+        },
+        {
+          "tag": "input",
+          "type": "search",
+          "name": null,
+          "id": "nguoiXuLyId",
+          "placeholder": null,
+          "aria": null,
+          "ariaLabelledBy": null,
+          "role": "combobox",
+          "cls": "ant-select-input",
+          "disabled": false,
+          "visible": true
+        },
+        {
+          "tag": "input",
+          "type": null,
+          "name": null,
+          "id": "uuTien",
+          "placeholder": "Nhập số ưu tiên (mặc định: 1)",
+          "aria": null,
+          "ariaLabelledBy": null,
+          "role": "spinbutton",
+          "cls": "ant-input-number-input",
+          "disabled": false,
+          "visible": true
+        }
+      ],
+      "table": {
+        "headers": [
+          "Lĩnh vực",
+          "Người xử lý",
+          "Ưu tiên",
+          "Trạng thái",
+          "Hành động"
+        ],
+        "rowCount": 2
+      },
+      "labels": [
+        "Lĩnh vực",
+        "Lĩnh vực",
+        "Người xử lý",
+        "Người xử lý",
+        "Ưu tiên",
+        "Ưu tiên"
+      ]
+    },
+    {
+      "label": "modal-inner-html",
+      "html": "<div class=\"ant-drawer-header\"><div class=\"ant-drawer-header-title\"><button type=\"button\" class=\"ant-drawer-close\" aria-label=\"Đóng\"><span role=\"img\" aria-label=\"close\" class=\"anticon anticon-close\"><svg fill-rule=\"evenodd\" viewBox=\"64 64 896 896\" focusable=\"false\" data-icon=\"close\" width=\"1em\" height=\"1em\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M799.86 166.31c.02 0 .04.02.08.06l57.69 57.7c.04.03.05.05.06.08a.12.12 0 010 .06c0 .03-.02.05-.06.09L569.93 512l287.7 287.7c.04.04.05.06.06.09a.12.12 0 010 .07c0 .02-.02.04-.06.08l-57.7 57.69c-.03.04-.05.05-.07.06a.12.12 0 01-.07 0c-.03 0-.05-.02-.09-.06L512 569.93l-287.7 287.7c-.04.04-.06.05-.09.06a.12.12 0 01-.07 0c-.02 0-.04-.02-.08-.06l-57.69-57.7c-.04-.03-.05-.05-.06-.07a.12.12 0 010-.07c0-.03.02-.05.06-.09L454.07 512l-287.7-287.7c-.04-.04-.05-.06-.06-.09a.12.12 0 010-.07c0-.02.02-.04.06-.08l57.7-57.69c.03-.04.05-.05.07-.06a.12.12 0 01.07 0c.03 0 .05.02.09.06L512 454.07l287.7-287.7c.04-.04.06-.05.09-.06a.12.12 0 01.07 0z\"></path></svg></span></button><div class=\"ant-drawer-title\" id=\"_r_5_\">Thêm cấu hình phân công</div></div></div><div class=\"ant-drawer-body\"><form autocomplete=\"off\" class=\"ant-form ant-form-vertical css-var-_r_0_ ant-form-css-var css-dev-only-do-not-override-ch9ese ant-pro-form css-dev-only-do-not-override-ch9ese\"><input type=\"text\" style=\"display: none;\"><div class=\"ant-form-item css-var-_r_0_ ant-form-css-var css-dev-only-do-not-override-ch9ese ant-form-item-vertical\"><div class=\"ant-row ant-form-item-row css-dev-only-do-not-override-ch9ese css-var-_r_0_\"><div class=\"ant-col ant-form-item-label css-dev-only-do-not-override-ch9ese css-var-_r_0_\"><label for=\"linhVucId\" class=\"ant-form-item-required\" title=\"Lĩnh vực\">Lĩnh vực</label></div><div class=\"ant-col ant-form-item-control css-dev-only-do-not-override-ch9ese css-var-_r_0_\"><div class=\"ant-form-item-control-input\"><div class=\"ant-form-item-control-input-content\"><div class=\"ant-select ant-select-outlined ant-select-in-form-item ant-pro-filed-search-select css-var-_r_0_ ant-select-css-var css-dev-only-do-not-override-ch9ese ant-select-single ant-select-show-arrow\" style=\"min-width: 100px;\"><div class=\"ant-select-content\"><div class=\"ant-select-placeholder\" style=\"visibility: visible;\">Chọn lĩnh vực pháp lý</div><input id=\"linhVucId\" readonly=\"\" autocomplete=\"off\" class=\"ant-select-input\" role=\"combobox\" aria-expanded=\"false\" aria-haspopup=\"listbox\" aria-autocomplete=\"list\" type=\"search\" value=\"\"></div><div class=\"ant-select-suffix\"><span role=\"img\" aria-label=\"down\" class=\"anticon anticon-down\"><svg viewBox=\"64 64 896 896\" focusable=\"false\" data-icon=\"down\" width=\"1em\" height=\"1em\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z\"></path></svg></span></div></div></div></div></div></div></div><div class=\"ant-form-item css-var-_r_0_ ant-form-css-var css-dev-only-do-not-override-ch9ese ant-form-item-vertical\"><div class=\"ant-row ant-form-item-row css-dev-only-do-not-override-ch9ese css-var-_r_0_\"><div class=\"ant-col ant-form-item-label css-dev-only-do-not-override-ch9ese css-var-_r_0_\"><label for=\"nguoiXuLyId\" class=\"ant-form-item-required\" title=\"Người xử lý\">Người xử lý</label></div><div class=\"ant-col ant-form-item-control css-dev-only-do-not-override-ch9ese css-var-_r_0_\"><div class=\"ant-form-item-control-input\"><div class=\"ant-form-item-control-input-content\"><div class=\"ant-select ant-select-outlined ant-select-in-form-item ant-pro-filed-search-select css-var-_r_0_ ant-select-css-var css-dev-only-do-not-override-ch9ese ant-select-single ant-select-show-arrow\" style=\"min-width: 100px;\"><div class=\"ant-select-content\"><div class=\"ant-select-placeholder\" style=\"visibility: visible;\">Chọn người xử lý</div><input id=\"nguoiXuLyId\" readonly=\"\" autocomplete=\"off\" class=\"ant-select-input\" role=\"combobox\" aria-expanded=\"false\" aria-haspopup=\"listbox\" aria-autocomplete=\"list\" type=\"search\" value=\"\"></div><div class=\"ant-select-suffix\"><span role=\"img\" aria-label=\"down\" class=\"anticon anticon-down\"><svg viewBox=\"64 64 896 896\" focusable=\"false\" data-icon=\"down\" width=\"1em\" height=\"1em\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z\"></path></svg></span></div></div></div></div></div></div></div><div class=\"ant-form-item css-var-_r_0_ ant-form-css-var css-dev-only-do-not-override-ch9ese ant-form-item-vertical\"><div class=\"ant-row ant-form-item-row css-dev-only-do-not-override-ch9ese css-var-_r_0_\"><div class=\"ant-col ant-form-item-label css-dev-only-do-not-override-ch9ese css-var-_r_0_\"><label for=\"uuTien\" class=\"\" title=\"Ưu tiên\">Ưu tiên</label></div><div class=\"ant-col ant-form-item-control css-dev-only-do-not-override-ch9ese css-var-_r_0_\"><div class=\"ant-form-item-control-input\"><div class=\"ant-form-item-control-input-content\"><div class=\"ant-input-number ant-input-number-mode-input css-var-_r_0_ ant-input-number-css-var css-dev-only-do-not-override-ch9ese ant-input-number-outlined ant-input-number-in-form-item\" style=\"width: 100%;\"><input autocomplete=\"off\" role=\"spinbutton\" aria-valuemin=\"1\" aria-valuenow=\"1\" step=\"1\" class=\"ant-input-number-input\" placeholder=\"Nhập số ưu tiên (mặc định: 1)\" id=\"uuTien\" value=\"1\"><div class=\"ant-input-number-actions\"><span unselectable=\"on\" role=\"button\" aria-label=\"Increase Value\" aria-disabled=\"false\" class=\"ant-input-number-action ant-input-number-action-up\"><span role=\"img\" aria-label=\"up\" class=\"anticon anticon-up\"><svg viewBox=\"64 64 896 896\" focusable=\"false\" data-icon=\"up\" width=\"1em\" height=\"1em\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M890.5 755.3L537.9 269.2c-12.8-17.6-39-17.6-51.7 0L133.5 755.3A8 8 0 00140 768h75c5.1 0 9.9-2.5 12.9-6.6L512 369.8l284.1 391.6c3 4.1 7.8 6.6 12.9 6.6h75c6.5 0 10.3-7.4 6.5-12.7z\"></path></svg></span></span><span unselectable=\"on\" role=\"button\" aria-label=\"Decrease Value\" aria-disabled=\"true\" class=\"ant-input-number-action ant-input-number-action-down ant-input-number-action-down-disabled\"><span role=\"img\" aria-label=\"down\" class=\"anticon anticon-down\"><svg viewBox=\"64 64 896 896\" focusable=\"false\" data-icon=\"down\" width=\"1em\" height=\"1em\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z\"></path></svg></span></span></div></div></div></div></div></div></div></form></div><div class=\"ant-drawer-footer\"><div style=\"display: flex; justify-content: flex-end;\"><div style=\"display: flex; gap: 8px; align-items: center;\"><button type=\"button\" class=\"ant-btn css-dev-only-do-not-override-ch9ese css-var-_r_0_ ant-btn-default ant-btn-color-default ant-btn-variant-outlined\"><span>Hủy</span></button><button type=\"button\" class=\"ant-btn css-dev-only-do-not-override-ch9ese css-var-_r_0_ ant-btn-primary ant-btn-color-primary ant-btn-variant-solid\"><span>Đồng ý</span></button></div></div></div>"
+    }
+  ]
+}

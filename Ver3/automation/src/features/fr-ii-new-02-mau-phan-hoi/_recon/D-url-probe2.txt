@@ -1,0 +1,7 @@
+/quan-tri/mau-phan-hoi	http://103.172.236.130:3000/login	
+/quan-tri-he-thong/mau-phan-hoi	http://103.172.236.130:3000/login	
+/cau-hinh/mau-phan-hoi	http://103.172.236.130:3000/login	
+/mau-phan-hoi	http://103.172.236.130:3000/login	
+/admin/mau-phan-hoi	http://103.172.236.130:3000/login	
+/quan-tri/cau-hinh?tab=mau-phan-hoi	http://103.172.236.130:3000/login	
+/quan-tri/cau-hinh?tab=3	http://103.172.236.130:3000/login	

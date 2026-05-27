@@ -1,0 +1,72 @@
+{
+  "timestamp": "2026-04-20T11:46:59.198Z",
+  "listUrl": "http://103.172.236.130:3000/chuyen-gia-tvv/danh-sach",
+  "rowCount": 1,
+  "nameHref": "/chuyen-gia-tvv/268fa2bc-a8b2-4e91-9d41-01002c3924c6",
+  "detailUrl": "http://103.172.236.130:3000/chuyen-gia-tvv/268fa2bc-a8b2-4e91-9d41-01002c3924c6",
+  "detailHeader": {
+    "tabs": [
+      "Đang hoạt động",
+      "Tạm dừng",
+      "Mới đăng ký",
+      "Chờ thẩm định",
+      "Chờ phê duyệt"
+    ],
+    "badges": [
+      "TVV",
+      "Dân sự",
+      "Đang hoạt động",
+      "Chưa công khai"
+    ],
+    "buttons": [
+      "Tổng quan",
+      "Quản lý hỏi đáp pháp lý",
+      "Quản lý đào tạo, tập huấn\n▶",
+      "Chương trình đào tạo",
+      "Khóa học",
+      "Ngân hàng câu hỏi",
+      "Giảng viên",
+      "Quản lý chuyên gia / tư vấn viên",
+      "Quản lý vụ việc hỗ trợ pháp lý",
+      "Quản lý chi trả chi phí",
+      "Quản lý doanh nghiệp được hỗ trợ",
+      "Đánh giá hiệu quả hỗ trợ pháp lý",
+      "Quản lý thư viện biểu mẫu",
+      "Quản lý tư vấn\n▶",
+      "Tư vấn chuyên sâu",
+      "Tư vấn nhanh",
+      "Quản lý chương trình hỗ trợ pháp lý doanh nghiệp",
+      "Báo cáo thống kê",
+      "Quản trị hệ thống\n▶",
+      "Danh mục dùng chung",
+      "Cấu hình hệ thống",
+      "Tài khoản & phân quyền",
+      "Nhật ký hệ thống",
+      "34",
+      "Thêm TVV",
+      "Xuất Excel",
+      "Tìm kiếm",
+      "Xóa bộ lọc"
+    ],
+    "h1": ""
+  },
+  "thamDinhTabExists": 1,
+  "thamDinhForm": {
+    "inputs": [],
+    "labels": [],
+    "buttons": [],
+    "radios": [],
+    "checkboxes": [],
+    "headings": [],
+    "tdPaneText": "Thông tin cá nhân\nHọ tên\tSmoke V2 TVV\tNgày sinh\t01/01/1985\nGiới tính\tNAM\tCMND/CCCD\t260420143445\nEmail\tsmoke143445@test.com\tĐiện thoại\t0912345678\nĐịa chỉ\tSố 1 Nguyễn Du, Hà Nội\nNghề nghiệp\nTrình độ\tCử nhân\tChuyên ngành\t—\nSố thẻ hành nghề\t—\tSố quyết định\t—\nTổ chức & Mạng lưới\nTổ chức chính\tTrung tâm trợ giúp pháp lý\nĐối tác\t\n—\n\nLĩnh vực\t\nDân sự\n\nĐịa bàn\t\nHà Nội\nFile đính kèm\nChưa có file đính kèm\nGhi chú\n—",
+    "paneHTML": "<div class=\"ant-collapse ant-collapse-icon-placement-start css-dev-only-do-not-override-ch9ese css-var-_r_0_\" style=\"background: transparent;\"><div class=\"ant-collapse-item ant-collapse-item-active\"><div class=\"ant-collapse-header\" role=\"button\" aria-expanded=\"true\" aria-disabled=\"false\" tabindex=\"0\"><div class=\"ant-collapse-expand-icon\"><span role=\"img\" aria-label=\"expanded\" class=\"anticon anticon-right ant-collapse-arrow\"><svg viewBox=\"64 64 896 896\" focusable=\"false\" data-icon=\"right\" width=\"1em\" height=\"1em\" fill=\"currentColor\" aria-hidden=\"true\" style=\"transform: rotate(90deg);\"><path d=\"M765.7 486.8L314.9 134.7A7.97 7.97 0 00302 141v77.3c0 4.9 2.3 9.6 6.1 12.6l360 281.1-360 281.1c-3.9 3-6.1 7.7-6.1 12.6V883c0 6.7 7.7 10.4 12.9 6.3l450.8-352.1a31.96 31.96 0 000-50.4z\"></path></svg></span></div><span class=\"ant-collapse-title\">Thông tin cá nhân</span></div><div class=\"ant-collapse-panel ant-collapse-panel-active\"><div class=\"ant-collapse-body\"><div class=\"ant-descriptions ant-descriptions-small ant-descriptions-bordered css-dev-only-do-not-override-ch9ese css-var-_r_0_\"><div class=\"ant-descriptions-view\"><table><tbody><tr class=\"ant-descriptions-row\"><th colspan=\"1\" class=\"ant-descriptions-item-label\"><span>Họ tên</span></th><td colspan=\"1\" class=\"ant-descriptions-item-content\"><span>Smoke V2 TVV</span></td><th colspan=\"1\" class=\"ant-descriptions-item-label\"><span>Ngày sinh</span></th><td colspan=\"1\" class=\"ant-descriptions-item-content\"><span>01/01/1985</span></td></tr><tr class=\"ant-descriptions-row\"><th colspan=\"1\" class=\"ant-descriptions-item-label\"><span>Giới tính</span></th><td colspan=\"1\" class=\"ant-descriptions-item-content\"><span>NAM</span></td><th colspan=\"1\" class=\"ant-descriptions-item-label\"><span>CMND/CCCD</span></th><td colspan=\"1\" class=\"ant-descriptions-item-content\"><span>260420143445</span></td></tr><tr class=\"ant-descriptions-row\"><th colspan=\"1\" class=\"ant-descriptions-item-label\"><span>Email</span></th><td colspan=\"1\" class=\"ant-descriptions-item-content\"><span>smoke143445@test.com</span></td><th colspan=\"1\" class=\"ant-descriptions-item-label\"><span>Điện thoại</span></th><td colspan=\"1\" class=\"ant-descriptions-item-content\"><span>0912345678</span></td></tr><tr class=\"ant-descriptions-row\"><th colspan=\"1\" class=\"ant-descriptions-item-label\"><span>Địa chỉ</span></th><td colspan=\"3\" class=\"ant-descriptions-item-content\"><span>Số 1 Nguyễn Du, Hà Nội</span></td></tr></tbody></table></div></div></div></div></div><div class=\"ant-collapse-item ant-collapse-item-active\"><div class=\"ant-collapse-header\" role=\"button\" aria-expanded=\"true\" aria-disabled=\"false\" tabindex=\"0\"><div class=\"ant-collapse-expand-icon\"><span role=\"img\" aria-label=\"expanded\" class=\"anticon anticon-right ant-collapse-arrow\"><svg viewBox=\"64 64 896 896\" focusable=\"false\" data-icon=\"right\" width=\"1em\" height=\"1em\" fill=\"currentColor\" aria-hidden=\"true\" style=\"transform: rotate(90deg);\"><path d=\"M765.7 486.8L314.9 134.7A7.97 7.97 0 00302 141v77.3c0 4.9 2.3 9.6 6.1 12.6l360 281.1-360 281.1c-3.9 3-6.1 7.7-6.1 12.6V883c0 6.7 7.7 10.4 12.9 6.3l450.8-352.1a31.96 31.96 0 000-50.4z\"></path></svg></span></div><span class=\"ant-collapse-title\">Nghề nghiệp</span></div><div class=\"ant-collapse-panel ant-collapse-panel-active\"><div class=\"ant-collapse-body\"><div class=\"ant-descriptions ant-descriptions-small ant-descriptions-bordered css-dev-only-do-not-override-ch9ese css-var-_r_0_\"><div class=\"ant-descriptions-view\"><table><tbody><tr class=\"ant-descriptions-row\"><th colspan=\"1\" class=\"ant-descriptions-item-label\"><span>Trình độ</span></th><td colspan=\"1\" class=\"ant-descriptions-item-content\"><span>Cử nhân</span></td><th colspan=\"1\" class=\"ant-descriptions-item-label\"><span>Chuyên ngành</span></th><td colspan=\"1\" class=\"ant-descriptions-item-content\"><span>—</span></td></tr><tr class=\"ant-descriptions-row\"><th colspan=\"1\" class=\"ant-descriptions-item-label\"><span>Số thẻ hành nghề</span></th><td colspan=\"1\" class=\"ant-descriptions-item-content\"><span>—</span></td><th colspan=\"1\" class=\"ant-descriptions-item-label\"><span>Số quyết định</span></th><td colspan=\"1\" class=\"ant-descriptions-item-content\"><span>—</span></td></tr></tbody></table></div></div></div></div></div><div class=\"ant-collapse-item ant-collapse-item-active\"><div class=\"ant-collapse-header\" role=\"button\" aria-expanded=\"true\" aria-disabled=\"false\" tabindex=\"0\"><div class=\"ant-collapse-expand-icon\"><span role=\"img\" aria-label=\"expanded\" class=\"anticon anticon-right ant-collapse-arrow\"><svg viewBox=\"64 64 896 896\" focusable=\"false\" data-icon=\"right\" width=\"1em\" height=\"1em\" fill=\"currentColor\" aria-hidden=\"true\" style=\"transform: rotate(90deg);\"><path d=\"M765.7 486.8L314.9 134.7A7.97 7.97 0 00302 141v77.3c0 4.9 2.3 9.6 6.1 12.6l360 281.1-360 281.1c-3.9 3-6.1 7.7-6.1 12.6V883c0 6.7 7.7 10.4 12.9 6.3l450.8-352.1a31.96 31.96 0 000-50.4z\"></path></svg></span></div><span class=\"ant-collapse-title\">Tổ chức &amp; Mạng lưới</span></div><div class=\"ant-collapse-panel ant-collapse-panel-active\"><div class=\"ant-collapse-body\"><div class=\"ant-descriptions ant-descriptions-small ant-descriptions-bordered css-dev-only-do-not-override-ch9ese css-var-_r_0_\"><div class=\"ant-descriptions-view\"><table><tbody><tr class=\"ant-descriptions-row\"><th colspan=\"1\" class=\"ant-descriptions-item-label\"><span>Tổ chức chính</span></th><td colspan=\"1\" class=\"ant-descriptions-item-content\"><span><a class=\"ant-typography ant-typography-link css-dev-only-do-not-override-ch9ese css-var-_r_0_\" href=\"/to-chuc/8e09f7ab-2804-43d7-b5fc-2aa4a9fa9da8\">Trung tâm trợ giúp pháp lý</a></span></td></tr><tr class=\"ant-descriptions-row\"><th colspan=\"1\" class=\"ant-descriptions-item-label\"><span>Đối tác</span></th><td colspan=\"1\" class=\"ant-descriptions-item-content\"><span><div class=\"ant-space css-dev-only-do-not-override-ch9ese ant-space-horizontal ant-space-align-center css-var-_r_0_\" style=\"flex-wrap: wrap; gap: 4px;\"><div class=\"ant-space-item\">—</div></div></span></td></tr><tr class=\"ant-descriptions-r"
+  },
+  "availableTabs": [
+    "Hồ sơ",
+    "Thẩm định",
+    "Năng lực",
+    "Lịch sử hỗ trợ",
+    "HĐ tư vấn",
+    "Đánh giá"
+  ]
+}

@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quản lý Hỏi đáp — PM hỗ trợ pháp lý doanh nghiệp</title>
+  <meta name="description" content="Quản lý hỏi đáp, vướng mắc pháp lý doanh nghiệp">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/design-system.css">
+  <link rel="stylesheet" href="../css/layout.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <script src="../js/shell.js" defer></script>
+  <script src="../js/app.js" defer></script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Bỏ qua đến nội dung chính</a>
+  <div class="viewport-warning"><span class="icon">🖥️</span><div class="message">Yêu cầu màn hình ≥ 1024px</div></div>
+
+  <div class="app-shell">
+    <aside class="sidebar" data-shell></aside>
+    <header class="topbar" data-shell></header>
+
+    <main class="content" id="main-content">
+      <!-- Breadcrumb (C01) -->
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../dashboard.html">Trang chủ</a>
+        <span class="separator">›</span>
+        <a href="#">Hỏi đáp</a>
+        <span class="separator">›</span>
+        <span class="current">Quản lý hỏi đáp</span>
+      </nav>
+
+      <!-- Page Header (C02) -->
+      <div class="page-header">
+        <h1 class="page-title">Quản lý hỏi đáp, vướng mắc pháp lý</h1>
+        <div class="page-actions">
+          <button class="btn btn-ghost btn-sm">Làm mới</button>
+          <button class="btn btn-secondary btn-sm" id="btnExportExcel">Xuất Excel</button>
+          <button class="btn btn-primary" id="btnThemMoi">+ Thêm mới</button>
+        </div>
+      </div>
+
+      <!-- Tabs — §MH-02.1 Thành phần 2: 7 tab trạng thái -->
+      <div class="tabs">
+        <div class="tab active" data-tab="tab-all">Tất cả <span class="count">156</span></div>
+        <div class="tab" data-tab="tab-new">Mới <span class="count" style="background:var(--color-danger);color:#fff;padding:1px 6px;border-radius:10px;">8</span></div>
+        <div class="tab" data-tab="tab-processing">Đang xử lý <span class="count">42</span></div>
+        <div class="tab" data-tab="tab-pending">Chờ phê duyệt <span class="count">15</span></div>
+        <div class="tab" data-tab="tab-approved">Đã duyệt <span class="count">32</span></div>
+        <div class="tab" data-tab="tab-public">Công khai <span class="count">38</span></div>
+        <div class="tab" data-tab="tab-done">Hoàn thành <span class="count">21</span></div>
+      </div>
+
+      <!-- Filter Bar — §MH-02.1 Thành phần 3 (UC11) -->
+      <div class="filter-bar">
+        <div class="filter-group" style="flex:2">
+          <label>Tìm kiếm</label>
+          <input type="text" class="form-control search" placeholder="Tìm kiếm theo nội dung, mã hỏi đáp, người gửi...">
+        </div>
+        <div class="filter-group">
+          <label>Lĩnh vực pháp lý</label>
+          <select class="form-control">
+            <option>Tất cả</option>
+            <option>Thuế</option>
+            <option>Lao động</option>
+            <option>Đất đai</option>
+            <option>Doanh nghiệp</option>
+            <option>Thương mại</option>
+            <option>Sở hữu trí tuệ</option>
+            <option>Đầu tư</option>
+            <option>Hình sự kinh tế</option>
+          </select>
+        </div>
+        <div class="filter-group">
+          <label>Trạng thái</label>
+          <select class="form-control">
+            <option>Tất cả</option>
+            <option>🔵 Mới</option>
+            <option>● Tiếp nhận</option>
+            <option>🟡 Đang xử lý</option>
+            <option>🟠 Chờ phê duyệt</option>
+            <option>● Đã duyệt</option>
+            <option>🟣 Công khai</option>
+            <option>⚫ Hoàn thành</option>
+            <option>🔴 Hủy</option>
+          </select>
+        </div>
+        <div class="filter-group">
+          <label>Kênh tiếp nhận</label>
+          <select class="form-control">
+            <option>Tất cả</option>
+            <option>DVC</option>
+            <option>Cổng PLQG</option>
+            <option>Trực tiếp</option>
+            <option>Hệ thống khác</option>
+          </select>
+        </div>
+        <div class="filter-group">
+          <label>Từ ngày</label>
+          <input type="date" class="form-control" value="2026-01-01">
+        </div>
+        <div class="filter-group">
+          <label>Đến ngày</label>
+          <input type="date" class="form-control" value="2026-04-03">
+        </div>
+        <div class="filter-group" style="align-self:flex-end">
+          <button class="btn btn-primary btn-sm">Tìm kiếm</button>
+        </div>
+        <div class="filter-group" style="align-self:flex-end">
+          <button class="btn btn-ghost btn-sm">↻ Xóa bộ lọc</button>
+        </div>
+      </div>
+
+      <!-- Batch Action Bar — §MH-02.1 Thành phần 5 -->
+      <div class="batch-bar" id="batchBar" style="display:none;">
+        <span class="batch-count">Đã chọn 3 bản ghi</span>
+        <div class="topbar-spacer"></div>
+        <button class="btn btn-sm btn-danger">× Xóa hàng loạt</button>
+        <button class="btn btn-sm btn-ghost">✕ Bỏ chọn</button>
+      </div>
+
+      <!-- Data Table — §MH-02.1 Thành phần 4 -->
+      <div class="card">
+        <div class="data-table-wrapper">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th class="table-checkbox"><input type="checkbox" class="select-all"></th>
+                <th>Mã hỏi đáp <span class="sort-icon">↕</span></th>
+                <th style="min-width:250px">Nội dung</th>
+                <th>Lĩnh vực</th>
+                <th>Người gửi</th>
+                <th>Kênh tiếp nhận</th>
+                <th>Trạng thái</th>
+                <th>Thời hạn</th>
+                <th>Ngày tạo <span class="sort-icon">↓</span></th>
+                <th>Hạn xử lý</th>
+                <th>Hành động</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="table-checkbox"><input type="checkbox" class="row-check"></td>
+                <td><a href="chi-tiet.html" style="font-weight:500;">HD-20260403-015</a></td>
+                <td class="text-truncate" style="max-width:260px;" title="Hỏi về quy định miễn thuế TNDN cho DNNVV năm đầu thành lập theo Nghị định 80/2021/NĐ-CP và hướng dẫn tại Thông tư 40/2022/TT-BTC">Hỏi về quy định miễn thuế TNDN cho DNNVV năm đầu thành lập theo Nghị định 80/2021/NĐ-CP...</td>
+                <td>Thuế</td>
+                <td>Nguyễn Văn Hùng</td>
+                <td><span class="badge-channel badge-cong">Cổng PLQG</span></td>
+                <td><span class="badge badge-info">🔵 Mới</span></td>
+                <td><span class="sla-badge sla-normal">● Còn 5 ngày</span></td>
+                <td>03/04/2026 14:22</td>
+                <td>08/04/2026</td>
+                <td class="cell-actions">
+                  <a href="chi-tiet.html" class="action-btn">Xem</a>
+                  <button class="action-btn" title="Sửa">Sửa</button>
+                  <button class="action-btn action-danger">Xóa</button>
+                </td>
+              </tr>
+              <tr>
+                <td class="table-checkbox"><input type="checkbox" class="row-check"></td>
+                <td><a href="chi-tiet.html" style="font-weight:500;">HD-20260403-014</a></td>
+                <td class="text-truncate" style="max-width:260px;" title="Tư vấn về hợp đồng lao động thời vụ cho người lao động nước ngoài tại khu công nghiệp theo quy định mới của Bộ luật Lao động 2019">Tư vấn về hợp đồng lao động thời vụ cho người lao động nước ngoài tại khu công nghiệp...</td>
+                <td>Lao động</td>
+                <td>Trần Thị Mai</td>
+                <td><span class="badge-channel badge-dvc">DVC</span></td>
+                <td><span class="badge badge-warning">🟡 Đang xử lý</span></td>
+                <td><span class="sla-badge sla-warning">🟡 Còn 2 ngày</span></td>
+                <td>03/04/2026 10:15</td>
+                <td>05/04/2026</td>
+                <td class="cell-actions">
+                  <a href="chi-tiet.html" class="action-btn">Xem</a>
+                  <button class="action-btn" title="Sửa">Sửa</button>
+                  <button class="action-btn action-danger">Xóa</button>
+                </td>
+              </tr>
+              <tr>
+                <td class="table-checkbox"><input type="checkbox" class="row-check"></td>
+                <td><a href="chi-tiet.html" style="font-weight:500;">HD-20260403-013</a></td>
+                <td class="text-truncate" style="max-width:260px;" title="Quy trình chuyển nhượng quyền sử dụng đất tại khu công nghiệp trong trường hợp DN bị giải thể">Quy trình chuyển nhượng quyền sử dụng đất tại khu công nghiệp trong trường hợp DN bị giải thể...</td>
+                <td>Đất đai</td>
+                <td>Lê Hoàng Nam</td>
+                <td><span class="badge-channel badge-tructiep">Trực tiếp</span></td>
+                <td><span class="badge" style="background:#FFEDD5;color:#C2410C;">🟠 Chờ phê duyệt</span></td>
+                <td><span class="sla-badge sla-near">🟠 Còn 1 ngày</span></td>
+                <td>03/04/2026 08:30</td>
+                <td>04/04/2026</td>
+                <td class="cell-actions">
+                  <a href="chi-tiet.html" class="action-btn">Xem</a>
+                </td>
+              </tr>
+              <tr>
+                <td class="table-checkbox"><input type="checkbox" class="row-check"></td>
+                <td><a href="chi-tiet.html" style="font-weight:500;">HD-20260402-012</a></td>
+                <td class="text-truncate" style="max-width:260px;" title="Hướng dẫn thủ tục đăng ký sở hữu trí tuệ cho nhãn hiệu sản phẩm mới tại Cục SHTT theo Luật SHTT 2005 sửa đổi">Hướng dẫn thủ tục đăng ký sở hữu trí tuệ cho nhãn hiệu sản phẩm mới tại Cục SHTT...</td>
+                <td>SHTT</td>
+                <td>Phạm Đức Anh</td>
+                <td><span class="badge-channel badge-cong">Cổng PLQG</span></td>
+                <td><span class="badge badge-success">● Đã duyệt</span></td>
+                <td><span class="sla-badge sla-normal">● Đúng hạn</span></td>
+                <td>02/04/2026 16:45</td>
+                <td>07/04/2026</td>
+                <td class="cell-actions">
+                  <a href="chi-tiet.html" class="action-btn">Xem</a>
+                </td>
+              </tr>
+              <tr>
+                <td class="table-checkbox"><input type="checkbox" class="row-check"></td>
+                <td><a href="chi-tiet.html" style="font-weight:500;">HD-20260402-011</a></td>
+                <td class="text-truncate" style="max-width:260px;" title="Vướng mắc trong quá trình giải quyết tranh chấp thương mại quốc tế theo CISG và Luật Trọng tài thương mại 2010">Vướng mắc trong quá trình giải quyết tranh chấp thương mại quốc tế theo CISG...</td>
+                <td>Thương mại</td>
+                <td>Công ty CP XNK Đông Á</td>
+                <td><span class="badge-channel badge-hethong">Hệ thống khác</span></td>
+                <td><span class="badge" style="background:#FFEDD5;color:#C2410C;">🟠 Chờ phê duyệt</span></td>
+                <td><span class="sla-badge sla-overdue">🔴 Quá hạn 1 ngày</span></td>
+                <td>02/04/2026 11:20</td>
+                <td>01/04/2026</td>
+                <td class="cell-actions">
+                  <a href="chi-tiet.html" class="action-btn">Xem</a>
+                </td>
+              </tr>
+              <tr>
+                <td class="table-checkbox"><input type="checkbox" class="row-check"></td>
+                <td><a href="chi-tiet.html" style="font-weight:500;">HD-20260401-010</a></td>
+                <td class="text-truncate" style="max-width:260px;" title="Tư vấn thành lập chi nhánh công ty nước ngoài tại Việt Nam theo Luật Đầu tư 2020">Tư vấn thành lập chi nhánh công ty nước ngoài tại Việt Nam theo Luật Đầu tư 2020...</td>
+                <td>Đầu tư</td>
+                <td>Nexus Trading Co., Ltd</td>
+                <td><span class="badge-channel badge-dvc">DVC</span></td>
+                <td><span class="badge badge-purple">🟣 Công khai</span></td>
+                <td><span class="sla-badge sla-normal">● Đúng hạn</span></td>
+                <td>01/04/2026 09:00</td>
+                <td>06/04/2026</td>
+                <td class="cell-actions">
+                  <a href="chi-tiet.html" class="action-btn">Xem</a>
+                </td>
+              </tr>
+              <tr>
+                <td class="table-checkbox"><input type="checkbox" class="row-check"></td>
+                <td><a href="chi-tiet.html" style="font-weight:500;">HD-20260401-009</a></td>
+                <td class="text-truncate" style="max-width:260px;" title="Hỏi về quy định bảo hiểm xã hội bắt buộc cho lao động part-time và lao động thời vụ theo NĐ 115/2015/NĐ-CP">Hỏi về quy định bảo hiểm xã hội bắt buộc cho lao động part-time và lao động thời vụ...</td>
+                <td>Lao động</td>
+                <td>Cty TNHH Hòa Bình GF</td>
+                <td><span class="badge-channel badge-cong">Cổng PLQG</span></td>
+                <td><span class="badge badge-info">🔵 Mới</span></td>
+                <td><span class="sla-badge sla-normal">● Còn 4 ngày</span></td>
+                <td>01/04/2026 07:30</td>
+                <td>06/04/2026</td>
+                <td class="cell-actions">
+                  <a href="chi-tiet.html" class="action-btn">Xem</a>
+                  <button class="action-btn" title="Sửa">Sửa</button>
+                  <button class="action-btn action-danger">Xóa</button>
+                </td>
+              </tr>
+              <tr>
+                <td class="table-checkbox"><input type="checkbox" class="row-check"></td>
+                <td><a href="chi-tiet.html" style="font-weight:500;">HD-20260331-008</a></td>
+                <td class="text-truncate" style="max-width:260px;" title="Chính sách ưu đãi đầu tư tại vùng kinh tế trọng điểm miền Trung cho DN hoạt động trong lĩnh vực công nghệ cao">Chính sách ưu đãi đầu tư tại vùng kinh tế trọng điểm miền Trung cho DN hoạt động...</td>
+                <td>Đầu tư</td>
+                <td>—</td>
+                <td><span class="badge-channel badge-tructiep">Trực tiếp</span></td>
+                <td><span class="badge" style="color:var(--color-text-secondary);">⚫ Hoàn thành</span></td>
+                <td>—</td>
+                <td>31/03/2026 14:00</td>
+                <td>—</td>
+                <td class="cell-actions">
+                  <a href="chi-tiet.html" class="action-btn">Xem</a>
+                </td>
+              </tr>
+              <tr>
+                <td class="table-checkbox"><input type="checkbox" class="row-check"></td>
+                <td><a href="chi-tiet.html" style="font-weight:500;">HD-20260330-007</a></td>
+                <td class="text-truncate" style="max-width:260px;" title="Yêu cầu tư vấn về điều kiện kinh doanh lĩnh vực giáo dục nghề nghiệp theo Luật Giáo dục nghề nghiệp 2014">Yêu cầu tư vấn về điều kiện kinh doanh lĩnh vực giáo dục nghề nghiệp theo Luật GDNN 2014...</td>
+                <td>DN</td>
+                <td>Phan Minh Tuấn</td>
+                <td><span class="badge-channel badge-dvc">DVC</span></td>
+                <td><span class="badge badge-warning">🟡 Đang xử lý</span></td>
+                <td><span class="sla-badge sla-critical">⚫ Quá hạn nghiêm trọng</span></td>
+                <td>30/03/2026 09:15</td>
+                <td>28/03/2026</td>
+                <td class="cell-actions">
+                  <a href="chi-tiet.html" class="action-btn">Xem</a>
+                  <button class="action-btn" title="Sửa">Sửa</button>
+                </td>
+              </tr>
+              <tr>
+                <td class="table-checkbox"><input type="checkbox" class="row-check"></td>
+                <td><a href="chi-tiet.html" style="font-weight:500;">HD-20260329-006</a></td>
+                <td class="text-truncate" style="max-width:260px;" title="Các bước đăng ký thay đổi nội dung đăng ký kinh doanh khi chuyển đổi loại hình DN theo Luật DN 2020">Các bước đăng ký thay đổi nội dung ĐKKD khi chuyển đổi loại hình DN theo Luật DN 2020...</td>
+                <td>DN</td>
+                <td>Vũ Thị Hồng Ngọc</td>
+                <td><span class="badge-channel badge-cong">Cổng PLQG</span></td>
+                <td><span class="badge" style="background:#FEF2F2;color:#DC2626;opacity:0.7;">🔴 Hủy</span></td>
+                <td>—</td>
+                <td>29/03/2026 16:40</td>
+                <td>—</td>
+                <td class="cell-actions">
+                  <a href="chi-tiet.html" class="action-btn">Xem</a>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- Pagination — §MH-02.1 Thành phần 7 -->
+        <div style="padding:0 24px;">
+          <div class="pagination">
+            <div class="pagination-info">
+              Hiển thị 1-20 / 156 kết quả
+            </div>
+            <div class="pagination-size"><label>Hiển thị</label><select class="form-control" style="width:auto;display:inline-block;padding:2px 8px;height:28px;font-size:12px"><option>10</option><option selected>20</option><option>50</option><option>100</option></select><span>/ trang</span></div>
+            <div class="pagination-pages">
+              <button class="page-btn" disabled>‹</button>
+              <button class="page-btn active">1</button>
+              <button class="page-btn">2</button>
+              <button class="page-btn">3</button>
+              <button class="page-btn">...</button>
+              <button class="page-btn">8</button>
+              <button class="page-btn">›</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <!-- Drawer: Thêm mới hỏi đáp pháp lý — §MH-02.1 Thành phần 6 -->
+  <div class="drawer-backdrop" id="drawerBackdrop">
+    <div class="drawer">
+      <div class="drawer-header">
+        <span class="drawer-title">Thêm mới hỏi đáp pháp lý</span>
+        <button class="modal-close" id="drawerClose">✕</button>
+      </div>
+      <div class="drawer-body">
+        <div class="form-group">
+          <label class="form-label">Mã hỏi đáp</label>
+          <input type="text" class="form-control" value="Tự động sinh khi lưu" disabled style="background:#f3f4f6">
+        </div>
+        <div class="form-group">
+          <label class="form-label">Nội dung câu hỏi <span class="required">*</span></label>
+          <textarea class="form-control" rows="4" placeholder="Nhập nội dung câu hỏi..."></textarea>
+          <div class="form-hint">0 / 5,000 ký tự</div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label class="form-label">Lĩnh vực pháp lý <span class="required">*</span></label>
+            <select class="form-control">
+              <option value="">— Chọn lĩnh vực —</option>
+              <option>Thuế</option><option>Lao động</option><option>Đất đai</option>
+              <option>Doanh nghiệp</option><option>Thương mại</option><option>SHTT</option>
+              <option>Đầu tư</option><option>Hình sự kinh tế</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label class="form-label">Kênh tiếp nhận <span class="required">*</span></label>
+            <select class="form-control">
+              <option>DVC</option>
+              <option>Cổng PLQG</option>
+              <option>Trực tiếp</option>
+              <option>Hệ thống khác</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label class="form-label">Tên người gửi</label>
+            <input type="text" class="form-control" placeholder="Nhập tên người gửi">
+          </div>
+          <div class="form-group">
+            <label class="form-label">Email người gửi</label>
+            <input type="email" class="form-control" placeholder="email@example.com">
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label class="form-label">Số điện thoại người gửi</label>
+            <input type="tel" class="form-control" placeholder="0xxx xxx xxx">
+          </div>
+          <div class="form-group">
+            <label class="form-label">Doanh nghiệp</label>
+            <input type="text" class="form-control" placeholder="Tìm kiếm DN (MST hoặc tên)...">
+            <div class="form-hint">Gợi ý tự động khi nhập ≥ 3 ký tự</div>
+          </div>
+        </div>
+        <div class="form-group">
+          <label class="form-label">File đính kèm</label>
+          <div class="upload-zone">
+            <div class="upload-icon">⊳</div>
+            <div>Kéo thả file hoặc <a href="#">nhấn để chọn</a></div>
+            <div style="font-size:11px;color:var(--color-text-disabled);margin-top:4px;">Tối đa 20MB/file. Định dạng: doc, docx, xls, xlsx, pdf</div>
+          </div>
+        </div>
+      </div>
+      <div class="drawer-footer">
+        <button class="btn btn-secondary" id="drawerCancel">Hủy</button>
+        <button class="btn btn-primary">Lưu</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // Drawer toggle
+    document.getElementById('btnThemMoi')?.addEventListener('click', () => {
+      document.getElementById('drawerBackdrop').classList.add('show');
+    });
+    document.getElementById('drawerClose')?.addEventListener('click', () => {
+      document.getElementById('drawerBackdrop').classList.remove('show');
+    });
+    document.getElementById('drawerCancel')?.addEventListener('click', () => {
+      document.getElementById('drawerBackdrop').classList.remove('show');
+    });
+  </script>
+</body>
+</html>

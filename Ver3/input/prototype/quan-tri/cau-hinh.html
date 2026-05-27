@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cấu hình hệ thống — PM hỗ trợ pháp lý doanh nghiệp</title>
+  <meta name="description" content="Cấu hình hệ thống">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/design-system.css">
+  <link rel="stylesheet" href="../css/layout.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <script src="../js/shell.js" defer></script>
+  <script src="../js/app.js" defer></script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Bỏ qua đến nội dung chính</a>
+  <div class="viewport-warning"><span class="icon">🖥️</span><div class="message">Hệ thống yêu cầu màn hình tối thiểu 1024px.<br>Vui lòng sử dụng máy tính.</div></div>
+  <div class="app-shell">
+    <aside class="sidebar" data-shell></aside>
+    <header class="topbar" data-shell></header>
+    <main class="content" id="main-content">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../dashboard.html">Trang chủ</a><span class="separator">›</span>
+        <a href="#">Quản trị hệ thống</a><span class="separator">›</span>
+        <span class="current">Cấu hình hệ thống</span>
+      </nav>
+
+      <div class="page-header">
+        <h1 class="page-title">Cấu hình hệ thống</h1>
+        <div class="page-actions">
+          <button class="btn btn-primary btn-sm">Lưu thay đổi</button>
+        </div>
+      </div>
+
+      <div class="tabs">
+        <button class="tab active">Thời hạn xử lý / SLA</button>
+        <button class="tab">Phân công mặc định</button>
+        <button class="tab">Mẫu phản hồi</button>
+        <button class="tab">Quy trình hỗ trợ</button>
+      </div>
+
+      <div style="margin-top:24px">
+        <div class="card">
+          <div class="card-header"><span class="card-title">Cấu hình thời hạn xử lý (SLA)</span></div>
+          <div class="card-body">
+            <table class="data-table">
+              <thead><tr><th>Module</th><th>Loại nghiệp vụ</th><th>Thời hạn (ngày LV)</th><th>Ngưỡng cảnh báo (%)</th><th>Hành động</th></tr></thead>
+              <tbody>
+                <tr><td>Hỏi đáp</td><td>Phản hồi câu hỏi</td><td><input type="number" class="form-control" value="10" style="width:80px"></td><td><input type="number" class="form-control" value="80" style="width:80px"></td><td><button class="action-btn">Lưu</button></td></tr>
+                <tr><td>Vụ việc</td><td>Xử lý hồ sơ VV</td><td><input type="number" class="form-control" value="10" style="width:80px"></td><td><input type="number" class="form-control" value="80" style="width:80px"></td><td><button class="action-btn">Lưu</button></td></tr>
+                <tr><td>Chi trả</td><td>Thẩm định chi phí</td><td><input type="number" class="form-control" value="15" style="width:80px"></td><td><input type="number" class="form-control" value="75" style="width:80px"></td><td><button class="action-btn">Lưu</button></td></tr>
+                <tr><td>Phê duyệt</td><td>Phê duyệt chung</td><td><input type="number" class="form-control" value="3" style="width:80px"></td><td><input type="number" class="form-control" value="90" style="width:80px"></td><td><button class="action-btn">Lưu</button></td></tr>
+                <tr><td>Tư vấn viên</td><td>Thẩm định hồ sơ tư vấn viên</td><td><input type="number" class="form-control" value="20" style="width:80px"></td><td><input type="number" class="form-control" value="80" style="width:80px"></td><td><button class="action-btn">Lưu</button></td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+    </main>
+  </div>
+</body>
+</html>

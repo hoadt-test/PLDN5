@@ -1,0 +1,204 @@
+- generic [ref=e1]:
+  - generic [ref=e3]:
+    - link "Bỏ qua đến nội dung chính" [ref=e54] [cursor=pointer]:
+      - /url: "#main-content"
+    - generic [ref=e55]:
+      - complementary [ref=e56]:
+        - generic [ref=e57]:
+          - img [ref=e59]
+          - generic [ref=e62]:
+            - text: Hỗ trợ pháp lý doanh nghiệp
+            - text: Bộ Tư pháp
+        - navigation [ref=e63]:
+          - button "Tổng quan" [ref=e64]:
+            - img [ref=e66]
+            - generic [ref=e71]: Tổng quan
+          - button "Quản lý hỏi đáp pháp lý" [ref=e72] [cursor=pointer]:
+            - img [ref=e74]
+            - generic [ref=e78]: Quản lý hỏi đáp pháp lý
+          - button "Quản lý đào tạo, tập huấn ▶" [ref=e79] [cursor=pointer]:
+            - img [ref=e81]
+            - generic [ref=e84]: Quản lý đào tạo, tập huấn
+            - generic [ref=e85]: ▶
+          - button "Quản lý chuyên gia / tư vấn viên" [ref=e86] [cursor=pointer]:
+            - img [ref=e88]
+            - generic [ref=e91]: Quản lý chuyên gia / tư vấn viên
+          - button "Quản lý vụ việc hỗ trợ pháp lý" [ref=e92] [cursor=pointer]:
+            - img [ref=e94]
+            - generic [ref=e97]: Quản lý vụ việc hỗ trợ pháp lý
+          - button "Quản lý chi trả chi phí" [ref=e98] [cursor=pointer]:
+            - img [ref=e100]
+            - generic [ref=e103]: Quản lý chi trả chi phí
+          - button "Quản lý doanh nghiệp được hỗ trợ" [ref=e104] [cursor=pointer]:
+            - img [ref=e106]
+            - generic [ref=e113]: Quản lý doanh nghiệp được hỗ trợ
+          - button "Đánh giá hiệu quả hỗ trợ pháp lý" [ref=e114] [cursor=pointer]:
+            - img [ref=e116]
+            - generic [ref=e118]: Đánh giá hiệu quả hỗ trợ pháp lý
+          - button "Quản lý thư viện biểu mẫu" [ref=e119]:
+            - img [ref=e121]
+            - generic [ref=e123]: Quản lý thư viện biểu mẫu
+          - button "Quản lý tư vấn ▶" [ref=e124] [cursor=pointer]:
+            - img [ref=e126]
+            - generic [ref=e129]: Quản lý tư vấn
+            - generic [ref=e130]: ▶
+          - button "Quản lý chương trình hỗ trợ pháp lý doanh nghiệp" [ref=e131] [cursor=pointer]:
+            - img [ref=e133]
+            - generic [ref=e135]: Quản lý chương trình hỗ trợ pháp lý doanh nghiệp
+          - button "Báo cáo thống kê" [ref=e136] [cursor=pointer]:
+            - img [ref=e138]
+            - generic [ref=e144]: Báo cáo thống kê
+          - button "Quản trị hệ thống ▶" [ref=e145] [cursor=pointer]:
+            - img [ref=e147]
+            - generic [ref=e150]: Quản trị hệ thống
+            - generic [ref=e151]: ▶
+      - banner [ref=e152]:
+        - button "Thu gọn menu" [ref=e153] [cursor=pointer]:
+          - img [ref=e154]
+        - generic [ref=e155]: Bộ Tư pháp — Cục Bổ trợ tư pháp
+        - generic [ref=e156]:
+          - button "Thông báo" [ref=e157] [cursor=pointer]:
+            - img [ref=e158]
+            - generic [ref=e161]: "9"
+          - generic [ref=e162] [cursor=pointer]:
+            - generic [ref=e163]: LĐ
+            - generic [ref=e164]:
+              - generic [ref=e165]: Lãnh đạo ĐP
+              - generic [ref=e166]: LANH_DAO_DP
+      - main [ref=e167]:
+        - generic [ref=e1050]:
+          - navigation [ref=e1051]:
+            - list [ref=e1052]:
+              - listitem [ref=e1053]: Trang chủ
+              - listitem [ref=e1054]: /
+              - listitem [ref=e1055]:
+                - generic [ref=e1056]: Hỏi đáp
+              - listitem [ref=e1057]: /
+              - listitem [ref=e1058]:
+                - generic [ref=e1059]: Quản lý hỏi đáp
+              - listitem [ref=e1060]: /
+              - listitem [ref=e1061]: "Chi tiết #HD-20260417-004"
+          - generic [ref=e1062]:
+            - generic [ref=e1064]:
+              - button "arrow-left Quay lại" [ref=e1066] [cursor=pointer]:
+                - img "arrow-left" [ref=e1068]:
+                  - img [ref=e1069]
+                - generic [ref=e1071]: Quay lại
+              - 'heading "Chi tiết Hỏi đáp #HD-20260417-004" [level=5] [ref=e1073]'
+              - generic [ref=e1075]: Đã duyệt
+              - generic "0% thời hạn đã dùng" [ref=e1078]: Còn 12 ngày LV
+            - button "Công khai lên Cổng PLQG" [ref=e1082] [cursor=pointer]:
+              - generic [ref=e1083]: Công khai lên Cổng PLQG
+          - generic [ref=e1084]:
+            - generic [ref=e1086]:
+              - img "check" [ref=e1088]:
+                - img [ref=e1089]
+              - generic [ref=e1093]: Mới
+            - generic [ref=e1096]:
+              - img "check" [ref=e1098]:
+                - img [ref=e1099]
+              - generic [ref=e1103]: Tiếp nhận
+            - generic [ref=e1106]:
+              - img "check" [ref=e1108]:
+                - img [ref=e1109]
+              - generic [ref=e1113]: Đang xử lý
+            - generic [ref=e1116]:
+              - img "check" [ref=e1118]:
+                - img [ref=e1119]
+              - generic [ref=e1123]: Chờ duyệt
+            - generic [ref=e1126]:
+              - generic [ref=e1128]: "5"
+              - generic [ref=e1131]: Đã duyệt
+            - generic [ref=e1134]:
+              - generic [ref=e1136]: "6"
+              - generic [ref=e1139]: Công khai/HT
+          - generic [ref=e1140]:
+            - generic [ref=e1141]:
+              - button "expanded Thông tin câu hỏi" [expanded] [ref=e1142] [cursor=pointer]:
+                - img "expanded" [ref=e1144]:
+                  - img [ref=e1145]
+                - generic [ref=e1147]: Thông tin câu hỏi
+              - table [ref=e1152]:
+                - rowgroup [ref=e1153]:
+                  - row "Mã hỏi đáp HD-20260417-004 Tiêu đề QA-R2 Batch Approve B" [ref=e1154]:
+                    - rowheader "Mã hỏi đáp" [ref=e1155]
+                    - cell "HD-20260417-004" [ref=e1156]
+                    - rowheader "Tiêu đề" [ref=e1157]
+                    - cell "QA-R2 Batch Approve B" [ref=e1158]
+                  - 'row "Nội dung Nội dung test cho câu hỏi: QA-R2 Batch Approve B" [ref=e1159]':
+                    - rowheader "Nội dung" [ref=e1160]
+                    - 'cell "Nội dung test cho câu hỏi: QA-R2 Batch Approve B" [ref=e1161]':
+                      - generic [ref=e1163]: "Nội dung test cho câu hỏi: QA-R2 Batch Approve B"
+                  - row "Lĩnh vực PL Hành chính Kênh tiếp nhận Trực tiếp Ngày tạo 17/04/2026 14:53" [ref=e1164]:
+                    - rowheader "Lĩnh vực PL" [ref=e1165]
+                    - cell "Hành chính" [ref=e1166]
+                    - rowheader "Kênh tiếp nhận" [ref=e1167]
+                    - cell "Trực tiếp" [ref=e1168]:
+                      - generic [ref=e1170]: Trực tiếp
+                    - rowheader "Ngày tạo" [ref=e1171]
+                    - cell "17/04/2026 14:53" [ref=e1172]
+                  - row "Tên người gửi QA Auto Email SĐT" [ref=e1173]:
+                    - rowheader "Tên người gửi" [ref=e1174]
+                    - cell "QA Auto" [ref=e1175]
+                    - rowheader "Email" [ref=e1176]
+                    - cell [ref=e1177]
+                    - rowheader "SĐT" [ref=e1178]
+                    - cell [ref=e1179]
+            - generic [ref=e1180]:
+              - button "expanded Thông tin xử lý" [expanded] [ref=e1181] [cursor=pointer]:
+                - img "expanded" [ref=e1183]:
+                  - img [ref=e1184]
+                - generic [ref=e1186]: Thông tin xử lý
+              - table [ref=e1191]:
+                - rowgroup [ref=e1192]:
+                  - row "Người tiếp nhận Cán bộ TW Ngày tiếp nhận 17/04/2026 14:53 Người xử lý Cán bộ TW" [ref=e1193]:
+                    - rowheader "Người tiếp nhận" [ref=e1194]
+                    - cell "Cán bộ TW" [ref=e1195]
+                    - rowheader "Ngày tiếp nhận" [ref=e1196]
+                    - cell "17/04/2026 14:53" [ref=e1197]
+                    - rowheader "Người xử lý" [ref=e1198]
+                    - cell "Cán bộ TW" [ref=e1199]
+                  - row "Thời hạn SLA 05/05/2026 14:53 Người duyệt Lãnh đạo TW Ngày duyệt 17/04/2026 14:54" [ref=e1200]:
+                    - rowheader "Thời hạn SLA" [ref=e1201]
+                    - cell "05/05/2026 14:53" [ref=e1202]
+                    - rowheader "Người duyệt" [ref=e1203]
+                    - cell "Lãnh đạo TW" [ref=e1204]
+                    - rowheader "Ngày duyệt" [ref=e1205]
+                    - cell "17/04/2026 14:54" [ref=e1206]
+                  - row "Lý do từ chối —" [ref=e1207]:
+                    - rowheader "Lý do từ chối" [ref=e1208]
+                    - cell "—" [ref=e1209]
+                  - row "Ghi chú" [ref=e1210]:
+                    - rowheader "Ghi chú" [ref=e1211]
+                    - cell [ref=e1212]
+            - generic [ref=e1213]:
+              - button "expanded Danh sách phản hồi (1)" [expanded] [ref=e1214] [cursor=pointer]:
+                - img "expanded" [ref=e1216]:
+                  - img [ref=e1217]
+                - generic [ref=e1219]: Danh sách phản hồi (1)
+              - generic [ref=e1222]:
+                - heading "Lịch sử phản hồi" [level=5] [ref=e1223]
+                - generic [ref=e1224]:
+                  - generic [ref=e1225]:
+                    - strong [ref=e1228]: "#1"
+                    - generic [ref=e1230]: Đã gửi
+                    - generic [ref=e1232]: Cán bộ TW — 17/04/2026 14:53
+                  - generic [ref=e1233]: Phản hồi tự động cho batch approve test
+            - button "collapsed Lịch sử xử lý" [ref=e1235] [cursor=pointer]:
+              - img "collapsed" [ref=e1237]:
+                - img [ref=e1238]
+              - generic [ref=e1240]: Lịch sử xử lý
+  - generic [ref=e1241]:
+    - dialog "Công khai lên Cổng PLQG?":
+      - generic [ref=e1244]:
+        - generic [ref=e1245]:
+          - img "exclamation-circle" [ref=e1246]:
+            - img [ref=e1247]
+          - generic [ref=e1249]:
+            - generic [ref=e1250]: Công khai lên Cổng PLQG?
+            - generic [ref=e1251]: Phản hồi của câu hỏi HD-20260417-004 sẽ được đăng lên Cổng Pháp luật Quốc gia.
+        - generic [ref=e1252]:
+          - button "Hủy" [ref=e1253] [cursor=pointer]:
+            - generic [ref=e1254]: Hủy
+          - button "Công khai" [active] [ref=e1255] [cursor=pointer]:
+            - generic [ref=e1256]: Công khai

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tư vấn Chuyên sâu — PM hỗ trợ pháp lý doanh nghiệp</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/design-system.css"><link rel="stylesheet" href="../css/layout.css"><link rel="stylesheet" href="../css/components.css">
+  <script src="../js/shell.js" defer></script><script src="../js/app.js" defer></script>
+  <meta name="description" content="Quản lý tư vấn chuyên sâu">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Bỏ qua đến nội dung chính</a>
+<div class="viewport-warning"><span class="icon">🖥️</span><div class="message">Yêu cầu ≥ 1024px</div></div>
+<div class="app-shell">
+  <aside class="sidebar" data-shell></aside><header class="topbar" data-shell></header>
+  <main class="content" id="main-content">
+    <nav class="breadcrumb" aria-label="Breadcrumb"><a href="../dashboard.html">Trang chủ</a><span class="separator">›</span><span class="current">Tư vấn chuyên sâu</span></nav>
+    <div class="page-header"><h1 class="page-title">Quản lý tư vấn chuyên sâu</h1><div class="page-actions"><button class="btn btn-secondary btn-sm">Xuất Excel</button><button class="btn btn-primary">+ Thêm mới</button></div></div>
+
+    <!-- Tabs: khớp với trạng thái trong bảng -->
+    <div class="tabs">
+      <div class="tab active">Chờ xử lý <span class="count" style="background:var(--color-danger);color:#fff;padding:1px 6px;border-radius:10px">5</span></div>
+      <div class="tab">Đang tư vấn <span class="count">12</span></div>
+      <div class="tab">Hoàn thành <span class="count">45</span></div>
+    </div>
+
+    <div class="filter-bar">
+      <div class="filter-group" style="flex:1"><label>Tìm kiếm</label><input type="text" class="form-control search" placeholder="Mã, nội dung, tên DN..."></div>
+      <div class="filter-group"><label>Chuyên gia</label><select class="form-control"><option>Tất cả</option><option>TS. Phạm Ngọc Bích</option><option>PGS.TS. Lê Thị Hoa</option></select></div>
+      <div class="filter-group"><label>Lĩnh vực</label><select class="form-control"><option>Tất cả</option><option>Lao động</option><option>Đất đai</option><option>Thuế</option></select></div>
+      <div class="filter-group" style="align-self:flex-end"><button class="btn btn-primary btn-sm">Tìm kiếm</button></div>
+      <div class="filter-group" style="align-self:flex-end"><button class="btn btn-ghost btn-sm">↻ Xóa bộ lọc</button></div>
+    </div>
+
+    <div class="card">
+      <div class="data-table-wrapper">
+        <table class="data-table">
+          <thead><tr><th class="table-checkbox"><input type="checkbox"></th><th>Mã</th><th style="min-width:160px">Tên doanh nghiệp</th><th>Chuyên gia</th><th>Lĩnh vực</th><th style="min-width:200px">Tóm tắt</th><th>Trạng thái</th><th>Ngày tư vấn</th><th>Hành động</th></tr></thead>
+          <tbody>
+            <tr><td class="table-checkbox"><input type="checkbox"></td><td style="font-weight:500">TVCS-20260401-001</td><td>CTCP ABC Solutions</td><td>TS. Phạm Ngọc Bích</td><td>Thuế</td><td style="font-size:12px">Tư vấn về nghĩa vụ thuế TNDN đối với chi nhánh...</td><td><span class="badge" style="background:#FEF3C7;color:#D97706">Chờ xử lý</span></td><td>01/04/2026</td><td class="cell-actions"><a href="chi-tiet.html" class="action-btn">Xem</a><button class="action-btn">Sửa</button><button class="action-btn">Phân công</button></td></tr>
+            <tr><td class="table-checkbox"><input type="checkbox"></td><td style="font-weight:500">TVCS-20260328-003</td><td>Cty TNHH Minh Quang</td><td>—</td><td>Lao động</td><td style="font-size:12px">Tranh chấp HĐ lao động với người lao động nước ngoài...</td><td><span class="badge" style="background:#FEF3C7;color:#D97706">Chờ xử lý</span></td><td>28/03/2026</td><td class="cell-actions"><a href="chi-tiet.html" class="action-btn">Xem</a><button class="action-btn">Sửa</button><button class="action-btn">Phân công</button></td></tr>
+            <tr><td class="table-checkbox"><input type="checkbox"></td><td style="font-weight:500">TVCS-20260325-005</td><td>DNTN Phúc Thành</td><td>PGS.TS. Lê Thị Hoa</td><td>Đất đai</td><td style="font-size:12px">Xử lý tranh chấp ranh giới đất liền kề...</td><td><span class="badge" style="background:#DBEAFE;color:#1D4ED8">Đang tư vấn</span></td><td>25/03/2026</td><td class="cell-actions"><a href="chi-tiet.html" class="action-btn">Xem</a><button class="action-btn">Sửa</button></td></tr>
+            <tr><td class="table-checkbox"><input type="checkbox"></td><td style="font-weight:500">TVCS-20260320-007</td><td>Cty CP Thành Đạt</td><td>TS. Phạm Ngọc Bích</td><td>Doanh nghiệp</td><td style="font-size:12px">Tư vấn thủ tục chuyển nhượng vốn góp trong LLC...</td><td><span class="badge" style="background:#DBEAFE;color:#1D4ED8">Đang tư vấn</span></td><td>20/03/2026</td><td class="cell-actions"><a href="chi-tiet.html" class="action-btn">Xem</a><button class="action-btn">Sửa</button></td></tr>
+            <tr><td class="table-checkbox"><input type="checkbox"></td><td style="font-weight:500">TVCS-20260315-009</td><td>CTCP Xuân Hòa</td><td>PGS.TS. Lê Thị Hoa</td><td>Đất đai</td><td style="font-size:12px">Cấp giấy CN quyền sử dụng đất cho dự án KCN...</td><td><span class="badge" style="background:#D1FAE5;color:#059669">Hoàn thành tư vấn</span></td><td>15/03/2026</td><td class="cell-actions"><a href="chi-tiet.html" class="action-btn">Xem</a></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="pagination" style="padding:12px 24px">
+        <span class="pagination-info">Hiển thị 1-5 / 62 kết quả</span>
+        <div class="pagination-pages">
+          <button class="btn btn-sm" disabled>‹</button>
+          <button class="btn btn-sm btn-primary">1</button>
+          <button class="btn btn-sm">2</button>
+          <button class="btn btn-sm">3</button>
+          <button class="btn btn-sm">›</button>
+        </div>
+        <div class="pagination-size"><span>Hiển thị</span><select class="form-control" style="width:auto"><option>10/trang</option><option selected>20/trang</option><option>50/trang</option><option>100/trang</option></select><span>/ trang</span></div>
+      </div>
+    </div>
+  </main>
+</div>
+</body></html>

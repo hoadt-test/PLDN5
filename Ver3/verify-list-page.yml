@@ -1,0 +1,28 @@
+- generic [ref=e5]:
+  - generic [ref=e6]:
+    - img [ref=e8]
+    - generic [ref=e11]:
+      - text: Phần mềm Hỗ trợ Pháp lý
+      - text: Doanh nghiệp
+  - generic [ref=e12]:
+    - generic [ref=e13]:
+      - generic [ref=e14]: Tên đăng nhập *
+      - textbox "Nhập tên đăng nhập" [ref=e15]
+    - generic [ref=e16]:
+      - generic [ref=e17]: Mật khẩu *
+      - generic [ref=e18]:
+        - textbox "Nhập mật khẩu" [ref=e19]
+        - img "eye-invisible" [ref=e21] [cursor=pointer]:
+          - img [ref=e22]
+    - generic [ref=e25]:
+      - generic [ref=e26] [cursor=pointer]:
+        - checkbox "Ghi nhớ đăng nhập" [ref=e27]
+        - text: Ghi nhớ đăng nhập
+      - link "Quên mật khẩu?" [ref=e28] [cursor=pointer]:
+        - /url: /auth/forgot-password
+    - button "Đăng nhập" [ref=e29] [cursor=pointer]
+  - generic [ref=e31]: hoặc
+  - button "Đăng nhập bằng VNeID" [ref=e32] [cursor=pointer]:
+    - img [ref=e33]
+    - text: Đăng nhập bằng VNeID
+  - generic [ref=e36]: © 2026 Phần mềm hỗ trợ pháp lý doanh nghiệp · Phiên bản 1.0

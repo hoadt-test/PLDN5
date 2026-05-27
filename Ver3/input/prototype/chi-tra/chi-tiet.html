@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chi tiết Hồ sơ Chi trả — PM hỗ trợ pháp lý doanh nghiệp</title>
+  <meta name="description" content="Chi tiết hồ sơ chi trả chi phí tư vấn pháp lý">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/design-system.css">
+  <link rel="stylesheet" href="../css/layout.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <script src="../js/shell.js" defer></script>
+  <script src="../js/app.js" defer></script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Bỏ qua đến nội dung chính</a>
+  <div class="viewport-warning"><span class="icon">🖥️</span><div class="message">Yêu cầu ≥ 1024px</div></div>
+  <div class="app-shell">
+    <aside class="sidebar" data-shell></aside>
+    <header class="topbar" data-shell></header>
+    <main class="content" id="main-content">
+      <!-- Breadcrumb (C01) -->
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../dashboard.html">Trang chủ</a><span class="separator">›</span>
+        <a href="danh-sach.html">Chi trả chi phí</a><span class="separator">›</span>
+        <span class="current">Chi tiết #CT-20260403-001</span>
+      </nav>
+
+      <!-- Back button -->
+      <div style="margin-bottom:16px">
+        <a href="danh-sach.html" class="btn btn-ghost btn-sm" style="text-decoration:none">← Quay lại danh sách</a>
+      </div>
+
+      <!-- Header Info Card -->
+      <div class="card" style="margin-bottom:24px">
+        <div class="card-body" style="display:flex;align-items:center;gap:24px;flex-wrap:wrap">
+          <div>
+            <div style="font-size:11px;color:var(--color-text-secondary);text-transform:uppercase;letter-spacing:0.03em;margin-bottom:4px">Mã hồ sơ</div>
+            <div style="font-size:18px;font-weight:700;color:var(--color-text-primary)">CT-20260403-001</div>
+          </div>
+          <div style="border-left:1px solid var(--color-border);height:40px"></div>
+          <div>
+            <div style="font-size:11px;color:var(--color-text-secondary);text-transform:uppercase;letter-spacing:0.03em;margin-bottom:4px">Doanh nghiệp</div>
+            <div style="font-size:14px;font-weight:500">Công ty TNHH Đại Phát</div>
+          </div>
+          <div style="border-left:1px solid var(--color-border);height:40px"></div>
+          <div>
+            <div style="font-size:11px;color:var(--color-text-secondary);text-transform:uppercase;letter-spacing:0.03em;margin-bottom:4px">Quy mô</div>
+            <span class="badge badge-info">Siêu nhỏ</span>
+          </div>
+          <div style="border-left:1px solid var(--color-border);height:40px"></div>
+          <div>
+            <div style="font-size:11px;color:var(--color-text-secondary);text-transform:uppercase;letter-spacing:0.03em;margin-bottom:4px">Trạng thái</div>
+            <span class="badge badge-pending" style="font-size:12px;padding:4px 12px">Đang thẩm định</span>
+          </div>
+          <div style="border-left:1px solid var(--color-border);height:40px"></div>
+          <div>
+            <div style="font-size:11px;color:var(--color-text-secondary);text-transform:uppercase;letter-spacing:0.03em;margin-bottom:4px">SLA</div>
+            <span class="sla-badge sla-warning">Sắp hết hạn (72%)</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Stepper (C17) — SM-CHITRA 6 steps -->
+      <div class="stepper">
+        <div class="step completed"><span class="step-circle">✓</span><span>Tiếp nhận</span></div>
+        <div class="step-line completed"></div>
+        <div class="step completed"><span class="step-circle">✓</span><span>Kiểm tra</span></div>
+        <div class="step-line completed"></div>
+        <div class="step completed"><span class="step-circle">✓</span><span>Đánh giá</span></div>
+        <div class="step-line completed"></div>
+        <div class="step active"><span class="step-circle">4</span><span>Thẩm định</span></div>
+        <div class="step-line"></div>
+        <div class="step"><span class="step-circle">5</span><span>Phê duyệt</span></div>
+        <div class="step-line"></div>
+        <div class="step"><span class="step-circle">6</span><span>Thanh toán</span></div>
+      </div>
+
+      <!-- Accordion I: Thông tin doanh nghiệp (read-only, auto từ DVC) -->
+      <div class="accordion-item open">
+        <div class="accordion-header">
+          <span>I. Thông tin doanh nghiệp</span>
+          <span class="accordion-icon">▼</span>
+        </div>
+        <div class="accordion-body">
+          <div class="detail-grid">
+            <div class="detail-field"><div class="field-label">Tên doanh nghiệp</div><div class="field-value">Công ty TNHH Đại Phát</div></div>
+            <div class="detail-field"><div class="field-label">Mã số doanh nghiệp</div><div class="field-value">0107654321</div></div>
+            <div class="detail-field"><div class="field-label">Địa chỉ</div><div class="field-value">45 Nguyễn Trãi, Thanh Xuân, Hà Nội</div></div>
+            <div class="detail-field"><div class="field-label">Số điện thoại / Fax / Email</div><div class="field-value">024.3566.7890 / dp@daiphat.vn</div></div>
+            <div class="detail-field"><div class="field-label">Giấy CNĐKKD</div><div class="field-value">0107654321 — 15/03/2020</div></div>
+            <div class="detail-field"><div class="field-label">Ngành nghề</div><div class="field-value">Thương mại, dịch vụ</div></div>
+            <div class="detail-field"><div class="field-label">Người đại diện</div><div class="field-value">Nguyễn Văn Hùng — Giám đốc</div></div>
+            <div class="detail-field"><div class="field-label">Loại doanh nghiệp</div><div class="field-value">Công ty TNHH MTV</div></div>
+            <div class="detail-field"><div class="field-label">Quy mô doanh nghiệp</div><div class="field-value"><span class="badge badge-info">Siêu nhỏ</span></div></div>
+          </div>
+          <div style="margin-top:8px;font-size:11px;color:var(--color-text-disabled);font-style:italic">Dữ liệu tự động từ DVC qua LGSP — không chỉnh sửa</div>
+        </div>
+      </div>
+
+      <!-- Accordion II: Thông tin tư vấn (read-only) -->
+      <div class="accordion-item">
+        <div class="accordion-header">
+          <span>II. Thông tin tư vấn</span>
+          <span class="accordion-icon">▼</span>
+        </div>
+        <div class="accordion-body">
+          <div class="detail-grid">
+            <div class="detail-field"><div class="field-label">Vụ việc / Vướng mắc pháp lý</div><div class="field-value">Tranh chấp hợp đồng lao động về quyền lợi BHXH khi chấm dứt HĐLĐ trước thời hạn</div></div>
+            <div class="detail-field"><div class="field-label">Thời điểm phát sinh</div><div class="field-value">15/02/2026</div></div>
+            <div class="detail-field"><div class="field-label">Tên tư vấn viên</div><div class="field-value">Phạm Ngọc Bích</div></div>
+            <div class="detail-field"><div class="field-label">Tổ chức hành nghề</div><div class="field-value">VP Luật sư Công Lý</div></div>
+            <div class="detail-field"><div class="field-label">Địa chỉ tư vấn viên</div><div class="field-value">18 Lê Lợi, Hoàn Kiếm, Hà Nội</div></div>
+            <div class="detail-field"><div class="field-label">Số điện thoại tư vấn viên</div><div class="field-value">0912.345.678</div></div>
+            <div class="detail-field"><div class="field-label">Số ngày hợp đồng tư vấn pháp lý</div><div class="field-value">5 ngày</div></div>
+            <div class="detail-field"><div class="field-label">Phí tư vấn</div><div class="field-value" style="font-weight:600;color:var(--color-primary)">3.500.000 đ</div></div>
+            <div class="detail-field"><div class="field-label">Số tiền đề nghị hỗ trợ</div><div class="field-value" style="font-weight:600;color:var(--color-primary)">3.500.000 đ</div></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Section: Kiểm tra HS (completed state = show read-only result) -->
+      <div class="accordion-item">
+        <div class="accordion-header">
+          <span>III. Kiểm tra hồ sơ <span class="badge badge-success" style="margin-left:8px;font-size:10px">✓ Đạt</span></span>
+          <span class="accordion-icon">▼</span>
+        </div>
+        <div class="accordion-body">
+          <div class="detail-grid" style="margin-bottom:16px">
+            <div class="detail-field"><div class="field-label">Kết quả kiểm tra</div><div class="field-value"><span class="badge badge-success">✓ Đạt</span></div></div>
+            <div class="detail-field"><div class="field-label">Người kiểm tra</div><div class="field-value">Trần Minh Tuấn — 01/04/2026 09:30</div></div>
+          </div>
+          <div style="font-size:13px;color:var(--color-text-secondary)">
+            <strong>Checklist:</strong> ✅ Mẫu 01 NĐ55 · ✅ CNĐKKD · ✅ Tờ khai · ✅ hợp đồng tư vấn pháp lý · ✅ Văn bản tư vấn pháp lý — Đầy đủ 5/5 thành phần.
+          </div>
+        </div>
+      </div>
+
+      <!-- Section: Đánh giá tiêu chí (completed = show calc results) -->
+      <div class="accordion-item">
+        <div class="accordion-header">
+          <span>IV. Đánh giá tiêu chí <span class="badge badge-success" style="margin-left:8px;font-size:10px">✓ Hoàn thành</span></span>
+          <span class="accordion-icon">▼</span>
+        </div>
+        <div class="accordion-body">
+          <!-- Calculation Card -->
+          <div class="card" style="background:#F0FDF4;border-color:#BBF7D0;margin-bottom:16px">
+            <div class="card-body" style="padding:16px">
+              <div style="font-size:14px;font-weight:600;color:#166534;margin-bottom:12px">Tính mức hỗ trợ (NĐ18/2026 — Siêu nhỏ)</div>
+              <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:16px">
+                <div>
+                  <div style="font-size:11px;color:#166534;text-transform:uppercase;margin-bottom:4px">Mức hỗ trợ</div>
+                  <div style="font-size:18px;font-weight:700;color:#166534">100%</div>
+                </div>
+                <div>
+                  <div style="font-size:11px;color:#166534;text-transform:uppercase;margin-bottom:4px">Trần năm</div>
+                  <div style="font-size:18px;font-weight:700;color:#166534">3.000.000 đ</div>
+                </div>
+                <div>
+                  <div style="font-size:11px;color:#166534;text-transform:uppercase;margin-bottom:4px">Đã chi năm 2026</div>
+                  <div style="font-size:18px;font-weight:700;color:#166534">0 đ</div>
+                </div>
+              </div>
+              <div style="margin-top:16px;padding-top:12px;border-top:1px solid #BBF7D0">
+                <div style="font-size:11px;color:#166534;text-transform:uppercase;margin-bottom:4px">Số tiền được duyệt (= MIN)</div>
+                <div style="font-size:24px;font-weight:700;color:#166534">3.000.000 đ</div>
+                <div style="font-size:12px;color:#166534;margin-top:4px">= MIN(3.500.000, 3.500.000×100%, 3.000.000−0) = 3.000.000 đ</div>
+              </div>
+            </div>
+          </div>
+          <div class="detail-grid">
+            <div class="detail-field"><div class="field-label">Người đánh giá</div><div class="field-value">Trần Minh Tuấn — 02/04/2026 10:15</div></div>
+            <div class="detail-field"><div class="field-label">Ghi chú đánh giá</div><div class="field-value">Hồ sơ hợp lệ. Phí tư vấn hợp lý theo thị trường.</div></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Section: Thẩm định (ACTIVE — form input) -->
+      <div class="accordion-item open" style="border-color:var(--color-primary)">
+        <div class="accordion-header" style="background:#EFF6FF">
+          <span style="color:var(--color-primary);font-weight:600">V. Thẩm định <span class="badge badge-processing" style="margin-left:8px;font-size:10px">● Đang thực hiện</span></span>
+          <span class="accordion-icon" style="color:var(--color-primary)">▼</span>
+        </div>
+        <div class="accordion-body">
+          <div style="margin-bottom:16px;font-size:13px;color:var(--color-text-secondary)">
+            Đối chiếu số liệu và xác nhận tính hợp lệ trước khi trình phê duyệt.
+          </div>
+          <!-- Checklist -->
+          <div style="margin-bottom:16px">
+            <div style="font-size:13px;font-weight:600;margin-bottom:8px">Checklist đối chiếu:</div>
+            <div class="form-check" style="margin-bottom:6px"><input type="checkbox" id="td1" checked><label for="td1">Số liệu khớp Mẫu 01 NĐ55</label></div>
+            <div class="form-check" style="margin-bottom:6px"><input type="checkbox" id="td2" checked><label for="td2">Phí tư vấn hợp lý (so sánh thị trường)</label></div>
+            <div class="form-check" style="margin-bottom:6px"><input type="checkbox" id="td3" checked><label for="td3">Quy mô doanh nghiệp xác định đúng</label></div>
+            <div class="form-check" style="margin-bottom:6px"><input type="checkbox" id="td4"><label for="td4">Chưa vượt trần hỗ trợ năm</label></div>
+          </div>
+          <!-- Kết quả thẩm định -->
+          <div class="form-group">
+            <label class="form-label">Kết quả thẩm định <span class="required">*</span></label>
+            <div style="display:flex;gap:16px;margin-top:4px">
+              <div class="form-check"><input type="radio" name="ket_qua_td" id="td_dat" checked><label for="td_dat">Đạt</label></div>
+              <div class="form-check"><input type="radio" name="ket_qua_td" id="td_kd"><label for="td_kd">Không đạt</label></div>
+            </div>
+          </div>
+          <div class="form-group">
+            <label class="form-label">Nhận xét thẩm định</label>
+            <textarea class="form-control" rows="3" placeholder="Nhận xét, ghi chú thẩm định...">Số liệu khớp, phí tư vấn trong khung hợp lý. Đề xuất trình phê duyệt.</textarea>
+          </div>
+          <!-- Action buttons -->
+          <div style="display:flex;gap:12px;justify-content:flex-end;padding-top:16px;border-top:1px solid var(--color-border)">
+            <button class="btn btn-secondary">Lưu nháp</button>
+            <button class="btn btn-primary">Trình phê duyệt</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Section: Phê duyệt (future — disabled state) -->
+      <div class="accordion-item" style="opacity:0.6">
+        <div class="accordion-header">
+          <span>VI. Phê duyệt <span class="badge badge-neutral" style="margin-left:8px;font-size:10px">Chưa đến bước này</span></span>
+          <span class="accordion-icon">▼</span>
+        </div>
+        <div class="accordion-body">
+          <div class="empty-state" style="padding:24px">
+            <div class="empty-icon" style="font-size:24px;color:var(--color-text-disabled)">○</div>
+            <div class="empty-title">Chờ thẩm định hoàn tất</div>
+            <div class="empty-desc">Section phê duyệt sẽ hiện khi hồ sơ được trình phê duyệt.</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Section: Cập nhật thanh toán (future) -->
+      <div class="accordion-item" style="opacity:0.6">
+        <div class="accordion-header">
+          <span>VII. Cập nhật thanh toán <span class="badge badge-neutral" style="margin-left:8px;font-size:10px">Chưa đến bước này</span></span>
+          <span class="accordion-icon">▼</span>
+        </div>
+        <div class="accordion-body">
+          <div class="empty-state" style="padding:24px">
+            <div class="empty-icon" style="font-size:24px;color:var(--color-text-disabled)">○</div>
+            <div class="empty-title">Chờ phê duyệt</div>
+            <div class="empty-desc">Section thanh toán sẽ hiện sau khi hồ sơ được phê duyệt.</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Timeline (C18) — Lịch sử xử lý -->
+      <div class="card" style="margin-top:24px">
+        <div class="card-header">
+          <span class="card-title">Lịch sử xử lý</span>
+        </div>
+        <div class="card-body">
+          <div class="timeline">
+            <div class="timeline-item">
+              <div class="timeline-dot" style="border-color:var(--color-primary);background:var(--color-primary)"></div>
+              <div class="timeline-time">03/04/2026 14:20</div>
+              <div class="timeline-content"><strong>Trần Minh Tuấn</strong> bắt đầu <strong>thẩm định</strong> hồ sơ</div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-dot" style="border-color:var(--color-success);background:var(--color-success)"></div>
+              <div class="timeline-time">02/04/2026 10:15</div>
+              <div class="timeline-content"><strong>Trần Minh Tuấn</strong> hoàn thành <strong>đánh giá tiêu chí</strong> — Số tiền được duyệt: 3.000.000 đ</div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-dot" style="border-color:var(--color-success);background:var(--color-success)"></div>
+              <div class="timeline-time">01/04/2026 09:30</div>
+              <div class="timeline-content"><strong>Trần Minh Tuấn</strong> <strong>kiểm tra</strong> hồ sơ — Kết quả: <span class="badge badge-success" style="font-size:10px">Đạt</span></div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-dot" style="border-color:var(--color-info);background:var(--color-info)"></div>
+              <div class="timeline-time">31/03/2026 16:00</div>
+              <div class="timeline-content"><strong>Hệ thống (DVC)</strong> <strong>tiếp nhận</strong> hồ sơ từ Cổng DVC qua LGSP</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tệp đính kèm -->
+      <div class="card" style="margin-top:16px">
+        <div class="card-header">
+          <span class="card-title">Tệp đính kèm (từ DVC)</span>
+        </div>
+        <div class="card-body">
+          <div style="display:flex;flex-direction:column;gap:8px">
+            <div style="display:flex;align-items:center;gap:12px;padding:8px;border:1px solid var(--color-border);border-radius:6px">
+              <span style="font-size:20px">📄</span>
+              <div style="flex:1">
+                <div style="font-size:13px;font-weight:500">Mau_01_ND55_DaiPhat.pdf</div>
+                <div style="font-size:11px;color:var(--color-text-disabled)">245 KB · PDF</div>
+              </div>
+              <button class="btn btn-ghost btn-sm">Tải về</button>
+            </div>
+            <div style="display:flex;align-items:center;gap:12px;padding:8px;border:1px solid var(--color-border);border-radius:6px">
+              <span style="font-size:20px">📄</span>
+              <div style="flex:1">
+                <div style="font-size:13px;font-weight:500">HD_TVPL_DaiPhat_VPLS_CongLy.pdf</div>
+                <div style="font-size:11px;color:var(--color-text-disabled)">180 KB · PDF</div>
+              </div>
+              <button class="btn btn-ghost btn-sm">Tải về</button>
+            </div>
+            <div style="display:flex;align-items:center;gap:12px;padding:8px;border:1px solid var(--color-border);border-radius:6px">
+              <span style="font-size:20px">📄</span>
+              <div style="flex:1">
+                <div style="font-size:13px;font-weight:500">Van_ban_TVPL_DaiPhat.docx</div>
+                <div style="font-size:11px;color:var(--color-text-disabled)">320 KB · DOCX</div>
+              </div>
+              <button class="btn btn-ghost btn-sm">Tải về</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </main>
+  </div>
+</body>
+</html>

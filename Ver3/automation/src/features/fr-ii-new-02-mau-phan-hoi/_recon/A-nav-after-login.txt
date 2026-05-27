@@ -1,0 +1,35 @@
+Bỏ qua đến nội dung chính
+Tổng quan
+Quản lý hỏi đáp pháp lý
+Quản lý đào tạo, tập huấn
+▶
+Chương trình đào tạo
+Khóa học
+Ngân hàng câu hỏi
+Giảng viên
+Quản lý chuyên gia / tư vấn viên
+Quản lý vụ việc hỗ trợ pháp lý
+Quản lý chi trả chi phí
+Quản lý doanh nghiệp được hỗ trợ
+Đánh giá hiệu quả hỗ trợ pháp lý
+Quản lý thư viện biểu mẫu
+Quản lý tư vấn
+▶
+Tư vấn chuyên sâu
+Tư vấn nhanh
+Hợp đồng tư vấn
+Quản lý chương trình hỗ trợ pháp lý doanh nghiệp
+Báo cáo thống kê
+Quản trị hệ thống
+▶
+Danh mục dùng chung
+Cấu hình SLA
+Cấu hình phân công
+Ngày lễ
+Tiêu chí đánh giá hiệu quả
+Tiêu chí đánh giá chi phí
+Tài khoản & phân quyền
+Quản lý API Consumer
+
+37
+Trở về trang chủ

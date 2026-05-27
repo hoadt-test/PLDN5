@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Danh sách Doanh nghiệp — Hỗ trợ pháp lý doanh nghiệp</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/design-system.css">
+  <link rel="stylesheet" href="../css/layout.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <script src="../js/shell.js" defer></script>
+  <script src="../js/app.js" defer></script>
+  <meta name="description" content="Quản lý doanh nghiệp được hỗ trợ pháp lý">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Bỏ qua đến nội dung chính</a>
+  <div class="viewport-warning"><span class="icon">🖥️</span><div class="message">Yêu cầu ≥ 1024px</div></div>
+  <div class="app-shell">
+    <aside class="sidebar" data-shell></aside>
+    <header class="topbar" data-shell></header>
+    <main class="content" id="main-content">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../dashboard.html">Trang chủ</a>
+        <span class="separator">›</span><span class="current">Doanh nghiệp</span>
+      </nav>
+      <div class="page-header">
+        <h1 class="page-title">Quản lý doanh nghiệp được hỗ trợ</h1>
+        <div class="page-actions">
+          <button class="btn btn-outline">Import Excel</button>
+          <button class="btn btn-outline">Xuất Excel</button>
+          <button class="btn btn-primary">+ Thêm mới</button>
+        </div>
+      </div>
+
+      <!-- Tabs -->
+      <div class="tab-bar" style="margin-bottom: 16px;">
+        <button class="tab active" data-count="2.845">Tất cả</button>
+        <button class="tab" data-count="1.820">Đang hoạt động</button>
+        <button class="tab" data-count="680">Đã kết thúc hỗ trợ</button>
+        <button class="tab" data-count="345">Mới đăng ký</button>
+      </div>
+
+      <!-- Filter -->
+      <div class="filter-bar" style="display: flex; gap: 12px; align-items: flex-end; margin-bottom: 16px; flex-wrap: wrap;">
+        <div class="form-group" style="margin-bottom:0; flex: 1; min-width: 200px;">
+          <label class="form-label">Tìm kiếm</label>
+          <input class="form-control" placeholder="Tên doanh nghiệp, mã số thuế, người đại diện...">
+        </div>
+        <div class="form-group" style="margin-bottom:0;">
+          <label class="form-label">Loại hình</label>
+          <select class="form-control"><option>Tất cả</option><option>Công ty TNHH</option><option>Công ty CP</option><option>DN tư nhân</option><option>Hộ kinh doanh</option></select>
+        </div>
+        <div class="form-group" style="margin-bottom:0;">
+          <label class="form-label">Tỉnh/Thành</label>
+          <select class="form-control"><option>Tất cả</option><option>Hà Nội</option><option>TP. Hồ Chí Minh</option><option>Đà Nẵng</option><option>Hải Phòng</option></select>
+        </div>
+        <div class="form-group" style="margin-bottom:0;">
+          <label class="form-label">Quy mô</label>
+          <select class="form-control"><option>Tất cả</option><option>Siêu nhỏ</option><option>Nhỏ</option><option>Vừa</option></select>
+        </div>
+        <button class="btn btn-primary btn-sm" style="margin-bottom:0;">Tìm kiếm</button>
+        <button class="btn btn-ghost btn-sm" style="margin-bottom:0;">↻ Xóa bộ lọc</button>
+      </div>
+
+      <!-- Data Table -->
+      <div class="card" style="overflow-x: auto;">
+        <table class="data-table" style="width: 100%; border-collapse: collapse; font-size: 13px;">
+          <thead>
+            <tr style="background: var(--color-bg-page); border-bottom: 2px solid var(--color-border);">
+              <th style="padding: 10px 12px; text-align: left;"><input type="checkbox"></th>
+              <th style="padding: 10px 12px; text-align: left; white-space: nowrap;">Mã số thuế</th>
+              <th style="padding: 10px 12px; text-align: left; white-space: nowrap;">Tên doanh nghiệp</th>
+              <th style="padding: 10px 12px; text-align: left; white-space: nowrap;">Loại hình</th>
+              <th style="padding: 10px 12px; text-align: left; white-space: nowrap;">Người đại diện</th>
+              <th style="padding: 10px 12px; text-align: left; white-space: nowrap;">Địa chỉ</th>
+              <th style="padding: 10px 12px; text-align: center; white-space: nowrap;">Số lần hỗ trợ</th>
+              <th style="padding: 10px 12px; text-align: left; white-space: nowrap;">Quy mô</th>
+              <th style="padding: 10px 12px; text-align: left; white-space: nowrap;">Trạng thái</th>
+              <th style="padding: 10px 12px; text-align: center;">Hành động</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr style="border-bottom: 1px solid var(--color-border);">
+              <td style="padding: 10px 12px;"><input type="checkbox"></td>
+              <td style="padding: 10px 12px; font-family: monospace;">0108234567</td>
+              <td style="padding: 10px 12px;"><a href="chi-tiet.html" style="color: var(--color-primary); font-weight: 500;">Công ty TNHH ABC Việt Nam</a></td>
+              <td style="padding: 10px 12px;">Công ty TNHH</td>
+              <td style="padding: 10px 12px;">Nguyễn Văn An</td>
+              <td style="padding: 10px 12px;">Quận Cầu Giấy, Hà Nội</td>
+              <td style="padding: 10px 12px; text-align: center;">3</td>
+              <td style="padding: 10px 12px;"><span class="badge badge-info">Nhỏ</span></td>
+              <td style="padding: 10px 12px;"><span class="badge badge-success">Đang hỗ trợ</span></td>
+              <td style="padding: 10px 12px; text-align: center;"><button class="btn btn-ghost btn-sm">Xem</button></td>
+            </tr>
+            <tr style="border-bottom: 1px solid var(--color-border);">
+              <td style="padding: 10px 12px;"><input type="checkbox"></td>
+              <td style="padding: 10px 12px; font-family: monospace;">0312456789</td>
+              <td style="padding: 10px 12px;"><a href="chi-tiet.html" style="color: var(--color-primary); font-weight: 500;">Cty CP Sao Mai</a></td>
+              <td style="padding: 10px 12px;">Công ty CP</td>
+              <td style="padding: 10px 12px;">Trần Thị Bình</td>
+              <td style="padding: 10px 12px;">Quận 3, TP. Hồ Chí Minh</td>
+              <td style="padding: 10px 12px; text-align: center;">5</td>
+              <td style="padding: 10px 12px;"><span class="badge badge-info">Vừa</span></td>
+              <td style="padding: 10px 12px;"><span class="badge badge-success">Đang hỗ trợ</span></td>
+              <td style="padding: 10px 12px; text-align: center;"><button class="btn btn-ghost btn-sm">Xem</button></td>
+            </tr>
+            <tr style="border-bottom: 1px solid var(--color-border);">
+              <td style="padding: 10px 12px;"><input type="checkbox"></td>
+              <td style="padding: 10px 12px; font-family: monospace;">0501234568</td>
+              <td style="padding: 10px 12px;"><a href="chi-tiet.html" style="color: var(--color-primary); font-weight: 500;">DN Tư nhân Hoàng Phát</a></td>
+              <td style="padding: 10px 12px;">DN tư nhân</td>
+              <td style="padding: 10px 12px;">Hoàng Minh Phát</td>
+              <td style="padding: 10px 12px;">Quận Hải Châu, Đà Nẵng</td>
+              <td style="padding: 10px 12px; text-align: center;">2</td>
+              <td style="padding: 10px 12px;"><span class="badge badge-info">Siêu nhỏ</span></td>
+              <td style="padding: 10px 12px;"><span class="badge badge-success">Đang hỗ trợ</span></td>
+              <td style="padding: 10px 12px; text-align: center;"><button class="btn btn-ghost btn-sm">Xem</button></td>
+            </tr>
+            <tr style="border-bottom: 1px solid var(--color-border);">
+              <td style="padding: 10px 12px;"><input type="checkbox"></td>
+              <td style="padding: 10px 12px; font-family: monospace;">0205678901</td>
+              <td style="padding: 10px 12px;"><a href="chi-tiet.html" style="color: var(--color-primary); font-weight: 500;">Cty TNHH TM DV Phú Quốc</a></td>
+              <td style="padding: 10px 12px;">Công ty TNHH</td>
+              <td style="padding: 10px 12px;">Lê Thị Dung</td>
+              <td style="padding: 10px 12px;">Quận Ngô Quyền, Hải Phòng</td>
+              <td style="padding: 10px 12px; text-align: center;">1</td>
+              <td style="padding: 10px 12px;"><span class="badge badge-info">Nhỏ</span></td>
+              <td style="padding: 10px 12px;"><span class="badge badge-default">Đã kết thúc</span></td>
+              <td style="padding: 10px 12px; text-align: center;"><button class="btn btn-ghost btn-sm">Xem</button></td>
+            </tr>
+            <tr style="border-bottom: 1px solid var(--color-border);">
+              <td style="padding: 10px 12px;"><input type="checkbox"></td>
+              <td style="padding: 10px 12px; font-family: monospace;">0109876543</td>
+              <td style="padding: 10px 12px;"><a href="chi-tiet.html" style="color: var(--color-primary); font-weight: 500;">Cty CP XNK Đông Á</a></td>
+              <td style="padding: 10px 12px;">Công ty CP</td>
+              <td style="padding: 10px 12px;">Phạm Đức Thắng</td>
+              <td style="padding: 10px 12px;">Quận Hoàng Mai, Hà Nội</td>
+              <td style="padding: 10px 12px; text-align: center;">4</td>
+              <td style="padding: 10px 12px;"><span class="badge badge-info">Vừa</span></td>
+              <td style="padding: 10px 12px;"><span class="badge badge-success">Đang hỗ trợ</span></td>
+              <td style="padding: 10px 12px; text-align: center;"><button class="btn btn-ghost btn-sm">Xem</button></td>
+            </tr>
+            <tr style="border-bottom: 1px solid var(--color-border);">
+              <td style="padding: 10px 12px;"><input type="checkbox"></td>
+              <td style="padding: 10px 12px; font-family: monospace;">0315432109</td>
+              <td style="padding: 10px 12px;"><a href="chi-tiet.html" style="color: var(--color-primary); font-weight: 500;">Nexus Trading Co., Ltd</a></td>
+              <td style="padding: 10px 12px;">Công ty TNHH</td>
+              <td style="padding: 10px 12px;">David Nguyễn</td>
+              <td style="padding: 10px 12px;">Quận 7, TP. Hồ Chí Minh</td>
+              <td style="padding: 10px 12px; text-align: center;">2</td>
+              <td style="padding: 10px 12px;"><span class="badge badge-info">Nhỏ</span></td>
+              <td style="padding: 10px 12px;"><span class="badge badge-warning">Mới đăng ký</span></td>
+              <td style="padding: 10px 12px; text-align: center;"><button class="btn btn-ghost btn-sm">Xem</button></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- Pagination -->
+      <div style="display: flex; justify-content: space-between; align-items: center; margin-top: 16px; font-size: 13px; color: var(--color-text-secondary);">
+        <span>Hiển thị 1–6 trong tổng số 2.845 doanh nghiệp</span>
+        <div style="display: flex; gap: 4px;">
+          <button class="btn btn-ghost btn-sm" disabled>‹</button>
+          <button class="btn btn-primary btn-sm">1</button>
+          <button class="btn btn-ghost btn-sm">2</button>
+          <button class="btn btn-ghost btn-sm">3</button>
+          <button class="btn btn-ghost btn-sm">...</button>
+          <button class="btn btn-ghost btn-sm">475</button>
+          <button class="btn btn-ghost btn-sm">›</button>
+        </div>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

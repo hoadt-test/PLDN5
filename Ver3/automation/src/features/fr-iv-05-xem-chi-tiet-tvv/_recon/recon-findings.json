@@ -1,0 +1,293 @@
+{
+  "timestamp": "2026-04-20T11:41:55.273Z",
+  "loginUser": "canbo_tw",
+  "postLoginUrl": "http://103.172.236.130:3000/dashboard",
+  "afterLogin": {
+    "url": "http://103.172.236.130:3000/dashboard",
+    "sidebar": [
+      {
+        "text": "Tổng quan",
+        "href": ""
+      },
+      {
+        "text": "Quản lý hỏi đáp pháp lý",
+        "href": ""
+      },
+      {
+        "text": "Quản lý đào tạo, tập huấn\n▶",
+        "href": ""
+      },
+      {
+        "text": "Chương trình đào tạo",
+        "href": ""
+      },
+      {
+        "text": "Khóa học",
+        "href": ""
+      },
+      {
+        "text": "Ngân hàng câu hỏi",
+        "href": ""
+      },
+      {
+        "text": "Giảng viên",
+        "href": ""
+      },
+      {
+        "text": "Quản lý chuyên gia / tư vấn viên",
+        "href": ""
+      },
+      {
+        "text": "Quản lý vụ việc hỗ trợ pháp lý",
+        "href": ""
+      },
+      {
+        "text": "Quản lý chi trả chi phí",
+        "href": ""
+      },
+      {
+        "text": "Quản lý doanh nghiệp được hỗ trợ",
+        "href": ""
+      },
+      {
+        "text": "Đánh giá hiệu quả hỗ trợ pháp lý",
+        "href": ""
+      },
+      {
+        "text": "Quản lý thư viện biểu mẫu",
+        "href": ""
+      },
+      {
+        "text": "Quản lý tư vấn\n▶",
+        "href": ""
+      },
+      {
+        "text": "Tư vấn chuyên sâu",
+        "href": ""
+      },
+      {
+        "text": "Tư vấn nhanh",
+        "href": ""
+      },
+      {
+        "text": "Quản lý chương trình hỗ trợ pháp lý doanh nghiệp",
+        "href": ""
+      },
+      {
+        "text": "Báo cáo thống kê",
+        "href": ""
+      },
+      {
+        "text": "Quản trị hệ thống\n▶",
+        "href": ""
+      },
+      {
+        "text": "Danh mục dùng chung",
+        "href": ""
+      },
+      {
+        "text": "Cấu hình hệ thống",
+        "href": ""
+      },
+      {
+        "text": "Tài khoản & phân quyền",
+        "href": ""
+      },
+      {
+        "text": "Nhật ký hệ thống",
+        "href": ""
+      }
+    ],
+    "h1": "",
+    "bodyStart": "Bỏ qua đến nội dung chính\nHỗ trợ pháp lý doanh nghiệp\nBộ Tư pháp\nTổng quan\nQuản lý hỏi đáp pháp lý\nQuản lý đào tạo, tập huấn\n▶\nQuản lý chuyên gia / tư vấn viên\nQuản lý vụ việc hỗ trợ pháp lý\nQuản lý chi trả chi phí\nQuản lý doanh nghiệp được hỗ trợ\nĐánh giá hiệu quả hỗ trợ pháp lý\nQuản lý thư viện biểu mẫu\nQuản lý tư vấn\n▶\nQuản lý chương trình hỗ trợ pháp lý doanh nghiệp\nBáo cáo thống kê\nQuản trị h"
+  },
+  "tvvTopFound": 1,
+  "afterTopClickUrl": "http://103.172.236.130:3000/chuyen-gia-tvv/danh-sach",
+  "afterNavUrl": "http://103.172.236.130:3000/chuyen-gia-tvv/danh-sach",
+  "list": {
+    "url": "http://103.172.236.130:3000/chuyen-gia-tvv/danh-sach",
+    "h1": "",
+    "tabs": [
+      "Đang hoạt động",
+      "Tạm dừng",
+      "Mới đăng ký",
+      "Chờ thẩm định",
+      "Chờ phê duyệt"
+    ],
+    "hasTable": true,
+    "tableHeaders": [
+      "",
+      "Ảnh",
+      "Mã TVV",
+      "Họ tên",
+      "Loại",
+      "Lĩnh vực",
+      "Tổ chức",
+      "Điểm ĐG",
+      "Trạng thái",
+      "Ngày công nhận",
+      "Công khai",
+      "Hành động"
+    ],
+    "rowCount": 1,
+    "firstRow": [
+      "",
+      "Ảnh",
+      "Mã TVV",
+      "Họ tên",
+      "Loại",
+      "Lĩnh vực",
+      "Tổ chức",
+      "Điểm ĐG",
+      "Trạng thái",
+      "Ngày công nhận",
+      "Công khai",
+      "Hành động"
+    ],
+    "firstRowLinks": [],
+    "actionBtns": [
+      "6",
+      "Thêm TVV",
+      "Xuất Excel",
+      "Tìm kiếm",
+      "Xóa bộ lọc"
+    ]
+  },
+  "tabResults": {
+    "Đang hoạt động": {
+      "rowCount": 1,
+      "firstLink": "http://103.172.236.130:3000/chuyen-gia-tvv/268fa2bc-a8b2-4e91-9d41-01002c3924c6",
+      "firstRowCells": [
+        "",
+        "Ảnh",
+        "Mã TVV",
+        "Họ tên",
+        "Loại",
+        "Lĩnh vực",
+        "Tổ chức",
+        "Điểm ĐG",
+        "Trạng thái",
+        "Ngày công nhận",
+        "Công khai",
+        "Hành động"
+      ]
+    },
+    "Tạm dừng": {
+      "rowCount": 0,
+      "firstLink": "",
+      "firstRowCells": [
+        "Ảnh",
+        "Mã TVV",
+        "Họ tên",
+        "Loại",
+        "Lĩnh vực",
+        "Tổ chức",
+        "Điểm ĐG",
+        "Trạng thái",
+        "Ngày công nhận",
+        "Hành động"
+      ]
+    },
+    "Mới đăng ký": {
+      "rowCount": 0,
+      "firstLink": "",
+      "firstRowCells": [
+        "Ảnh",
+        "Mã TVV",
+        "Họ tên",
+        "Loại",
+        "Lĩnh vực",
+        "Tổ chức",
+        "Điểm ĐG",
+        "Trạng thái",
+        "Ngày công nhận",
+        "Hành động"
+      ]
+    },
+    "Chờ thẩm định": {
+      "rowCount": 0,
+      "firstLink": "",
+      "firstRowCells": [
+        "Ảnh",
+        "Mã TVV",
+        "Họ tên",
+        "Loại",
+        "Lĩnh vực",
+        "Tổ chức",
+        "Điểm ĐG",
+        "Trạng thái",
+        "Ngày công nhận",
+        "Hành động"
+      ]
+    },
+    "Chờ phê duyệt": {
+      "rowCount": 0,
+      "firstLink": "",
+      "firstRowCells": [
+        "Ảnh",
+        "Mã TVV",
+        "Họ tên",
+        "Loại",
+        "Lĩnh vực",
+        "Tổ chức",
+        "Điểm ĐG",
+        "Trạng thái",
+        "Ngày công nhận",
+        "Hành động"
+      ]
+    }
+  },
+  "dataTab": "Đang hoạt động",
+  "dataLink": "http://103.172.236.130:3000/chuyen-gia-tvv/268fa2bc-a8b2-4e91-9d41-01002c3924c6",
+  "detailUrl": "http://103.172.236.130:3000/chuyen-gia-tvv/268fa2bc-a8b2-4e91-9d41-01002c3924c6",
+  "detail": {
+    "url": "http://103.172.236.130:3000/chuyen-gia-tvv/268fa2bc-a8b2-4e91-9d41-01002c3924c6",
+    "h1": "",
+    "tabs": [
+      "Đang hoạt động",
+      "Tạm dừng",
+      "Mới đăng ký",
+      "Chờ thẩm định",
+      "Chờ phê duyệt"
+    ],
+    "headerBadges": [
+      "TVV",
+      "Dân sự",
+      "Đang hoạt động",
+      "Chưa công khai"
+    ],
+    "actionButtons": [
+      "Tổng quan",
+      "Quản lý hỏi đáp pháp lý",
+      "Quản lý đào tạo, tập huấn\n▶",
+      "Chương trình đào tạo",
+      "Khóa học",
+      "Ngân hàng câu hỏi",
+      "Giảng viên",
+      "Quản lý chuyên gia / tư vấn viên",
+      "Quản lý vụ việc hỗ trợ pháp lý",
+      "Quản lý chi trả chi phí",
+      "Quản lý doanh nghiệp được hỗ trợ",
+      "Đánh giá hiệu quả hỗ trợ pháp lý",
+      "Quản lý thư viện biểu mẫu",
+      "Quản lý tư vấn\n▶",
+      "Tư vấn chuyên sâu",
+      "Tư vấn nhanh",
+      "Quản lý chương trình hỗ trợ pháp lý doanh nghiệp",
+      "Báo cáo thống kê",
+      "Quản trị hệ thống\n▶",
+      "Danh mục dùng chung",
+      "Cấu hình hệ thống",
+      "Tài khoản & phân quyền",
+      "Nhật ký hệ thống",
+      "6",
+      "Thêm TVV",
+      "Xuất Excel",
+      "Tìm kiếm",
+      "Xóa bộ lọc"
+    ],
+    "breadcrumbItems": [],
+    "accordionHeaders": [],
+    "fieldLabels": []
+  }
+}

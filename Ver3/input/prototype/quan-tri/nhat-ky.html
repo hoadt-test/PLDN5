@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nhật ký hệ thống — PM hỗ trợ pháp lý doanh nghiệp</title>
+  <meta name="description" content="Nhật ký hệ thống">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/design-system.css">
+  <link rel="stylesheet" href="../css/layout.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <script src="../js/shell.js" defer></script>
+  <script src="../js/app.js" defer></script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Bỏ qua đến nội dung chính</a>
+  <div class="viewport-warning"><span class="icon">🖥️</span><div class="message">Hệ thống yêu cầu màn hình tối thiểu 1024px.<br>Vui lòng sử dụng máy tính.</div></div>
+  <div class="app-shell">
+    <aside class="sidebar" data-shell></aside>
+    <header class="topbar" data-shell></header>
+    <main class="content" id="main-content">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../dashboard.html">Trang chủ</a><span class="separator">›</span>
+        <a href="#">Quản trị hệ thống</a><span class="separator">›</span>
+        <span class="current">Nhật ký hệ thống</span>
+      </nav>
+
+      <div class="page-header">
+        <h1 class="page-title">Nhật ký hệ thống</h1>
+        <div class="page-actions">
+          <button class="btn btn-secondary btn-sm">Xuất Excel</button>
+        </div>
+      </div>
+<div class="filter-bar"><div class="filter-group"><label>Tìm kiếm</label><input type="text" class="form-control search" placeholder="Tìm kiếm..."></div><div class="filter-group"><label>Từ ngày</label><input type="date" class="form-control"></div><div class="filter-group"><label>Đến ngày</label><input type="date" class="form-control"></div><div class="filter-group"><label>Người dùng</label><select class="form-control"><option>Tất cả</option><option>Nguyễn Admin</option><option>Trần Văn Bình</option><option>Lê Thị Hoa</option></select></div><div class="filter-group"><label>Loại thao tác</label><select class="form-control"><option>Tất cả</option><option>Tạo mới</option><option>Cập nhật</option><option>Xóa</option><option>Phê duyệt</option><option>Đăng nhập</option><option>Đăng xuất</option></select></div><div class="filter-group"><label>Module</label><select class="form-control"><option>Tất cả</option><option>Hỏi đáp</option><option>Vụ việc</option><option>Chi trả</option><option>Đào tạo</option><option>Tư vấn viên</option><option>Quản trị</option></select></div><div class="filter-group" style="align-self:flex-end"><button class="btn btn-primary btn-sm">Tìm kiếm</button></div><div class="filter-group" style="align-self:flex-end"><button class="btn btn-ghost btn-sm">↻ Xóa bộ lọc</button></div></div>
+
+      <div class="table-wrapper"><table class="data-table"><thead><tr><th>Thời gian</th><th>Người dùng</th><th>Vai trò</th><th>Loại thao tác</th><th>Module</th><th>Mô tả</th><th>IP</th></tr></thead><tbody><tr><td>03/04/2026 22:05</td><td>Nguyễn Admin</td><td>CB NV TW</td><td><span class="badge badge-success">Phê duyệt</span></td><td>Hỏi đáp</td><td>Phê duyệt HD-20260403-012</td><td>192.168.1.100</td></tr><tr><td>03/04/2026 21:45</td><td>Trần Văn Bình</td><td>CB PD TW</td><td><span class="badge badge-warning">Cập nhật</span></td><td>Vụ việc</td><td>Cập nhật VV-20260402-007</td><td>192.168.1.101</td></tr><tr><td>03/04/2026 21:30</td><td>Lê Thị Hoa</td><td>CB NV BN</td><td><span class="badge badge-info">Tạo mới</span></td><td>Đào tạo</td><td>Tạo khóa học KH-20260403-001</td><td>10.0.0.55</td></tr><tr><td>03/04/2026 21:15</td><td>Nguyễn Admin</td><td>CB NV TW</td><td><span class="badge badge-secondary">Đăng nhập</span></td><td>Hệ thống</td><td>Đăng nhập thành công</td><td>192.168.1.100</td></tr><tr><td>03/04/2026 20:50</td><td>Phạm Minh Đức</td><td>CB NV ĐP</td><td><span class="badge badge-danger">Xóa</span></td><td>Hỏi đáp</td><td>Xóa mềm HD-20260401-005</td><td>172.16.0.22</td></tr><tr><td>03/04/2026 20:30</td><td>Trần Văn Bình</td><td>CB PD TW</td><td><span class="badge badge-danger">Từ chối</span></td><td>Chi trả</td><td>Từ chối CT-2026-033</td><td>192.168.1.101</td></tr></tbody></table></div><div class="batch-bar"><span class="batch-count">0 bản ghi đã chọn</span><button class="btn btn-danger btn-sm">Xóa hàng loạt</button></div><div class="pagination"><span class="pagination-info">Hiển thị 1-20 / 6 kết quả</span><div class="pagination-pages"><button class="btn btn-sm">‹</button><button class="btn btn-sm btn-primary">1</button><button class="btn btn-sm">2</button><button class="btn btn-sm">3</button><button class="btn btn-sm">›</button></div><div class="pagination-size"><span>Hiển thị</span><select class="form-control" style="width:auto"><option>10/trang</option><option selected>20/trang</option><option>50/trang</option><option>100/trang</option></select><span>/ trang</span></div></div>
+
+    </main>
+  </div>
+</body>
+</html>

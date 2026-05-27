@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Đánh giá Hiệu quả — PM hỗ trợ pháp lý doanh nghiệp</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/design-system.css"><link rel="stylesheet" href="../css/layout.css"><link rel="stylesheet" href="../css/components.css">
+  <script src="../js/shell.js" defer></script><script src="../js/app.js" defer></script>
+  <meta name="description" content="Đánh giá hiệu quả hỗ trợ pháp lý">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Bỏ qua đến nội dung chính</a>
+<div class="viewport-warning"><span class="icon">🖥️</span><div class="message">Yêu cầu ≥ 1024px</div></div>
+<div class="app-shell">
+  <aside class="sidebar" data-shell></aside><header class="topbar" data-shell></header>
+  <main class="content" id="main-content">
+    <nav class="breadcrumb" aria-label="Breadcrumb"><a href="../dashboard.html">Trang chủ</a><span class="separator">›</span><span class="current">Đánh giá hiệu quả</span></nav>
+    <div class="page-header"><h1 class="page-title">Kế hoạch đánh giá hiệu quả</h1><div class="page-actions"><button class="btn btn-secondary btn-sm">Xuất Excel</button><button class="btn btn-primary">+ Thêm mới</button></div></div>
+    <div class="filter-bar">
+      <div class="filter-group" style="flex:1"><label>Tìm kiếm</label><input type="text" class="form-control search" placeholder="Tên, mã đợt..."></div>
+      <div class="filter-group"><label>Tần suất</label><select class="form-control"><option>Tất cả</option><option>Sơ bộ 6 tháng</option><option>Tròn năm</option></select></div>
+      <div class="filter-group"><label>Đối tượng</label><select class="form-control"><option>Tất cả</option><option>Vụ việc</option><option>Đào tạo</option><option>Tổng hợp</option></select></div>
+      <div class="filter-group"><label>Trạng thái</label><select class="form-control"><option>Tất cả</option><option>Nháp</option><option>Chờ duyệt PC</option><option>Đang đánh giá</option><option>Chờ duyệt BC</option><option>Hoàn thành</option></select></div>
+      <div class="filter-group" style="align-self:flex-end"><button class="btn btn-primary btn-sm">Tìm kiếm</button></div>
+      <div class="filter-group" style="align-self:flex-end"><button class="btn btn-ghost btn-sm">↻ Xóa bộ lọc</button></div>
+    </div>
+    <div class="card">
+      <div class="data-table-wrapper">
+        <table class="data-table">
+          <thead><tr><th class="table-checkbox"><input type="checkbox"></th><th>Mã đợt</th><th style="min-width:200px">Tên đợt</th><th>Tần suất</th><th>Đối tượng</th><th>Kỳ đánh giá</th><th>Trạng thái</th><th>Người tạo</th><th>Hành động</th></tr></thead>
+          <tbody>
+            <tr><td class="table-checkbox"><input type="checkbox"></td><td style="font-weight:500">DG-20260401-001</td><td>ĐG Hiệu quả hỗ trợ pháp lý Quý 1/2026</td><td>Sơ bộ 6 tháng</td><td>Vụ việc</td><td>01/01–31/03/2026</td><td><span class="badge" style="background:#DBEAFE;color:#1D4ED8">Đang đánh giá</span></td><td>Nguyễn Admin</td><td class="cell-actions"><a href="chi-tiet.html" class="action-btn">Xem</a><button class="action-btn">Sửa</button></td></tr>
+            <tr><td class="table-checkbox"><input type="checkbox"></td><td style="font-weight:500">DG-20251201-003</td><td>ĐG Tổng hợp năm 2025</td><td>Tròn năm</td><td>Tổng hợp</td><td>01/01–31/12/2025</td><td><span class="badge" style="background:#D1FAE5;color:#059669">Hoàn thành</span></td><td>Trần Hương</td><td class="cell-actions"><a href="chi-tiet.html" class="action-btn">Xem</a></td></tr>
+            <tr><td class="table-checkbox"><input type="checkbox"></td><td style="font-weight:500">DG-20260315-002</td><td>ĐG Hiệu quả Đào tạo 2025</td><td>Tròn năm</td><td>Đào tạo</td><td>01/01–31/12/2025</td><td><span class="badge" style="background:#FEF3C7;color:#D97706">Chờ duyệt BC</span></td><td>Phạm N. Bích</td><td class="cell-actions"><a href="chi-tiet.html" class="action-btn">Xem</a></td></tr>
+            <tr><td class="table-checkbox"><input type="checkbox"></td><td style="font-weight:500">DG-20260201-004</td><td>ĐG hỗ trợ pháp lý cho DN FDI Q4/2025</td><td>Sơ bộ 6 tháng</td><td>Vụ việc</td><td>01/10–31/12/2025</td><td><span class="badge" style="background:#E5E7EB;color:#6B7280">Nháp</span></td><td>Nguyễn Admin</td><td class="cell-actions"><a href="chi-tiet.html" class="action-btn">Xem</a><button class="action-btn">Sửa</button><button class="action-btn action-danger">Xóa</button></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="pagination" style="padding:12px 24px">
+        <span class="pagination-info">Hiển thị 1-4 / 4 kết quả</span>
+        <div class="pagination-pages">
+          <button class="btn btn-sm" disabled>‹</button>
+          <button class="btn btn-sm btn-primary">1</button>
+          <button class="btn btn-sm">›</button>
+        </div>
+        <div class="pagination-size"><span>Hiển thị</span><select class="form-control" style="width:auto"><option>10/trang</option><option selected>20/trang</option><option>50/trang</option><option>100/trang</option></select><span>/ trang</span></div>
+      </div>
+    </div>
+  </main>
+</div>
+</body></html>

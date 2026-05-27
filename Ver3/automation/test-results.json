@@ -1,0 +1,3457 @@
+{
+  "config": {
+    "configFile": "C:\\HoaAG\\LuatDN5\\automation\\playwright.config.ts",
+    "rootDir": "C:/HoaAG/LuatDN5/automation",
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "C:/HoaAG/LuatDN5/automation/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "frId": "FR-II-01",
+          "title": "Quản lý thông tin hỏi đáp, vướng mắc pháp lý (UC10)",
+          "module": "hoi-dap",
+          "totalTestCases": 42
+        },
+        "id": "fr-ii-01",
+        "name": "fr-ii-01",
+        "testDir": "C:/HoaAG/LuatDN5/automation/src/features/fr-ii-01-quan-ly-hoi-dap/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 90000
+      },
+      {
+        "outputDir": "C:/HoaAG/LuatDN5/automation/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "frId": "FR-II-04",
+          "title": "Quản lý thông tin tiếp nhận xử lý (UC13)",
+          "module": "hoi-dap",
+          "totalTestCases": 58
+        },
+        "id": "fr-ii-04",
+        "name": "fr-ii-04",
+        "testDir": "C:/HoaAG/LuatDN5/automation/src/features/fr-ii-04-tiep-nhan-xu-ly/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 90000
+      },
+      {
+        "outputDir": "C:/HoaAG/LuatDN5/automation/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "frId": "FR-II-CROSS-01",
+          "title": "Cấu hình & Kiểm soát SLA Hỏi đáp (Background Job)",
+          "module": "hoi-dap",
+          "totalTestCases": 38
+        },
+        "id": "fr-ii-cross-01",
+        "name": "fr-ii-cross-01",
+        "testDir": "C:/HoaAG/LuatDN5/automation/src/features/fr-ii-cross-01-sla-job/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 90000
+      },
+      {
+        "outputDir": "C:/HoaAG/LuatDN5/automation/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "frId": "FR-II-NEW-02",
+          "title": "Quản lý mẫu câu hỏi/phản hồi",
+          "module": "hoi-dap / quan-tri",
+          "totalTestCases": 58
+        },
+        "id": "fr-ii-new-02",
+        "name": "fr-ii-new-02",
+        "testDir": "C:/HoaAG/LuatDN5/automation/src/features/fr-ii-new-02-mau-phan-hoi/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 90000
+      },
+      {
+        "outputDir": "C:/HoaAG/LuatDN5/automation/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "frId": "FR-II-NEW-01",
+          "title": "Cấu hình lĩnh vực ↔ phân công xử lý",
+          "module": "quan-tri-he-thong",
+          "totalTestCases": 18
+        },
+        "id": "fr-ii-new-01",
+        "name": "fr-ii-new-01",
+        "testDir": "C:/HoaAG/LuatDN5/automation/src/features/fr-ii-new-01-cau-hinh-phan-cong/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 90000
+      },
+      {
+        "outputDir": "C:/HoaAG/LuatDN5/automation/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "frId": "FR-II-NEW-02",
+          "title": "Recon",
+          "totalTestCases": 3
+        },
+        "id": "fr-ii-new-02-recon",
+        "name": "fr-ii-new-02-recon",
+        "testDir": "C:/HoaAG/LuatDN5/automation/src/features/fr-ii-new-02-mau-phan-hoi/_recon",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 90000
+      },
+      {
+        "outputDir": "C:/HoaAG/LuatDN5/automation/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "frId": "FR-II-02",
+          "title": "Tìm kiếm hỏi đáp tổng hợp (UC11)",
+          "module": "hoi-dap",
+          "totalTestCases": 52
+        },
+        "id": "fr-ii-02",
+        "name": "fr-ii-02",
+        "testDir": "C:/HoaAG/LuatDN5/automation/src/features/fr-ii-02-tim-kiem-hoi-dap/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 90000
+      },
+      {
+        "outputDir": "C:/HoaAG/LuatDN5/automation/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "frId": "FR-II-02",
+          "title": "Bug verification",
+          "totalTestCases": 10
+        },
+        "id": "fr-ii-02-verify",
+        "name": "fr-ii-02-verify",
+        "testDir": "C:/HoaAG/LuatDN5/automation/src/features/fr-ii-02-tim-kiem-hoi-dap/_verify",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 90000
+      },
+      {
+        "outputDir": "C:/HoaAG/LuatDN5/automation/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "frId": "FR-II-03",
+          "title": "Tiếp nhận xử lý hỏi đáp (UC12)",
+          "module": "hoi-dap",
+          "totalTestCases": 38
+        },
+        "id": "fr-ii-03",
+        "name": "fr-ii-03",
+        "testDir": "C:/HoaAG/LuatDN5/automation/src/features/fr-ii-03-tiep-nhan/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 90000
+      },
+      {
+        "outputDir": "C:/HoaAG/LuatDN5/automation/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "frId": "FR-II-03",
+          "title": "Bug verification",
+          "totalTestCases": 5
+        },
+        "id": "fr-ii-03-verify",
+        "name": "fr-ii-03-verify",
+        "testDir": "C:/HoaAG/LuatDN5/automation/src/features/fr-ii-03-tiep-nhan/_verify",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 90000
+      },
+      {
+        "outputDir": "C:/HoaAG/LuatDN5/automation/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "frId": "FR-II-05",
+          "title": "Recon",
+          "totalTestCases": 1
+        },
+        "id": "fr-ii-05-recon",
+        "name": "fr-ii-05-recon",
+        "testDir": "C:/HoaAG/LuatDN5/automation/src/features/fr-ii-05-tim-kiem-tiep-nhan/_recon",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 90000
+      },
+      {
+        "outputDir": "C:/HoaAG/LuatDN5/automation/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "frId": "FR-II-05",
+          "title": "Tìm kiếm hỏi đáp đã tiếp nhận (UC14)",
+          "module": "hoi-dap",
+          "totalTestCases": 56
+        },
+        "id": "fr-ii-05",
+        "name": "fr-ii-05",
+        "testDir": "C:/HoaAG/LuatDN5/automation/src/features/fr-ii-05-tim-kiem-tiep-nhan/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 90000
+      },
+      {
+        "outputDir": "C:/HoaAG/LuatDN5/automation/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "frId": "FR-II-06",
+          "title": "Verify bugs",
+          "totalTestCases": 4
+        },
+        "id": "fr-ii-06-verify",
+        "name": "fr-ii-06-verify",
+        "testDir": "C:/HoaAG/LuatDN5/automation/src/features/fr-ii-06-phan-cong-xu-ly/_verify",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 90000
+      },
+      {
+        "outputDir": "C:/HoaAG/LuatDN5/automation/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "frId": "FR-II-06",
+          "title": "Phân công xử lý câu hỏi (UC15)",
+          "module": "hoi-dap",
+          "totalTestCases": 58
+        },
+        "id": "fr-ii-06",
+        "name": "fr-ii-06",
+        "testDir": "C:/HoaAG/LuatDN5/automation/src/features/fr-ii-06-phan-cong-xu-ly/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 90000
+      },
+      {
+        "outputDir": "C:/HoaAG/LuatDN5/automation/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "frId": "FR-II-07",
+          "title": "Phản hồi câu hỏi (UC16)",
+          "module": "hoi-dap",
+          "totalTestCases": 62
+        },
+        "id": "fr-ii-07",
+        "name": "fr-ii-07",
+        "testDir": "C:/HoaAG/LuatDN5/automation/src/features/fr-ii-07-phan-hoi-cau-hoi/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 90000
+      },
+      {
+        "outputDir": "C:/HoaAG/LuatDN5/automation/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "frId": "FR-II-09",
+          "title": "Recon",
+          "totalTestCases": 1
+        },
+        "id": "fr-ii-09-recon",
+        "name": "fr-ii-09-recon",
+        "testDir": "C:/HoaAG/LuatDN5/automation/src/features/fr-ii-09-cau-hoi-da-xu-ly/_recon",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 90000
+      },
+      {
+        "outputDir": "C:/HoaAG/LuatDN5/automation/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "frId": "FR-II-09",
+          "title": "Quản lý câu hỏi đã xử lý (UC18)",
+          "module": "hoi-dap",
+          "totalTestCases": 62
+        },
+        "id": "fr-ii-09",
+        "name": "fr-ii-09",
+        "testDir": "C:/HoaAG/LuatDN5/automation/src/features/fr-ii-09-cau-hoi-da-xu-ly/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 90000
+      },
+      {
+        "outputDir": "C:/HoaAG/LuatDN5/automation/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "frId": "FR-II-08",
+          "title": "Quản lý công khai phản hồi (UC17)",
+          "module": "hoi-dap",
+          "totalTestCases": 68
+        },
+        "id": "fr-ii-08",
+        "name": "fr-ii-08",
+        "testDir": "C:/HoaAG/LuatDN5/automation/src/features/fr-ii-08-cong-khai-phan-hoi/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 90000
+      },
+      {
+        "outputDir": "C:/HoaAG/LuatDN5/automation/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "frId": "FR-II-10",
+          "title": "Báo cáo thống kê hỏi đáp pháp lý (UC120 / FR-IX-01)",
+          "module": "bao-cao",
+          "totalTestCases": 14
+        },
+        "id": "fr-ii-10",
+        "name": "fr-ii-10",
+        "testDir": "C:/HoaAG/LuatDN5/automation/src/features/fr-ii-10-bao-cao-hoi-dap/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 90000
+      },
+      {
+        "outputDir": "C:/HoaAG/LuatDN5/automation/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "frId": "FR-IV-01",
+          "title": "Recon TVV",
+          "totalTestCases": 1
+        },
+        "id": "fr-iv-01-recon",
+        "name": "fr-iv-01-recon",
+        "testDir": "C:/HoaAG/LuatDN5/automation/src/features/fr-iv-01-quan-ly-tvv/_recon",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 90000
+      },
+      {
+        "outputDir": "C:/HoaAG/LuatDN5/automation/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "frId": "FR-IV-01",
+          "title": "Quản lý Tư vấn viên / Chuyên gia (UC39)",
+          "module": "tu-van-vien",
+          "totalTestCases": 78
+        },
+        "id": "fr-iv-01",
+        "name": "fr-iv-01",
+        "testDir": "C:/HoaAG/LuatDN5/automation/src/features/fr-iv-01-quan-ly-tvv/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 90000
+      },
+      {
+        "outputDir": "C:/HoaAG/LuatDN5/automation/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "frId": "FR-IV-05",
+          "title": "Recon",
+          "totalTestCases": 1
+        },
+        "id": "fr-iv-05-recon",
+        "name": "fr-iv-05-recon",
+        "testDir": "C:/HoaAG/LuatDN5/automation/src/features/fr-iv-05-xem-chi-tiet-tvv/_recon",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 90000
+      },
+      {
+        "outputDir": "C:/HoaAG/LuatDN5/automation/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "frId": "FR-IV-05",
+          "title": "Xem chi tiết Tư vấn viên (UC43) — SCR-IV-03",
+          "module": "tu-van-vien",
+          "totalTestCases": 65
+        },
+        "id": "fr-iv-05",
+        "name": "fr-iv-05",
+        "testDir": "C:/HoaAG/LuatDN5/automation/src/features/fr-iv-05-xem-chi-tiet-tvv/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 90000
+      },
+      {
+        "outputDir": "C:/HoaAG/LuatDN5/automation/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "frId": "FR-IV-11",
+          "title": "Recon NHT profile",
+          "totalTestCases": 1
+        },
+        "id": "fr-iv-11-recon",
+        "name": "fr-iv-11-recon",
+        "testDir": "C:/HoaAG/LuatDN5/automation/src/features/fr-iv-11-nht-cap-nhat-ho-so/_recon",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 90000
+      },
+      {
+        "outputDir": "C:/HoaAG/LuatDN5/automation/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "frId": "FR-IV-11",
+          "title": "NHT cập nhật hồ sơ (UC49) — SCR-IV-02",
+          "module": "tu-van-vien",
+          "totalTestCases": 40
+        },
+        "id": "fr-iv-11",
+        "name": "fr-iv-11",
+        "testDir": "C:/HoaAG/LuatDN5/automation/src/features/fr-iv-11-nht-cap-nhat-ho-so/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 90000
+      },
+      {
+        "outputDir": "C:/HoaAG/LuatDN5/automation/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "frId": "FR-IV-02",
+          "title": "Recon Tìm kiếm TVV",
+          "totalTestCases": 1
+        },
+        "id": "fr-iv-02-recon",
+        "name": "fr-iv-02-recon",
+        "testDir": "C:/HoaAG/LuatDN5/automation/src/features/fr-iv-02-tim-kiem-tvv/_recon",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 90000
+      },
+      {
+        "outputDir": "C:/HoaAG/LuatDN5/automation/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "frId": "FR-IV-02",
+          "title": "Tìm kiếm Tư vấn viên (UC40) — SCR-IV-01",
+          "module": "tu-van-vien",
+          "totalTestCases": 70
+        },
+        "id": "fr-iv-02",
+        "name": "fr-iv-02",
+        "testDir": "C:/HoaAG/LuatDN5/automation/src/features/fr-iv-02-tim-kiem-tvv/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 90000
+      },
+      {
+        "outputDir": "C:/HoaAG/LuatDN5/automation/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "frId": "FR-IV-02",
+          "title": "Bug verification",
+          "totalTestCases": 4
+        },
+        "id": "fr-iv-02-verify",
+        "name": "fr-iv-02-verify",
+        "testDir": "C:/HoaAG/LuatDN5/automation/src/features/fr-iv-02-tim-kiem-tvv/_verify",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 90000
+      },
+      {
+        "outputDir": "C:/HoaAG/LuatDN5/automation/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "frId": "FR-IV-03",
+          "title": "Đăng ký tham gia mạng lưới tư vấn viên (UC41)",
+          "module": "chuyen-gia-tvv",
+          "totalTestCases": 44
+        },
+        "id": "fr-iv-03",
+        "name": "fr-iv-03",
+        "testDir": "C:/HoaAG/LuatDN5/automation/src/features/fr-iv-03-dang-ky-tham-gia-mang-luoi/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 90000
+      },
+      {
+        "outputDir": "C:/HoaAG/LuatDN5/automation/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "frId": "FR-IV-03",
+          "title": "Bug verification (Rule BR)",
+          "totalTestCases": 5
+        },
+        "id": "fr-iv-03-verify",
+        "name": "fr-iv-03-verify",
+        "testDir": "C:/HoaAG/LuatDN5/automation/src/features/fr-iv-03-dang-ky-tham-gia-mang-luoi/_verify",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 90000
+      },
+      {
+        "outputDir": "C:/HoaAG/LuatDN5/automation/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "frId": "FR-IV-03",
+          "title": "Unblock skipped TCs (discovery)",
+          "totalTestCases": 11
+        },
+        "id": "fr-iv-03-unblock",
+        "name": "fr-iv-03-unblock",
+        "testDir": "C:/HoaAG/LuatDN5/automation/src/features/fr-iv-03-dang-ky-tham-gia-mang-luoi/_unblock",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 90000
+      },
+      {
+        "outputDir": "C:/HoaAG/LuatDN5/automation/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "frId": "FR-IV-07",
+          "title": "Recon Phê duyệt TVV",
+          "totalTestCases": 4
+        },
+        "id": "fr-iv-07-recon",
+        "name": "fr-iv-07-recon",
+        "testDir": "C:/HoaAG/LuatDN5/automation/src/features/fr-iv-07-phe-duyet-tvv/_recon",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 90000
+      },
+      {
+        "outputDir": "C:/HoaAG/LuatDN5/automation/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "frId": "FR-IV-07",
+          "title": "Phê duyệt Tư vấn viên (UC45) — SCR-IV-03 action buttons",
+          "module": "tu-van-vien",
+          "totalTestCases": 40
+        },
+        "id": "fr-iv-07",
+        "name": "fr-iv-07",
+        "testDir": "C:/HoaAG/LuatDN5/automation/src/features/fr-iv-07-phe-duyet-tvv/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 90000
+      },
+      {
+        "outputDir": "C:/HoaAG/LuatDN5/automation/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "frId": "FR-IV-06",
+          "title": "Recon Thẩm định TVV",
+          "totalTestCases": 1
+        },
+        "id": "fr-iv-06-recon",
+        "name": "fr-iv-06-recon",
+        "testDir": "C:/HoaAG/LuatDN5/automation/src/features/fr-iv-06-tham-dinh-tvv/_recon",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 90000
+      },
+      {
+        "outputDir": "C:/HoaAG/LuatDN5/automation/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "frId": "FR-IV-06",
+          "title": "Thẩm định hồ sơ TVV (UC44) — SCR-IV-03 tab Thẩm định",
+          "module": "tu-van-vien",
+          "totalTestCases": 50
+        },
+        "id": "fr-iv-06",
+        "name": "fr-iv-06",
+        "testDir": "C:/HoaAG/LuatDN5/automation/src/features/fr-iv-06-tham-dinh-tvv/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 90000
+      },
+      {
+        "outputDir": "C:/HoaAG/LuatDN5/automation/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "frId": "FR-IV-12",
+          "title": "Recon modal Cập nhật TT",
+          "totalTestCases": 1
+        },
+        "id": "fr-iv-12-recon",
+        "name": "fr-iv-12-recon",
+        "testDir": "C:/HoaAG/LuatDN5/automation/src/features/fr-iv-12-cap-nhat-trang-thai-tvv/_recon",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 90000
+      },
+      {
+        "outputDir": "C:/HoaAG/LuatDN5/automation/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "frId": "FR-IV-12",
+          "title": "Cập nhật trạng thái TVV (UC50) — SCR-IV-03 modal",
+          "module": "tu-van-vien",
+          "totalTestCases": 40
+        },
+        "id": "fr-iv-12",
+        "name": "fr-iv-12",
+        "testDir": "C:/HoaAG/LuatDN5/automation/src/features/fr-iv-12-cap-nhat-trang-thai-tvv/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 90000
+      },
+      {
+        "outputDir": "C:/HoaAG/LuatDN5/automation/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "frId": "FR-IV-09",
+          "title": "Recon Đánh giá TVV",
+          "totalTestCases": 1
+        },
+        "id": "fr-iv-09-recon",
+        "name": "fr-iv-09-recon",
+        "testDir": "C:/HoaAG/LuatDN5/automation/src/features/fr-iv-09-danh-gia-tvv/_recon",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 90000
+      },
+      {
+        "outputDir": "C:/HoaAG/LuatDN5/automation/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "frId": "FR-IV-09",
+          "title": "Đánh giá Tư vấn viên (UC47) — SCR-IV-03 tab Đánh giá",
+          "module": "tu-van-vien",
+          "totalTestCases": 38
+        },
+        "id": "fr-iv-09",
+        "name": "fr-iv-09",
+        "testDir": "C:/HoaAG/LuatDN5/automation/src/features/fr-iv-09-danh-gia-tvv/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 90000
+      },
+      {
+        "outputDir": "C:/HoaAG/LuatDN5/automation/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "frId": "FR-IV-10",
+          "title": "Recon Lịch sử hỗ trợ",
+          "totalTestCases": 1
+        },
+        "id": "fr-iv-10-recon",
+        "name": "fr-iv-10-recon",
+        "testDir": "C:/HoaAG/LuatDN5/automation/src/features/fr-iv-10-xem-lich-su-ho-tro/_recon",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 90000
+      },
+      {
+        "outputDir": "C:/HoaAG/LuatDN5/automation/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "frId": "FR-IV-10",
+          "title": "Xem lịch sử hỗ trợ TVV (UC48) — SCR-IV-03 Tab Lịch sử",
+          "module": "tu-van-vien",
+          "totalTestCases": 52
+        },
+        "id": "fr-iv-10",
+        "name": "fr-iv-10",
+        "testDir": "C:/HoaAG/LuatDN5/automation/src/features/fr-iv-10-xem-lich-su-ho-tro/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 90000
+      },
+      {
+        "outputDir": "C:/HoaAG/LuatDN5/automation/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "frId": "FR-IV-08",
+          "title": "Recon Công khai MLTV",
+          "totalTestCases": 1
+        },
+        "id": "fr-iv-08-recon",
+        "name": "fr-iv-08-recon",
+        "testDir": "C:/HoaAG/LuatDN5/automation/src/features/fr-iv-08-cong-khai-mang-luoi-tvv/_recon",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 90000
+      },
+      {
+        "outputDir": "C:/HoaAG/LuatDN5/automation/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "frId": "FR-IV-08",
+          "title": "Công khai mạng lưới TVV (UC46) — Cổng PLQG outbound",
+          "module": "tu-van-vien",
+          "totalTestCases": 72
+        },
+        "id": "fr-iv-08",
+        "name": "fr-iv-08",
+        "testDir": "C:/HoaAG/LuatDN5/automation/src/features/fr-iv-08-cong-khai-mang-luoi-tvv/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 90000
+      },
+      {
+        "outputDir": "C:/HoaAG/LuatDN5/automation/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "frId": "FR-IV-04",
+          "title": "Cập nhật năng lực TVV (UC42) — SCR-IV-03 Tab Năng lực",
+          "module": "tu-van-vien",
+          "totalTestCases": 58
+        },
+        "id": "fr-iv-04",
+        "name": "fr-iv-04",
+        "testDir": "C:/HoaAG/LuatDN5/automation/src/features/fr-iv-04-cap-nhat-nang-luc/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 90000
+      },
+      {
+        "outputDir": "C:/HoaAG/LuatDN5/automation/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "frId": "FR-IV-CROSS-01",
+          "title": "Tổng hợp điểm đánh giá TVV (cross-cutting background)",
+          "module": "tu-van-vien",
+          "totalTestCases": 45
+        },
+        "id": "fr-iv-cross-01",
+        "name": "fr-iv-cross-01",
+        "testDir": "C:/HoaAG/LuatDN5/automation/src/features/fr-iv-cross-01-aggregate-tvv-rating/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 90000
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "html",
+        {
+          "open": "never"
+        }
+      ],
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "test-results.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.59.1",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "src\\features\\fr-iv-04-cap-nhat-nang-luc\\tests\\m1-access.spec.ts",
+      "file": "src/features/fr-iv-04-cap-nhat-nang-luc/tests/m1-access.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "FR-IV-04 — M1: Access & Authorization",
+          "file": "src/features/fr-iv-04-cap-nhat-nang-luc/tests/m1-access.spec.ts",
+          "line": 11,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TC-IV04-001 — CB NV cùng đơn vị (canbo_bn) thấy TVV + mở Tab Năng lực + có nút \"Cập nhật năng lực\"",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "fr-iv-04",
+                  "projectName": "fr-iv-04",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 6935,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-04-21T08:44:13.565Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "ee25d276c623effa16b2-37276376421d75ad7ab0",
+              "file": "src/features/fr-iv-04-cap-nhat-nang-luc/tests/m1-access.spec.ts",
+              "line": 12,
+              "column": 7
+            },
+            {
+              "title": "TC-IV04-002 — Trạng thái DANG_HOAT_DONG cho phép mở form cập nhật năng lực",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "fr-iv-04",
+                  "projectName": "fr-iv-04",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 6315,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-04-21T08:44:20.680Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "ee25d276c623effa16b2-036be674c3bfb3ed5424",
+              "file": "src/features/fr-iv-04-cap-nhat-nang-luc/tests/m1-access.spec.ts",
+              "line": 34,
+              "column": 7
+            },
+            {
+              "title": "TC-IV04-005 — Chưa đăng nhập: truy cập URL detail → không thấy hồ sơ + URL chuyển login/auth",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "fr-iv-04",
+                  "projectName": "fr-iv-04",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2015,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-04-21T08:44:27.014Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "ee25d276c623effa16b2-eb3e104494568ff561f5",
+              "file": "src/features/fr-iv-04-cap-nhat-nang-luc/tests/m1-access.spec.ts",
+              "line": 56,
+              "column": 7
+            },
+            {
+              "title": "TC-IV04-003 — Cross-unit isolation: canbo_tinh (DP-HNI) KHÔNG thấy TVV-BKH-0001 — BLOCKED: app không enforce BR-AUTH-08 (danh sách TVV share cross-unit — lỗi thuộc scope FR-IV-01)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [
+                    {
+                      "type": "fixme",
+                      "location": {
+                        "file": "C:\\HoaAG\\LuatDN5\\automation\\src\\features\\fr-iv-04-cap-nhat-nang-luc\\tests\\m1-access.spec.ts",
+                        "line": 76,
+                        "column": 8
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "fr-iv-04",
+                  "projectName": "fr-iv-04",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-04-21T08:44:29.057Z",
+                      "annotations": [
+                        {
+                          "type": "fixme",
+                          "location": {
+                            "file": "C:\\HoaAG\\LuatDN5\\automation\\src\\features\\fr-iv-04-cap-nhat-nang-luc\\tests\\m1-access.spec.ts",
+                            "line": 76,
+                            "column": 8
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "ee25d276c623effa16b2-d3e51997aadfe98afb43",
+              "file": "src/features/fr-iv-04-cap-nhat-nang-luc/tests/m1-access.spec.ts",
+              "line": 76,
+              "column": 8
+            },
+            {
+              "title": "TC-IV04-004 — Cross-unit direct URL: canbo_tinh mở /chuyen-gia-tvv/{id thuộc BKH} — cần BR-AUTH-08 verification endpoint riêng",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [
+                    {
+                      "type": "fixme",
+                      "location": {
+                        "file": "C:\\HoaAG\\LuatDN5\\automation\\src\\features\\fr-iv-04-cap-nhat-nang-luc\\tests\\m1-access.spec.ts",
+                        "line": 80,
+                        "column": 8
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "fr-iv-04",
+                  "projectName": "fr-iv-04",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-04-21T08:44:29.058Z",
+                      "annotations": [
+                        {
+                          "type": "fixme",
+                          "location": {
+                            "file": "C:\\HoaAG\\LuatDN5\\automation\\src\\features\\fr-iv-04-cap-nhat-nang-luc\\tests\\m1-access.spec.ts",
+                            "line": 80,
+                            "column": 8
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "ee25d276c623effa16b2-1f3b31d9c22c4aab0a8f",
+              "file": "src/features/fr-iv-04-cap-nhat-nang-luc/tests/m1-access.spec.ts",
+              "line": 80,
+              "column": 8
+            },
+            {
+              "title": "TC-IV04-006 — QTHT force-edit audit flag (cần admin audit endpoint)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [
+                    {
+                      "type": "fixme",
+                      "location": {
+                        "file": "C:\\HoaAG\\LuatDN5\\automation\\src\\features\\fr-iv-04-cap-nhat-nang-luc\\tests\\m1-access.spec.ts",
+                        "line": 84,
+                        "column": 8
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "fr-iv-04",
+                  "projectName": "fr-iv-04",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-04-21T08:44:29.059Z",
+                      "annotations": [
+                        {
+                          "type": "fixme",
+                          "location": {
+                            "file": "C:\\HoaAG\\LuatDN5\\automation\\src\\features\\fr-iv-04-cap-nhat-nang-luc\\tests\\m1-access.spec.ts",
+                            "line": 84,
+                            "column": 8
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "ee25d276c623effa16b2-0bd462d875038d86fcec",
+              "file": "src/features/fr-iv-04-cap-nhat-nang-luc/tests/m1-access.spec.ts",
+              "line": 84,
+              "column": 8
+            },
+            {
+              "title": "TC-IV04-007 — Session timeout khi đang nhập form (cần stub clock)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [
+                    {
+                      "type": "fixme",
+                      "location": {
+                        "file": "C:\\HoaAG\\LuatDN5\\automation\\src\\features\\fr-iv-04-cap-nhat-nang-luc\\tests\\m1-access.spec.ts",
+                        "line": 85,
+                        "column": 8
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "fr-iv-04",
+                  "projectName": "fr-iv-04",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-04-21T08:44:29.059Z",
+                      "annotations": [
+                        {
+                          "type": "fixme",
+                          "location": {
+                            "file": "C:\\HoaAG\\LuatDN5\\automation\\src\\features\\fr-iv-04-cap-nhat-nang-luc\\tests\\m1-access.spec.ts",
+                            "line": 85,
+                            "column": 8
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "ee25d276c623effa16b2-5ed4ff04b3365848e437",
+              "file": "src/features/fr-iv-04-cap-nhat-nang-luc/tests/m1-access.spec.ts",
+              "line": 85,
+              "column": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "src\\features\\fr-iv-04-cap-nhat-nang-luc\\tests\\m2-form-display.spec.ts",
+      "file": "src/features/fr-iv-04-cap-nhat-nang-luc/tests/m2-form-display.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "FR-IV-04 — M2: Form Display",
+          "file": "src/features/fr-iv-04-cap-nhat-nang-luc/tests/m2-form-display.spec.ts",
+          "line": 20,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TC-IV04-008 — Tab Năng lực hiển thị section \"Năng lực chuyên môn\" + nút \"Cập nhật năng lực\"",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "fr-iv-04",
+                  "projectName": "fr-iv-04",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 5994,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-04-21T08:44:29.067Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "10029a39959ab3026901-5b0eee0860eee8487f52",
+              "file": "src/features/fr-iv-04-cap-nhat-nang-luc/tests/m2-form-display.spec.ts",
+              "line": 21,
+              "column": 7
+            },
+            {
+              "title": "TC-IV04-010 — Click \"Cập nhật năng lực\" mở form inline với đầy đủ field",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "fr-iv-04",
+                  "projectName": "fr-iv-04",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 6945,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-04-21T08:44:35.078Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "10029a39959ab3026901-d1e004acb6f3603254ec",
+              "file": "src/features/fr-iv-04-cap-nhat-nang-luc/tests/m2-form-display.spec.ts",
+              "line": 31,
+              "column": 7
+            },
+            {
+              "title": "TC-IV04-011 — Prefill lĩnh vực pháp luật Select hiển thị (có thể rỗng nếu test khác đã modify)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [
+                    {
+                      "type": "prefill-empty",
+                      "description": "Prefill rỗng — có thể do test khác đã modify. UI vẫn render select component."
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "fr-iv-04",
+                  "projectName": "fr-iv-04",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 6635,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-04-21T08:44:42.053Z",
+                      "annotations": [
+                        {
+                          "type": "prefill-empty",
+                          "description": "Prefill rỗng — có thể do test khác đã modify. UI vẫn render select component."
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "10029a39959ab3026901-4bf1b513d6026c85a940",
+              "file": "src/features/fr-iv-04-cap-nhat-nang-luc/tests/m2-form-display.spec.ts",
+              "line": 47,
+              "column": 7
+            },
+            {
+              "title": "TC-IV04-012 — Counter ký tự hiển thị đúng khi nhập",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "fr-iv-04",
+                  "projectName": "fr-iv-04",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 6221,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-04-21T08:44:48.707Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "10029a39959ab3026901-839e980859857907bf63",
+              "file": "src/features/fr-iv-04-cap-nhat-nang-luc/tests/m2-form-display.spec.ts",
+              "line": 72,
+              "column": 7
+            },
+            {
+              "title": "TC-IV04-013 — Nút \"Hủy\" đóng form mà không lưu",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "fr-iv-04",
+                  "projectName": "fr-iv-04",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 5220,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-04-21T08:44:54.943Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "10029a39959ab3026901-1082673f71d5ba976748",
+              "file": "src/features/fr-iv-04-cap-nhat-nang-luc/tests/m2-form-display.spec.ts",
+              "line": 88,
+              "column": 7
+            },
+            {
+              "title": "TC-IV04-014 — Nút \"Làm lại\" reset dữ liệu đã nhập về trạng thái khởi tạo",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "fr-iv-04",
+                  "projectName": "fr-iv-04",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 5288,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-04-21T08:45:00.175Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "10029a39959ab3026901-27a23ad044872a1c63ed",
+              "file": "src/features/fr-iv-04-cap-nhat-nang-luc/tests/m2-form-display.spec.ts",
+              "line": 100,
+              "column": 7
+            },
+            {
+              "title": "TC-IV04-009 — DN/portal role không vào được detail TVV (redirect hoặc empty state)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "fr-iv-04",
+                  "projectName": "fr-iv-04",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1741,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-04-21T08:45:05.476Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "10029a39959ab3026901-4d10bee46da0e0329996",
+              "file": "src/features/fr-iv-04-cap-nhat-nang-luc/tests/m2-form-display.spec.ts",
+              "line": 124,
+              "column": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "src\\features\\fr-iv-04-cap-nhat-nang-luc\\tests\\m3-validation.spec.ts",
+      "file": "src/features/fr-iv-04-cap-nhat-nang-luc/tests/m3-validation.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "FR-IV-04 — M3: Validation",
+          "file": "src/features/fr-iv-04-cap-nhat-nang-luc/tests/m3-validation.spec.ts",
+          "line": 18,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TC-IV04-015 — kinh_nghiem đúng 5000 ký tự (BVA-max): chấp nhận nhập",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "fr-iv-04",
+                  "projectName": "fr-iv-04",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 5918,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-04-21T08:45:07.235Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "be664bb4be0132624698-08c27eac821945252b38",
+              "file": "src/features/fr-iv-04-cap-nhat-nang-luc/tests/m3-validation.spec.ts",
+              "line": 19,
+              "column": 7
+            },
+            {
+              "title": "TC-IV04-016 — kinh_nghiem vượt 5001 ký tự: textarea chặn ở 5000 (maxlength enforced)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "fr-iv-04",
+                  "projectName": "fr-iv-04",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 7282,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-04-21T08:45:13.164Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "be664bb4be0132624698-8a2f021fb491e67ecc36",
+              "file": "src/features/fr-iv-04-cap-nhat-nang-luc/tests/m3-validation.spec.ts",
+              "line": 30,
+              "column": 7
+            },
+            {
+              "title": "TC-IV04-019 — ghi_chu_cap_nhat đúng 2000 (BVA-max): chấp nhận; 2001: chặn",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "fr-iv-04",
+                  "projectName": "fr-iv-04",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 6721,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-04-21T08:45:20.460Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "be664bb4be0132624698-18e2514919278862bc45",
+              "file": "src/features/fr-iv-04-cap-nhat-nang-luc/tests/m3-validation.spec.ts",
+              "line": 42,
+              "column": 7
+            },
+            {
+              "title": "TC-IV04-024 — Unicode tiếng Việt có dấu: nhập & giữ nguyên",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "fr-iv-04",
+                  "projectName": "fr-iv-04",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 6050,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-04-21T08:45:27.195Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "be664bb4be0132624698-08f02c56c61ae4391123",
+              "file": "src/features/fr-iv-04-cap-nhat-nang-luc/tests/m3-validation.spec.ts",
+              "line": 54,
+              "column": 7
+            },
+            {
+              "title": "TC-IV04-025 — XSS string trong kinh_nghiem: field lưu raw, hiển thị escape (không execute JS)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "fr-iv-04",
+                  "projectName": "fr-iv-04",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 6323,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-04-21T08:45:33.262Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "be664bb4be0132624698-2dd4cc245cf049d89195",
+              "file": "src/features/fr-iv-04-cap-nhat-nang-luc/tests/m3-validation.spec.ts",
+              "line": 63,
+              "column": 7
+            },
+            {
+              "title": "TC-IV04-026 — SQL injection string trong chuyen_nganh: field lưu raw text",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "fr-iv-04",
+                  "projectName": "fr-iv-04",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 5581,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-04-21T08:45:39.599Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "be664bb4be0132624698-24c89ece9991f716c054",
+              "file": "src/features/fr-iv-04-cap-nhat-nang-luc/tests/m3-validation.spec.ts",
+              "line": 77,
+              "column": 7
+            },
+            {
+              "title": "TC-IV04-023 — Observation: nút \"Lưu\" enabled ngay sau mở form (khác SRS A-4)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [
+                    {
+                      "type": "observation",
+                      "description": "Nút Lưu disabled=false ngay sau mở form (SRS A-4 expect disable khi chưa dirty, app enable → spec clarification needed)."
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "fr-iv-04",
+                  "projectName": "fr-iv-04",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 6271,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-04-21T08:45:45.197Z",
+                      "annotations": [
+                        {
+                          "type": "observation",
+                          "description": "Nút Lưu disabled=false ngay sau mở form (SRS A-4 expect disable khi chưa dirty, app enable → spec clarification needed)."
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "be664bb4be0132624698-cc652209fce235282dfb",
+              "file": "src/features/fr-iv-04-cap-nhat-nang-luc/tests/m3-validation.spec.ts",
+              "line": 86,
+              "column": 7
+            },
+            {
+              "title": "TC-IV04-018 — chuyen_nganh BVA UI (empty → length, string length bao nhiêu accept)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [
+                    {
+                      "type": "observation",
+                      "description": "chuyen_nganh UI max observed: 300→200, 500→200. SRS A-3 assumption (300) cần BA confirm."
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "fr-iv-04",
+                  "projectName": "fr-iv-04",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 5591,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-04-21T08:45:51.484Z",
+                      "annotations": [
+                        {
+                          "type": "observation",
+                          "description": "chuyen_nganh UI max observed: 300→200, 500→200. SRS A-3 assumption (300) cần BA confirm."
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "be664bb4be0132624698-febd17d142e8374339c7",
+              "file": "src/features/fr-iv-04-cap-nhat-nang-luc/tests/m3-validation.spec.ts",
+              "line": 97,
+              "column": 7
+            },
+            {
+              "title": "TC-IV04-020 — UI cho phép bỏ chọn hết lĩnh vực (không lưu để tránh pollute state TVV)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [
+                    {
+                      "type": "state",
+                      "description": "TVV đã không có lĩnh vực nào trong pre-state"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "fr-iv-04",
+                  "projectName": "fr-iv-04",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 6367,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-04-21T08:45:57.089Z",
+                      "annotations": [
+                        {
+                          "type": "state",
+                          "description": "TVV đã không có lĩnh vực nào trong pre-state"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "be664bb4be0132624698-615323b81fdb9a465beb",
+              "file": "src/features/fr-iv-04-cap-nhat-nang-luc/tests/m3-validation.spec.ts",
+              "line": 117,
+              "column": 7
+            },
+            {
+              "title": "TC-IV04-017 — kinh_nghiem rỗng + dirty khác → Lưu không crash",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "fr-iv-04",
+                  "projectName": "fr-iv-04",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 6032,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-04-21T08:46:03.476Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "be664bb4be0132624698-3db759493b36f2ce0936",
+              "file": "src/features/fr-iv-04-cap-nhat-nang-luc/tests/m3-validation.spec.ts",
+              "line": 139,
+              "column": 7
+            },
+            {
+              "title": "TC-IV04-021 — linh_vuc_ids không tồn tại (cần API direct): reject",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [
+                    {
+                      "type": "fixme",
+                      "location": {
+                        "file": "C:\\HoaAG\\LuatDN5\\automation\\src\\features\\fr-iv-04-cap-nhat-nang-luc\\tests\\m3-validation.spec.ts",
+                        "line": 152,
+                        "column": 8
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "fr-iv-04",
+                  "projectName": "fr-iv-04",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-04-21T08:46:09.528Z",
+                      "annotations": [
+                        {
+                          "type": "fixme",
+                          "location": {
+                            "file": "C:\\HoaAG\\LuatDN5\\automation\\src\\features\\fr-iv-04-cap-nhat-nang-luc\\tests\\m3-validation.spec.ts",
+                            "line": 152,
+                            "column": 8
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "be664bb4be0132624698-01e75b1dae2d43ba0441",
+              "file": "src/features/fr-iv-04-cap-nhat-nang-luc/tests/m3-validation.spec.ts",
+              "line": 152,
+              "column": 8
+            },
+            {
+              "title": "TC-IV04-022 — linh_vuc_ids đã soft-delete: reject (cần DB setup)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [
+                    {
+                      "type": "fixme",
+                      "location": {
+                        "file": "C:\\HoaAG\\LuatDN5\\automation\\src\\features\\fr-iv-04-cap-nhat-nang-luc\\tests\\m3-validation.spec.ts",
+                        "line": 153,
+                        "column": 8
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "fr-iv-04",
+                  "projectName": "fr-iv-04",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-04-21T08:46:09.529Z",
+                      "annotations": [
+                        {
+                          "type": "fixme",
+                          "location": {
+                            "file": "C:\\HoaAG\\LuatDN5\\automation\\src\\features\\fr-iv-04-cap-nhat-nang-luc\\tests\\m3-validation.spec.ts",
+                            "line": 153,
+                            "column": 8
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "be664bb4be0132624698-2686e73dabaf165dba40",
+              "file": "src/features/fr-iv-04-cap-nhat-nang-luc/tests/m3-validation.spec.ts",
+              "line": 153,
+              "column": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "src\\features\\fr-iv-04-cap-nhat-nang-luc\\tests\\m4-upload.spec.ts",
+      "file": "src/features/fr-iv-04-cap-nhat-nang-luc/tests/m4-upload.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "FR-IV-04 — M4: Upload Chứng chỉ",
+          "file": "src/features/fr-iv-04-cap-nhat-nang-luc/tests/m4-upload.spec.ts",
+          "line": 20,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TC-IV04-027 — Upload 1 PDF nhỏ hợp lệ: xuất hiện trong upload list",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "fr-iv-04",
+                  "projectName": "fr-iv-04",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 6993,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-04-21T08:46:09.538Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "aeeae4e8207cbf43cd12-52878af8c7ebd0756884",
+              "file": "src/features/fr-iv-04-cap-nhat-nang-luc/tests/m4-upload.spec.ts",
+              "line": 21,
+              "column": 7
+            },
+            {
+              "title": "TC-IV04-028 — Upload 2 file PDF cùng lúc: cả 2 hiển thị",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "fr-iv-04",
+                  "projectName": "fr-iv-04",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 6894,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-04-21T08:46:16.550Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "aeeae4e8207cbf43cd12-e3016a88f078daa66c74",
+              "file": "src/features/fr-iv-04-cap-nhat-nang-luc/tests/m4-upload.spec.ts",
+              "line": 32,
+              "column": 7
+            },
+            {
+              "title": "TC-IV04-029 — Upload PDF đúng 20MB (BVA-max theo constraint app 20MB): chấp nhận",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "fr-iv-04",
+                  "projectName": "fr-iv-04",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 5538,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-04-21T08:46:23.462Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "aeeae4e8207cbf43cd12-25425eb1cfa98d92aa16",
+              "file": "src/features/fr-iv-04-cap-nhat-nang-luc/tests/m4-upload.spec.ts",
+              "line": 44,
+              "column": 7
+            },
+            {
+              "title": "TC-IV04-030 — Upload PDF 20MB + 1KB (vượt giới hạn app 20MB): hiển thị lỗi hoặc không xuất hiện",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "fr-iv-04",
+                  "projectName": "fr-iv-04",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 5467,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-04-21T08:46:29.013Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "aeeae4e8207cbf43cd12-894fb410802b0bec19cf",
+              "file": "src/features/fr-iv-04-cap-nhat-nang-luc/tests/m4-upload.spec.ts",
+              "line": 57,
+              "column": 7
+            },
+            {
+              "title": "TC-IV04-032 — Upload file sai định dạng (.exe): bị reject",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "fr-iv-04",
+                  "projectName": "fr-iv-04",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 5106,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-04-21T08:46:34.494Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "aeeae4e8207cbf43cd12-eed01b0544fbfb72192a",
+              "file": "src/features/fr-iv-04-cap-nhat-nang-luc/tests/m4-upload.spec.ts",
+              "line": 75,
+              "column": 7
+            },
+            {
+              "title": "TC-IV04-036 — Upload file PNG có tên Unicode tiếng Việt: giữ nguyên tên",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "fr-iv-04",
+                  "projectName": "fr-iv-04",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 5833,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-04-21T08:46:39.612Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "aeeae4e8207cbf43cd12-8cfb22c43e096585b4cb",
+              "file": "src/features/fr-iv-04-cap-nhat-nang-luc/tests/m4-upload.spec.ts",
+              "line": 88,
+              "column": 7
+            },
+            {
+              "title": "TC-IV04-031 — Upload 0 byte PDF: UI reject hoặc không thêm vào list",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [
+                    {
+                      "type": "observation",
+                      "description": "0-byte PDF: rejected=false (count=1, error=false)"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "fr-iv-04",
+                  "projectName": "fr-iv-04",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 6241,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-04-21T08:46:45.459Z",
+                      "annotations": [
+                        {
+                          "type": "observation",
+                          "description": "0-byte PDF: rejected=false (count=1, error=false)"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "aeeae4e8207cbf43cd12-8b4199d60dbcac93eca6",
+              "file": "src/features/fr-iv-04-cap-nhat-nang-luc/tests/m4-upload.spec.ts",
+              "line": 101,
+              "column": 7
+            },
+            {
+              "title": "TC-IV04-037 — Upload trùng cùng file 2 lần: UI hiển thị số item mong đợi",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [
+                    {
+                      "type": "observation",
+                      "description": "Duplicate upload count = 2. Dedupe logic: NO (2 records)."
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "fr-iv-04",
+                  "projectName": "fr-iv-04",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 5765,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-04-21T08:46:51.717Z",
+                      "annotations": [
+                        {
+                          "type": "observation",
+                          "description": "Duplicate upload count = 2. Dedupe logic: NO (2 records)."
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "aeeae4e8207cbf43cd12-baf1494662667ef57f12",
+              "file": "src/features/fr-iv-04-cap-nhat-nang-luc/tests/m4-upload.spec.ts",
+              "line": 119,
+              "column": 7
+            },
+            {
+              "title": "TC-IV04-038 — Upload rồi xoá ngay trong form: xác định UI có nút xoá hay không",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [
+                    {
+                      "type": "observation",
+                      "description": "UI có nút xoá → sau khi bấm, còn 0 item (delete OK)"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "fr-iv-04",
+                  "projectName": "fr-iv-04",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 20640,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-04-21T08:46:57.498Z",
+                      "annotations": [
+                        {
+                          "type": "observation",
+                          "description": "UI có nút xoá → sau khi bấm, còn 0 item (delete OK)"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "aeeae4e8207cbf43cd12-1c99cd9602526897af8a",
+              "file": "src/features/fr-iv-04-cap-nhat-nang-luc/tests/m4-upload.spec.ts",
+              "line": 138,
+              "column": 7
+            },
+            {
+              "title": "TC-IV04-033 — Magic-number spoof: fake PDF header cần backend ClamAV (test env chưa expose)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [
+                    {
+                      "type": "fixme",
+                      "location": {
+                        "file": "C:\\HoaAG\\LuatDN5\\automation\\src\\features\\fr-iv-04-cap-nhat-nang-luc\\tests\\m4-upload.spec.ts",
+                        "line": 171,
+                        "column": 8
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "fr-iv-04",
+                  "projectName": "fr-iv-04",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-04-21T08:47:18.154Z",
+                      "annotations": [
+                        {
+                          "type": "fixme",
+                          "location": {
+                            "file": "C:\\HoaAG\\LuatDN5\\automation\\src\\features\\fr-iv-04-cap-nhat-nang-luc\\tests\\m4-upload.spec.ts",
+                            "line": 171,
+                            "column": 8
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "aeeae4e8207cbf43cd12-12ab7d6134fe607d77f4",
+              "file": "src/features/fr-iv-04-cap-nhat-nang-luc/tests/m4-upload.spec.ts",
+              "line": 171,
+              "column": 8
+            },
+            {
+              "title": "TC-IV04-034 — Virus EICAR: cần ClamAV integration trong dev env",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [
+                    {
+                      "type": "fixme",
+                      "location": {
+                        "file": "C:\\HoaAG\\LuatDN5\\automation\\src\\features\\fr-iv-04-cap-nhat-nang-luc\\tests\\m4-upload.spec.ts",
+                        "line": 172,
+                        "column": 8
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "fr-iv-04",
+                  "projectName": "fr-iv-04",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-04-21T08:47:18.156Z",
+                      "annotations": [
+                        {
+                          "type": "fixme",
+                          "location": {
+                            "file": "C:\\HoaAG\\LuatDN5\\automation\\src\\features\\fr-iv-04-cap-nhat-nang-luc\\tests\\m4-upload.spec.ts",
+                            "line": 172,
+                            "column": 8
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "aeeae4e8207cbf43cd12-843c7848ff7eb4beaacb",
+              "file": "src/features/fr-iv-04-cap-nhat-nang-luc/tests/m4-upload.spec.ts",
+              "line": 172,
+              "column": 8
+            },
+            {
+              "title": "TC-IV04-035 — Path traversal trong tên file: cần backend sanitization verify via API",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [
+                    {
+                      "type": "fixme",
+                      "location": {
+                        "file": "C:\\HoaAG\\LuatDN5\\automation\\src\\features\\fr-iv-04-cap-nhat-nang-luc\\tests\\m4-upload.spec.ts",
+                        "line": 173,
+                        "column": 8
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "fr-iv-04",
+                  "projectName": "fr-iv-04",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-04-21T08:47:18.156Z",
+                      "annotations": [
+                        {
+                          "type": "fixme",
+                          "location": {
+                            "file": "C:\\HoaAG\\LuatDN5\\automation\\src\\features\\fr-iv-04-cap-nhat-nang-luc\\tests\\m4-upload.spec.ts",
+                            "line": 173,
+                            "column": 8
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "aeeae4e8207cbf43cd12-6da8218f5ed879b0a672",
+              "file": "src/features/fr-iv-04-cap-nhat-nang-luc/tests/m4-upload.spec.ts",
+              "line": 173,
+              "column": 8
+            },
+            {
+              "title": "TC-IV04-039 — Cancel mid-upload (cần stub slow network)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [
+                    {
+                      "type": "fixme",
+                      "location": {
+                        "file": "C:\\HoaAG\\LuatDN5\\automation\\src\\features\\fr-iv-04-cap-nhat-nang-luc\\tests\\m4-upload.spec.ts",
+                        "line": 174,
+                        "column": 8
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "fr-iv-04",
+                  "projectName": "fr-iv-04",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-04-21T08:47:18.157Z",
+                      "annotations": [
+                        {
+                          "type": "fixme",
+                          "location": {
+                            "file": "C:\\HoaAG\\LuatDN5\\automation\\src\\features\\fr-iv-04-cap-nhat-nang-luc\\tests\\m4-upload.spec.ts",
+                            "line": 174,
+                            "column": 8
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "aeeae4e8207cbf43cd12-81ccaa0791ec3e18d027",
+              "file": "src/features/fr-iv-04-cap-nhat-nang-luc/tests/m4-upload.spec.ts",
+              "line": 174,
+              "column": 8
+            },
+            {
+              "title": "TC-IV04-040 — Network drop retry 3 lần (cần network stub)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [
+                    {
+                      "type": "fixme",
+                      "location": {
+                        "file": "C:\\HoaAG\\LuatDN5\\automation\\src\\features\\fr-iv-04-cap-nhat-nang-luc\\tests\\m4-upload.spec.ts",
+                        "line": 175,
+                        "column": 8
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "fr-iv-04",
+                  "projectName": "fr-iv-04",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-04-21T08:47:18.157Z",
+                      "annotations": [
+                        {
+                          "type": "fixme",
+                          "location": {
+                            "file": "C:\\HoaAG\\LuatDN5\\automation\\src\\features\\fr-iv-04-cap-nhat-nang-luc\\tests\\m4-upload.spec.ts",
+                            "line": 175,
+                            "column": 8
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "aeeae4e8207cbf43cd12-ad84c47428755a5e3958",
+              "file": "src/features/fr-iv-04-cap-nhat-nang-luc/tests/m4-upload.spec.ts",
+              "line": 175,
+              "column": 8
+            },
+            {
+              "title": "TC-IV04-041 — Network throttle 50KB/s (cần network stub)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [
+                    {
+                      "type": "fixme",
+                      "location": {
+                        "file": "C:\\HoaAG\\LuatDN5\\automation\\src\\features\\fr-iv-04-cap-nhat-nang-luc\\tests\\m4-upload.spec.ts",
+                        "line": 176,
+                        "column": 8
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "fr-iv-04",
+                  "projectName": "fr-iv-04",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-04-21T08:47:18.157Z",
+                      "annotations": [
+                        {
+                          "type": "fixme",
+                          "location": {
+                            "file": "C:\\HoaAG\\LuatDN5\\automation\\src\\features\\fr-iv-04-cap-nhat-nang-luc\\tests\\m4-upload.spec.ts",
+                            "line": 176,
+                            "column": 8
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "aeeae4e8207cbf43cd12-d9a77714412ef9518d8b",
+              "file": "src/features/fr-iv-04-cap-nhat-nang-luc/tests/m4-upload.spec.ts",
+              "line": 176,
+              "column": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "src\\features\\fr-iv-04-cap-nhat-nang-luc\\tests\\m5-persistence.spec.ts",
+      "file": "src/features/fr-iv-04-cap-nhat-nang-luc/tests/m5-persistence.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "FR-IV-04 — M5: Diff & Persistence",
+          "file": "src/features/fr-iv-04-cap-nhat-nang-luc/tests/m5-persistence.spec.ts",
+          "line": 21,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TC-IV04-042 — Lưu chỉ kinh_nghiem: success toast hoặc form đóng",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "fr-iv-04",
+                  "projectName": "fr-iv-04",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 5388,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-04-21T08:47:18.176Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "153f185fd10542894cdb-dcf9a3c36b07f8fe6ad4",
+              "file": "src/features/fr-iv-04-cap-nhat-nang-luc/tests/m5-persistence.spec.ts",
+              "line": 22,
+              "column": 7
+            },
+            {
+              "title": "TC-IV04-046 — Trạng thái TVV không đổi sau khi Lưu năng lực",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "fr-iv-04",
+                  "projectName": "fr-iv-04",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 5320,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-04-21T08:47:23.576Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "153f185fd10542894cdb-934fad56f794d1ce8598",
+              "file": "src/features/fr-iv-04-cap-nhat-nang-luc/tests/m5-persistence.spec.ts",
+              "line": 48,
+              "column": 7
+            },
+            {
+              "title": "TC-IV04-045 — Rollback giả lập qua route mock 500: UI thông báo lỗi, không đóng form",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "fr-iv-04",
+                  "projectName": "fr-iv-04",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 6707,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-04-21T08:47:28.907Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "153f185fd10542894cdb-f39082a3161198bd9119",
+              "file": "src/features/fr-iv-04-cap-nhat-nang-luc/tests/m5-persistence.spec.ts",
+              "line": 71,
+              "column": 7
+            },
+            {
+              "title": "TC-IV04-051 — 2 session song song mở cùng TVV: cả 2 đều mở được form không chặn nhau",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [
+                    {
+                      "type": "observation",
+                      "description": "Concurrent 409 optimistic lock chưa verify được — cần backend trả 409 dựa trên updated_at. Test này confirm UI cho phép 2 session mở form song song."
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "fr-iv-04",
+                  "projectName": "fr-iv-04",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 11492,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-04-21T08:47:35.628Z",
+                      "annotations": [
+                        {
+                          "type": "observation",
+                          "description": "Concurrent 409 optimistic lock chưa verify được — cần backend trả 409 dựa trên updated_at. Test này confirm UI cho phép 2 session mở form song song."
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "153f185fd10542894cdb-47d4321143fb59394891",
+              "file": "src/features/fr-iv-04-cap-nhat-nang-luc/tests/m5-persistence.spec.ts",
+              "line": 94,
+              "column": 7
+            },
+            {
+              "title": "TC-IV04-043 — Diff lĩnh vực (thêm/giữ/xoá) cần DB verify",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [
+                    {
+                      "type": "fixme",
+                      "location": {
+                        "file": "C:\\HoaAG\\LuatDN5\\automation\\src\\features\\fr-iv-04-cap-nhat-nang-luc\\tests\\m5-persistence.spec.ts",
+                        "line": 125,
+                        "column": 8
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "fr-iv-04",
+                  "projectName": "fr-iv-04",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-04-21T08:47:47.140Z",
+                      "annotations": [
+                        {
+                          "type": "fixme",
+                          "location": {
+                            "file": "C:\\HoaAG\\LuatDN5\\automation\\src\\features\\fr-iv-04-cap-nhat-nang-luc\\tests\\m5-persistence.spec.ts",
+                            "line": 125,
+                            "column": 8
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "153f185fd10542894cdb-bb0bd27fa7a66295a9ec",
+              "file": "src/features/fr-iv-04-cap-nhat-nang-luc/tests/m5-persistence.spec.ts",
+              "line": 125,
+              "column": 8
+            },
+            {
+              "title": "TC-IV04-044 — Upload + update text atomic cần DB verify",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [
+                    {
+                      "type": "fixme",
+                      "location": {
+                        "file": "C:\\HoaAG\\LuatDN5\\automation\\src\\features\\fr-iv-04-cap-nhat-nang-luc\\tests\\m5-persistence.spec.ts",
+                        "line": 126,
+                        "column": 8
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "fr-iv-04",
+                  "projectName": "fr-iv-04",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-04-21T08:47:47.141Z",
+                      "annotations": [
+                        {
+                          "type": "fixme",
+                          "location": {
+                            "file": "C:\\HoaAG\\LuatDN5\\automation\\src\\features\\fr-iv-04-cap-nhat-nang-luc\\tests\\m5-persistence.spec.ts",
+                            "line": 126,
+                            "column": 8
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "153f185fd10542894cdb-55cd7d3b8bf66f9f3368",
+              "file": "src/features/fr-iv-04-cap-nhat-nang-luc/tests/m5-persistence.spec.ts",
+              "line": 126,
+              "column": 8
+            },
+            {
+              "title": "TC-IV04-047 — YEU_CAU_BO_SUNG state (cần seed TVV ở state này)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [
+                    {
+                      "type": "fixme",
+                      "location": {
+                        "file": "C:\\HoaAG\\LuatDN5\\automation\\src\\features\\fr-iv-04-cap-nhat-nang-luc\\tests\\m5-persistence.spec.ts",
+                        "line": 127,
+                        "column": 8
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "fr-iv-04",
+                  "projectName": "fr-iv-04",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-04-21T08:47:47.142Z",
+                      "annotations": [
+                        {
+                          "type": "fixme",
+                          "location": {
+                            "file": "C:\\HoaAG\\LuatDN5\\automation\\src\\features\\fr-iv-04-cap-nhat-nang-luc\\tests\\m5-persistence.spec.ts",
+                            "line": 127,
+                            "column": 8
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "153f185fd10542894cdb-dba3ebfbf0a4039944fc",
+              "file": "src/features/fr-iv-04-cap-nhat-nang-luc/tests/m5-persistence.spec.ts",
+              "line": 127,
+              "column": 8
+            },
+            {
+              "title": "TC-IV04-048 — VO_HIEU_HOA state block (cần seed TVV VO_HIEU_HOA)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [
+                    {
+                      "type": "fixme",
+                      "location": {
+                        "file": "C:\\HoaAG\\LuatDN5\\automation\\src\\features\\fr-iv-04-cap-nhat-nang-luc\\tests\\m5-persistence.spec.ts",
+                        "line": 128,
+                        "column": 8
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "fr-iv-04",
+                  "projectName": "fr-iv-04",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-04-21T08:47:47.142Z",
+                      "annotations": [
+                        {
+                          "type": "fixme",
+                          "location": {
+                            "file": "C:\\HoaAG\\LuatDN5\\automation\\src\\features\\fr-iv-04-cap-nhat-nang-luc\\tests\\m5-persistence.spec.ts",
+                            "line": 128,
+                            "column": 8
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "153f185fd10542894cdb-f303a8cecd8da146af75",
+              "file": "src/features/fr-iv-04-cap-nhat-nang-luc/tests/m5-persistence.spec.ts",
+              "line": 128,
+              "column": 8
+            },
+            {
+              "title": "TC-IV04-049 — CHO_PHE_DUYET state block (cần seed TVV CHO_PHE_DUYET)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [
+                    {
+                      "type": "fixme",
+                      "location": {
+                        "file": "C:\\HoaAG\\LuatDN5\\automation\\src\\features\\fr-iv-04-cap-nhat-nang-luc\\tests\\m5-persistence.spec.ts",
+                        "line": 129,
+                        "column": 8
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "fr-iv-04",
+                  "projectName": "fr-iv-04",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-04-21T08:47:47.143Z",
+                      "annotations": [
+                        {
+                          "type": "fixme",
+                          "location": {
+                            "file": "C:\\HoaAG\\LuatDN5\\automation\\src\\features\\fr-iv-04-cap-nhat-nang-luc\\tests\\m5-persistence.spec.ts",
+                            "line": 129,
+                            "column": 8
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "153f185fd10542894cdb-5c76e7c6473252d5a629",
+              "file": "src/features/fr-iv-04-cap-nhat-nang-luc/tests/m5-persistence.spec.ts",
+              "line": 129,
+              "column": 8
+            },
+            {
+              "title": "TC-IV04-050 — TU_CHOI state block (cần seed TVV TU_CHOI)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [
+                    {
+                      "type": "fixme",
+                      "location": {
+                        "file": "C:\\HoaAG\\LuatDN5\\automation\\src\\features\\fr-iv-04-cap-nhat-nang-luc\\tests\\m5-persistence.spec.ts",
+                        "line": 130,
+                        "column": 8
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "fr-iv-04",
+                  "projectName": "fr-iv-04",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-04-21T08:47:47.143Z",
+                      "annotations": [
+                        {
+                          "type": "fixme",
+                          "location": {
+                            "file": "C:\\HoaAG\\LuatDN5\\automation\\src\\features\\fr-iv-04-cap-nhat-nang-luc\\tests\\m5-persistence.spec.ts",
+                            "line": 130,
+                            "column": 8
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "153f185fd10542894cdb-04d9f110b618978836ee",
+              "file": "src/features/fr-iv-04-cap-nhat-nang-luc/tests/m5-persistence.spec.ts",
+              "line": 130,
+              "column": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "src\\features\\fr-iv-04-cap-nhat-nang-luc\\tests\\m7-errors-refresh.spec.ts",
+      "file": "src/features/fr-iv-04-cap-nhat-nang-luc/tests/m7-errors-refresh.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "FR-IV-04 — M7 + M8: Errors & Post-update Refresh",
+          "file": "src/features/fr-iv-04-cap-nhat-nang-luc/tests/m7-errors-refresh.spec.ts",
+          "line": 6,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TC-IV04-057 — Sau Lưu thành công: form đóng + tab Năng lực hiển thị lại section",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "fr-iv-04",
+                  "projectName": "fr-iv-04",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 7124,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-04-21T08:47:47.161Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "1a1f95454277c4a12dc3-d29c5732118e2e28ec6b",
+              "file": "src/features/fr-iv-04-cap-nhat-nang-luc/tests/m7-errors-refresh.spec.ts",
+              "line": 7,
+              "column": 7
+            },
+            {
+              "title": "TC-IV04-058 — Performance: save + form đóng < 10s cho payload chỉ text",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "fr-iv-04",
+                  "projectName": "fr-iv-04",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 6691,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-04-21T08:47:54.299Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "1a1f95454277c4a12dc3-58695b42fa4a0383f6f0",
+              "file": "src/features/fr-iv-04-cap-nhat-nang-luc/tests/m7-errors-refresh.spec.ts",
+              "line": 26,
+              "column": 7
+            },
+            {
+              "title": "TC-IV04-056 — Error i18n: route mock 400 trigger error message tiếng Việt",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [
+                    {
+                      "type": "observation",
+                      "description": "Error toast (tiếng Việt) hiển thị: false. Backend trả tiếng Việt cần verify qua backend source."
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "fr-iv-04",
+                  "projectName": "fr-iv-04",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 6692,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-04-21T08:48:01.008Z",
+                      "annotations": [
+                        {
+                          "type": "observation",
+                          "description": "Error toast (tiếng Việt) hiển thị: false. Backend trả tiếng Việt cần verify qua backend source."
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "1a1f95454277c4a12dc3-40c2b077ee2910be11b4",
+              "file": "src/features/fr-iv-04-cap-nhat-nang-luc/tests/m7-errors-refresh.spec.ts",
+              "line": 46,
+              "column": 7
+            },
+            {
+              "title": "TC-IV04-055 — Rate limit 10/phút (cần backend config verify)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [
+                    {
+                      "type": "fixme",
+                      "location": {
+                        "file": "C:\\HoaAG\\LuatDN5\\automation\\src\\features\\fr-iv-04-cap-nhat-nang-luc\\tests\\m7-errors-refresh.spec.ts",
+                        "line": 83,
+                        "column": 8
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "fr-iv-04",
+                  "projectName": "fr-iv-04",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-04-21T08:48:07.712Z",
+                      "annotations": [
+                        {
+                          "type": "fixme",
+                          "location": {
+                            "file": "C:\\HoaAG\\LuatDN5\\automation\\src\\features\\fr-iv-04-cap-nhat-nang-luc\\tests\\m7-errors-refresh.spec.ts",
+                            "line": 83,
+                            "column": 8
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "1a1f95454277c4a12dc3-6e755b680936e8357367",
+              "file": "src/features/fr-iv-04-cap-nhat-nang-luc/tests/m7-errors-refresh.spec.ts",
+              "line": 83,
+              "column": 8
+            },
+            {
+              "title": "TC-IV04-052 — Audit log diff JSON (cần admin audit endpoint)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [
+                    {
+                      "type": "fixme",
+                      "location": {
+                        "file": "C:\\HoaAG\\LuatDN5\\automation\\src\\features\\fr-iv-04-cap-nhat-nang-luc\\tests\\m7-errors-refresh.spec.ts",
+                        "line": 84,
+                        "column": 8
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "fr-iv-04",
+                  "projectName": "fr-iv-04",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-04-21T08:48:07.713Z",
+                      "annotations": [
+                        {
+                          "type": "fixme",
+                          "location": {
+                            "file": "C:\\HoaAG\\LuatDN5\\automation\\src\\features\\fr-iv-04-cap-nhat-nang-luc\\tests\\m7-errors-refresh.spec.ts",
+                            "line": 84,
+                            "column": 8
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "1a1f95454277c4a12dc3-6f44b7c2c5841e60929b",
+              "file": "src/features/fr-iv-04-cap-nhat-nang-luc/tests/m7-errors-refresh.spec.ts",
+              "line": 84,
+              "column": 8
+            },
+            {
+              "title": "TC-IV04-053 — Audit không ghi khi rollback (cần DB verify)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [
+                    {
+                      "type": "fixme",
+                      "location": {
+                        "file": "C:\\HoaAG\\LuatDN5\\automation\\src\\features\\fr-iv-04-cap-nhat-nang-luc\\tests\\m7-errors-refresh.spec.ts",
+                        "line": 85,
+                        "column": 8
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "fr-iv-04",
+                  "projectName": "fr-iv-04",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-04-21T08:48:07.713Z",
+                      "annotations": [
+                        {
+                          "type": "fixme",
+                          "location": {
+                            "file": "C:\\HoaAG\\LuatDN5\\automation\\src\\features\\fr-iv-04-cap-nhat-nang-luc\\tests\\m7-errors-refresh.spec.ts",
+                            "line": 85,
+                            "column": 8
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "1a1f95454277c4a12dc3-8d8f8ed405530a0aba1b",
+              "file": "src/features/fr-iv-04-cap-nhat-nang-luc/tests/m7-errors-refresh.spec.ts",
+              "line": 85,
+              "column": 8
+            },
+            {
+              "title": "TC-IV04-054 — Audit log bất biến (cần DB admin)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [
+                    {
+                      "type": "fixme",
+                      "location": {
+                        "file": "C:\\HoaAG\\LuatDN5\\automation\\src\\features\\fr-iv-04-cap-nhat-nang-luc\\tests\\m7-errors-refresh.spec.ts",
+                        "line": 86,
+                        "column": 8
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "fr-iv-04",
+                  "projectName": "fr-iv-04",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-04-21T08:48:07.713Z",
+                      "annotations": [
+                        {
+                          "type": "fixme",
+                          "location": {
+                            "file": "C:\\HoaAG\\LuatDN5\\automation\\src\\features\\fr-iv-04-cap-nhat-nang-luc\\tests\\m7-errors-refresh.spec.ts",
+                            "line": 86,
+                            "column": 8
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "1a1f95454277c4a12dc3-490b8fa14192e437bf28",
+              "file": "src/features/fr-iv-04-cap-nhat-nang-luc/tests/m7-errors-refresh.spec.ts",
+              "line": 86,
+              "column": 8
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-04-21T08:44:12.095Z",
+    "duration": 235769.742,
+    "expected": 36,
+    "skipped": 22,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}

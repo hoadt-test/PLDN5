@@ -1,0 +1,439 @@
+{
+  "timestamp": "2026-04-20T12:54:33.569Z",
+  "rowProbe": {
+    "hasRow": true,
+    "rowInfo": [
+      {
+        "idx": 0,
+        "cls": "ant-table-measure-row",
+        "text": " Ảnh Mã TVV Họ tên Loại Lĩnh vực Tổ chức Điểm ĐG Trạng thái Ngày công nhận Công khai Hành động",
+        "linkCount": 0,
+        "btnCount": 0
+      },
+      {
+        "idx": 1,
+        "cls": "ant-table-row ant-table-row-level-0",
+        "text": " S TVV-BKH-0001 Smoke V2 TVV TVV Dân sự Trung tâm trợ giúp pháp lý 8.0 Đang hoạt động 20/04/2026 Chư",
+        "linkCount": 4,
+        "btnCount": 1
+      }
+    ],
+    "links": [
+      {
+        "text": "Smoke V2 TVV",
+        "href": "http://103.172.236.130:3000/chuyen-gia-tvv/268fa2bc-a8b2-4e91-9d41-01002c3924c6"
+      },
+      {
+        "text": "Xem",
+        "href": "http://103.172.236.130:3000/chuyen-gia-tvv/268fa2bc-a8b2-4e91-9d41-01002c3924c6"
+      },
+      {
+        "text": "Sửa",
+        "href": "http://103.172.236.130:3000/chuyen-gia-tvv/268fa2bc-a8b2-4e91-9d41-01002c3924c6/chinh-sua"
+      },
+      {
+        "text": "Xóa",
+        "href": ""
+      }
+    ],
+    "anyHrefInTable": [
+      {
+        "text": "Smoke V2 TVV",
+        "href": "http://103.172.236.130:3000/chuyen-gia-tvv/268fa2bc-a8b2-4e91-9d41-01002c3924c6"
+      },
+      {
+        "text": "Xem",
+        "href": "http://103.172.236.130:3000/chuyen-gia-tvv/268fa2bc-a8b2-4e91-9d41-01002c3924c6"
+      },
+      {
+        "text": "Sửa",
+        "href": "http://103.172.236.130:3000/chuyen-gia-tvv/268fa2bc-a8b2-4e91-9d41-01002c3924c6/chinh-sua"
+      }
+    ]
+  },
+  "tableLinkCount": 3,
+  "detailUrl": "http://103.172.236.130:3000/chuyen-gia-tvv/268fa2bc-a8b2-4e91-9d41-01002c3924c6",
+  "initial": {
+    "url": "http://103.172.236.130:3000/chuyen-gia-tvv/268fa2bc-a8b2-4e91-9d41-01002c3924c6",
+    "title": "Hệ thống Hỗ trợ Pháp lý Doanh nghiệp",
+    "h1": [],
+    "h2": [],
+    "h3": [],
+    "breadcrumb": [
+      "Trang chủ",
+      "/",
+      "Chuyên gia/TVV",
+      "/",
+      "Smoke V2 TVV"
+    ],
+    "headerTags": [
+      "Dân sự",
+      "Hà Nội"
+    ],
+    "headerBadges": [
+      "Đang hoạt động"
+    ],
+    "allButtons": [
+      "Quay lại danh sách",
+      "Sửa hồ sơ",
+      "Cập nhật trạng thái",
+      "Công khai lên Cổng PLQG"
+    ],
+    "mainTabs": [
+      "Hồ sơ",
+      "Thẩm định",
+      "Năng lực",
+      "Lịch sử hỗ trợ",
+      "HĐ tư vấn",
+      "Đánh giá"
+    ],
+    "allTabs": [
+      "Hồ sơ",
+      "Thẩm định",
+      "Năng lực",
+      "Lịch sử hỗ trợ",
+      "HĐ tư vấn",
+      "Đánh giá"
+    ],
+    "accordionHeaders": [
+      "Thông tin cá nhân",
+      "Nghề nghiệp",
+      "Tổ chức & Mạng lưới",
+      "File đính kèm",
+      "Ghi chú"
+    ],
+    "fieldLabels": [
+      "Họ tên",
+      "Ngày sinh",
+      "Giới tính",
+      "CMND/CCCD",
+      "Email",
+      "Điện thoại",
+      "Địa chỉ",
+      "Trình độ",
+      "Chuyên ngành",
+      "Số thẻ hành nghề",
+      "Số quyết định",
+      "Tổ chức chính",
+      "Đối tác",
+      "Lĩnh vực",
+      "Địa bàn"
+    ],
+    "tableHeaders": [],
+    "pagination": [],
+    "avatars": 1,
+    "progressBars": 0,
+    "statistics": [],
+    "bodyStart": "Bỏ qua đến nội dung chính\nHỗ trợ pháp lý doanh nghiệp\nBộ Tư pháp\nTổng quan\nQuản lý hỏi đáp pháp lý\nQuản lý đào tạo, tập huấn\n▶\nQuản lý chuyên gia / tư vấn viên\nQuản lý vụ việc hỗ trợ pháp lý\nQuản lý chi trả chi phí\nQuản lý doanh nghiệp được hỗ trợ\nĐánh giá hiệu quả hỗ trợ pháp lý\nQuản lý thư viện biểu mẫu\nQuản lý tư vấn\n▶\nQuản lý chương trình hỗ trợ pháp lý doanh nghiệp\nBáo cáo thống kê\nQuản trị hệ thống\n▶\nBộ Tư pháp — Cục Bổ trợ tư pháp\n99+\nCT\nCán bộ TW\nCB_TW\nTrang chủ\n/\nChuyên gia/TVV\n/\nSmoke V2 TVV\nQuay lại danh sách\nS\nSmoke V2 TVV\nTVV-BKH-0001\nĐang hoạt động\n8.0/10\nNgày công nhận: 20/04/2026\nSửa hồ sơ\nCập nhật trạng thái\nCông khai lên Cổng PLQG\nHồ sơ\nThẩm định\nNăng lực\nLịch sử hỗ trợ\nHĐ tư vấn\nĐánh giá\nThông tin cá nhân\nHọ tên\tSmoke V2 TVV\tNgày sinh\t01/01/1985\nGiới tính\tNAM\tCMND/CCCD\t260420143445\nEmail\tsmoke143445@test.com\tĐiện thoại\t0912345678\nĐịa chỉ\tSố 1 Nguyễn Du, Hà Nội\nNghề nghiệp\nTrình độ\tCử nhân\tChuyên ngành\t—\nSố thẻ hành nghề\t—\tSố quyết định\t—\nTổ chức & Mạng lưới\nTổ chức chính\tTrung tâm trợ giúp pháp lý\nĐối tác\t\n—\n\nLĩnh vực\t\nDân sự\n\nĐịa bàn\t\nHà Nội\nFile đính kèm\nChưa có file đính kèm\nGhi chú\n—"
+  },
+  "perTab": {
+    "Hồ sơ": {
+      "found": true,
+      "activeTab": "Hồ sơ",
+      "accordionHeaders": [
+        "Thông tin cá nhân",
+        "Nghề nghiệp",
+        "Tổ chức & Mạng lưới",
+        "File đính kèm",
+        "Ghi chú"
+      ],
+      "fieldLabels": [
+        "Họ tên",
+        "Ngày sinh",
+        "Giới tính",
+        "CMND/CCCD",
+        "Email",
+        "Điện thoại",
+        "Địa chỉ",
+        "Trình độ",
+        "Chuyên ngành",
+        "Số thẻ hành nghề",
+        "Số quyết định",
+        "Tổ chức chính",
+        "Đối tác",
+        "Lĩnh vực",
+        "Địa bàn"
+      ],
+      "tableHeaders": [],
+      "statistics": [],
+      "progressBars": 0,
+      "rateStars": 6,
+      "emptyState": true,
+      "rowCount": 0,
+      "bodySnippet": "Bỏ qua đến nội dung chính\nHỗ trợ pháp lý doanh nghiệp\nBộ Tư pháp\nTổng quan\nQuản lý hỏi đáp pháp lý\nQuản lý đào tạo, tập huấn\n▶\nQuản lý chuyên gia / tư vấn viên\nQuản lý vụ việc hỗ trợ pháp lý\nQuản lý chi trả chi phí\nQuản lý doanh nghiệp được hỗ trợ\nĐánh giá hiệu quả hỗ trợ pháp lý\nQuản lý thư viện biểu mẫu\nQuản lý tư vấn\n▶\nQuản lý chương trình hỗ trợ pháp lý doanh nghiệp\nBáo cáo thống kê\nQuản trị hệ thống\n▶\nBộ Tư pháp — Cục Bổ trợ tư pháp\n99+\nCT\nCán bộ TW\nCB_TW\nTrang chủ\n/\nChuyên gia/TVV\n/\nSmoke V2 TVV\nQuay lại danh sách\nS\nSmoke V2 TVV\nTVV-BKH-0001\nĐang hoạt động\n8.0/10\nNgày công nhận: 20/04/2026\nSửa hồ sơ\nCập nhật trạng thái\nCông khai lên Cổng PLQG\nHồ sơ\nThẩm định\nNăng lực\nLịch sử hỗ trợ\nHĐ tư vấn\nĐánh giá\nThông tin cá nhân\nHọ tên\tSmoke V2 TVV\tNgày sinh\t01/01/1985\nGiới tính\tNAM\tCMND/CCCD\t2"
+    },
+    "Thẩm định": {
+      "found": true,
+      "activeTab": "Hồ sơ",
+      "accordionHeaders": [
+        "Thông tin cá nhân",
+        "Nghề nghiệp",
+        "Tổ chức & Mạng lưới",
+        "File đính kèm",
+        "Ghi chú"
+      ],
+      "fieldLabels": [
+        "Họ tên",
+        "Ngày sinh",
+        "Giới tính",
+        "CMND/CCCD",
+        "Email",
+        "Điện thoại",
+        "Địa chỉ",
+        "Trình độ",
+        "Chuyên ngành",
+        "Số thẻ hành nghề",
+        "Số quyết định",
+        "Tổ chức chính",
+        "Đối tác",
+        "Lĩnh vực",
+        "Địa bàn"
+      ],
+      "tableHeaders": [],
+      "statistics": [],
+      "progressBars": 0,
+      "rateStars": 6,
+      "emptyState": true,
+      "rowCount": 0,
+      "bodySnippet": "Bỏ qua đến nội dung chính\nHỗ trợ pháp lý doanh nghiệp\nBộ Tư pháp\nTổng quan\nQuản lý hỏi đáp pháp lý\nQuản lý đào tạo, tập huấn\n▶\nQuản lý chuyên gia / tư vấn viên\nQuản lý vụ việc hỗ trợ pháp lý\nQuản lý chi trả chi phí\nQuản lý doanh nghiệp được hỗ trợ\nĐánh giá hiệu quả hỗ trợ pháp lý\nQuản lý thư viện biểu mẫu\nQuản lý tư vấn\n▶\nQuản lý chương trình hỗ trợ pháp lý doanh nghiệp\nBáo cáo thống kê\nQuản trị hệ thống\n▶\nBộ Tư pháp — Cục Bổ trợ tư pháp\n99+\nCT\nCán bộ TW\nCB_TW\nTrang chủ\n/\nChuyên gia/TVV\n/\nSmoke V2 TVV\nQuay lại danh sách\nS\nSmoke V2 TVV\nTVV-BKH-0001\nĐang hoạt động\n8.0/10\nNgày công nhận: 20/04/2026\nSửa hồ sơ\nCập nhật trạng thái\nCông khai lên Cổng PLQG\nHồ sơ\nThẩm định\nNăng lực\nLịch sử hỗ trợ\nHĐ tư vấn\nĐánh giá\nThông tin cá nhân\nHọ tên\tSmoke V2 TVV\tNgày sinh\t01/01/1985\nGiới tính\tNAM\tCMND/CCCD\t2"
+    },
+    "Năng lực": {
+      "found": true,
+      "activeTab": "Năng lực",
+      "accordionHeaders": [
+        "Thông tin cá nhân",
+        "Nghề nghiệp",
+        "Tổ chức & Mạng lưới",
+        "File đính kèm",
+        "Ghi chú"
+      ],
+      "fieldLabels": [
+        "Họ tên",
+        "Ngày sinh",
+        "Giới tính",
+        "CMND/CCCD",
+        "Email",
+        "Điện thoại",
+        "Địa chỉ",
+        "Trình độ",
+        "Chuyên ngành",
+        "Số thẻ hành nghề",
+        "Số quyết định",
+        "Tổ chức chính",
+        "Đối tác",
+        "Lĩnh vực",
+        "Địa bàn",
+        "Tóm tắt năng lực",
+        "Bằng cấp",
+        "Chứng chỉ",
+        "Kinh nghiệm",
+        "Chuyên ngành"
+      ],
+      "tableHeaders": [],
+      "statistics": [],
+      "progressBars": 0,
+      "rateStars": 6,
+      "emptyState": true,
+      "rowCount": 0,
+      "bodySnippet": "Bỏ qua đến nội dung chính\nHỗ trợ pháp lý doanh nghiệp\nBộ Tư pháp\nTổng quan\nQuản lý hỏi đáp pháp lý\nQuản lý đào tạo, tập huấn\n▶\nQuản lý chuyên gia / tư vấn viên\nQuản lý vụ việc hỗ trợ pháp lý\nQuản lý chi trả chi phí\nQuản lý doanh nghiệp được hỗ trợ\nĐánh giá hiệu quả hỗ trợ pháp lý\nQuản lý thư viện biểu mẫu\nQuản lý tư vấn\n▶\nQuản lý chương trình hỗ trợ pháp lý doanh nghiệp\nBáo cáo thống kê\nQuản trị hệ thống\n▶\nBộ Tư pháp — Cục Bổ trợ tư pháp\n99+\nCT\nCán bộ TW\nCB_TW\nTrang chủ\n/\nChuyên gia/TVV\n/\nSmoke V2 TVV\nQuay lại danh sách\nS\nSmoke V2 TVV\nTVV-BKH-0001\nĐang hoạt động\n8.0/10\nNgày công nhận: 20/04/2026\nSửa hồ sơ\nCập nhật trạng thái\nCông khai lên Cổng PLQG\nHồ sơ\nThẩm định\nNăng lực\nLịch sử hỗ trợ\nHĐ tư vấn\nĐánh giá\nNăng lực chuyên môn\nCập nhật năng lực\nTóm tắt năng lực\t—\nBằng cấp\t—\nChứng chỉ\t—\nKinh"
+    },
+    "Lịch sử hỗ trợ": {
+      "found": true,
+      "activeTab": "Lịch sử hỗ trợ",
+      "accordionHeaders": [
+        "Thông tin cá nhân",
+        "Nghề nghiệp",
+        "Tổ chức & Mạng lưới",
+        "File đính kèm",
+        "Ghi chú"
+      ],
+      "fieldLabels": [
+        "Họ tên",
+        "Ngày sinh",
+        "Giới tính",
+        "CMND/CCCD",
+        "Email",
+        "Điện thoại",
+        "Địa chỉ",
+        "Trình độ",
+        "Chuyên ngành",
+        "Số thẻ hành nghề",
+        "Số quyết định",
+        "Tổ chức chính",
+        "Đối tác",
+        "Lĩnh vực",
+        "Địa bàn",
+        "Tóm tắt năng lực",
+        "Bằng cấp",
+        "Chứng chỉ",
+        "Kinh nghiệm",
+        "Chuyên ngành"
+      ],
+      "tableHeaders": [
+        "Mã vụ việc",
+        "Tên vụ việc",
+        "Doanh nghiệp",
+        "Lĩnh vực",
+        "Vai trò",
+        "Ngày phân công",
+        "Ngày hoàn thành",
+        "Kết quả",
+        "Đánh giá"
+      ],
+      "statistics": [
+        "Tổng vụ việc",
+        "0",
+        "Đã hoàn thành",
+        "0",
+        "Điểm trung bình",
+        "—"
+      ],
+      "progressBars": 0,
+      "rateStars": 6,
+      "emptyState": true,
+      "rowCount": 0,
+      "bodySnippet": "Bỏ qua đến nội dung chính\nHỗ trợ pháp lý doanh nghiệp\nBộ Tư pháp\nTổng quan\nQuản lý hỏi đáp pháp lý\nQuản lý đào tạo, tập huấn\n▶\nQuản lý chuyên gia / tư vấn viên\nQuản lý vụ việc hỗ trợ pháp lý\nQuản lý chi trả chi phí\nQuản lý doanh nghiệp được hỗ trợ\nĐánh giá hiệu quả hỗ trợ pháp lý\nQuản lý thư viện biểu mẫu\nQuản lý tư vấn\n▶\nQuản lý chương trình hỗ trợ pháp lý doanh nghiệp\nBáo cáo thống kê\nQuản trị hệ thống\n▶\nBộ Tư pháp — Cục Bổ trợ tư pháp\n99+\nCT\nCán bộ TW\nCB_TW\nTrang chủ\n/\nChuyên gia/TVV\n/\nSmoke V2 TVV\nQuay lại danh sách\nS\nSmoke V2 TVV\nTVV-BKH-0001\nĐang hoạt động\n8.0/10\nNgày công nhận: 20/04/2026\nSửa hồ sơ\nCập nhật trạng thái\nCông khai lên Cổng PLQG\nHồ sơ\nThẩm định\nNăng lực\nLịch sử hỗ trợ\nHĐ tư vấn\nĐánh giá\nTổng vụ việc\n0\nĐã hoàn thành\n0\nĐiểm trung bình\n—\nTrạng thái vụ việc\nMã vụ việc\tTên v"
+    },
+    "HĐ tư vấn": {
+      "found": true,
+      "activeTab": "HĐ tư vấn",
+      "accordionHeaders": [
+        "Thông tin cá nhân",
+        "Nghề nghiệp",
+        "Tổ chức & Mạng lưới",
+        "File đính kèm",
+        "Ghi chú"
+      ],
+      "fieldLabels": [
+        "Họ tên",
+        "Ngày sinh",
+        "Giới tính",
+        "CMND/CCCD",
+        "Email",
+        "Điện thoại",
+        "Địa chỉ",
+        "Trình độ",
+        "Chuyên ngành",
+        "Số thẻ hành nghề",
+        "Số quyết định",
+        "Tổ chức chính",
+        "Đối tác",
+        "Lĩnh vực",
+        "Địa bàn",
+        "Tóm tắt năng lực",
+        "Bằng cấp",
+        "Chứng chỉ",
+        "Kinh nghiệm",
+        "Chuyên ngành"
+      ],
+      "tableHeaders": [
+        "Mã vụ việc",
+        "Tên vụ việc",
+        "Doanh nghiệp",
+        "Lĩnh vực",
+        "Vai trò",
+        "Ngày phân công",
+        "Ngày hoàn thành",
+        "Kết quả",
+        "Đánh giá",
+        "Mã hợp đồng",
+        "Tên hợp đồng",
+        "Bên A",
+        "Bên B",
+        "Giá trị (VNĐ)",
+        "Ngày bắt đầu",
+        "Ngày kết thúc",
+        "Vụ việc",
+        "Tiến độ TT",
+        "Trạng thái"
+      ],
+      "statistics": [
+        "Tổng vụ việc",
+        "0",
+        "Đã hoàn thành",
+        "0",
+        "Điểm trung bình",
+        "—"
+      ],
+      "progressBars": 0,
+      "rateStars": 6,
+      "emptyState": true,
+      "rowCount": 0,
+      "bodySnippet": "Bỏ qua đến nội dung chính\nHỗ trợ pháp lý doanh nghiệp\nBộ Tư pháp\nTổng quan\nQuản lý hỏi đáp pháp lý\nQuản lý đào tạo, tập huấn\n▶\nQuản lý chuyên gia / tư vấn viên\nQuản lý vụ việc hỗ trợ pháp lý\nQuản lý chi trả chi phí\nQuản lý doanh nghiệp được hỗ trợ\nĐánh giá hiệu quả hỗ trợ pháp lý\nQuản lý thư viện biểu mẫu\nQuản lý tư vấn\n▶\nQuản lý chương trình hỗ trợ pháp lý doanh nghiệp\nBáo cáo thống kê\nQuản trị hệ thống\n▶\nBộ Tư pháp — Cục Bổ trợ tư pháp\n99+\nCT\nCán bộ TW\nCB_TW\nTrang chủ\n/\nChuyên gia/TVV\n/\nSmoke V2 TVV\nQuay lại danh sách\nS\nSmoke V2 TVV\nTVV-BKH-0001\nĐang hoạt động\n8.0/10\nNgày công nhận: 20/04/2026\nSửa hồ sơ\nCập nhật trạng thái\nCông khai lên Cổng PLQG\nHồ sơ\nThẩm định\nNăng lực\nLịch sử hỗ trợ\nHĐ tư vấn\nĐánh giá\nHợp đồng tư vấn\nTạo hợp đồng\nMã hợp đồng\n\tTên hợp đồng\n\tBên A\n\tBên B\n\tGiá trị (VNĐ)\n"
+    },
+    "Đánh giá": {
+      "found": true,
+      "activeTab": "Đánh giá",
+      "accordionHeaders": [
+        "Thông tin cá nhân",
+        "Nghề nghiệp",
+        "Tổ chức & Mạng lưới",
+        "File đính kèm",
+        "Ghi chú"
+      ],
+      "fieldLabels": [
+        "Họ tên",
+        "Ngày sinh",
+        "Giới tính",
+        "CMND/CCCD",
+        "Email",
+        "Điện thoại",
+        "Địa chỉ",
+        "Trình độ",
+        "Chuyên ngành",
+        "Số thẻ hành nghề",
+        "Số quyết định",
+        "Tổ chức chính",
+        "Đối tác",
+        "Lĩnh vực",
+        "Địa bàn",
+        "Tóm tắt năng lực",
+        "Bằng cấp",
+        "Chứng chỉ",
+        "Kinh nghiệm",
+        "Chuyên ngành"
+      ],
+      "tableHeaders": [
+        "Mã vụ việc",
+        "Tên vụ việc",
+        "Doanh nghiệp",
+        "Lĩnh vực",
+        "Vai trò",
+        "Ngày phân công",
+        "Ngày hoàn thành",
+        "Kết quả",
+        "Đánh giá",
+        "Mã hợp đồng",
+        "Tên hợp đồng",
+        "Bên A",
+        "Bên B",
+        "Giá trị (VNĐ)",
+        "Ngày bắt đầu",
+        "Ngày kết thúc",
+        "Vụ việc",
+        "Tiến độ TT",
+        "Trạng thái",
+        "Người đánh giá",
+        "Vụ việc",
+        "Ngày đánh giá",
+        "Chuyên môn",
+        "Thái độ",
+        "Đúng hạn",
+        "Nhận xét"
+      ],
+      "statistics": [
+        "Tổng vụ việc",
+        "0",
+        "Đã hoàn thành",
+        "0",
+        "Điểm trung bình",
+        "—"
+      ],
+      "progressBars": 3,
+      "rateStars": 50,
+      "emptyState": true,
+      "rowCount": 1,
+      "bodySnippet": "Bỏ qua đến nội dung chính\nHỗ trợ pháp lý doanh nghiệp\nBộ Tư pháp\nTổng quan\nQuản lý hỏi đáp pháp lý\nQuản lý đào tạo, tập huấn\n▶\nQuản lý chuyên gia / tư vấn viên\nQuản lý vụ việc hỗ trợ pháp lý\nQuản lý chi trả chi phí\nQuản lý doanh nghiệp được hỗ trợ\nĐánh giá hiệu quả hỗ trợ pháp lý\nQuản lý thư viện biểu mẫu\nQuản lý tư vấn\n▶\nQuản lý chương trình hỗ trợ pháp lý doanh nghiệp\nBáo cáo thống kê\nQuản trị hệ thống\n▶\nBộ Tư pháp — Cục Bổ trợ tư pháp\n99+\nCT\nCán bộ TW\nCB_TW\nTrang chủ\n/\nChuyên gia/TVV\n/\nSmoke V2 TVV\nQuay lại danh sách\nS\nSmoke V2 TVV\nTVV-BKH-0001\nĐang hoạt động\n8.0/10\nNgày công nhận: 20/04/2026\nSửa hồ sơ\nCập nhật trạng thái\nCông khai lên Cổng PLQG\nHồ sơ\nThẩm định\nNăng lực\nLịch sử hỗ trợ\nHĐ tư vấn\nĐánh giá\n8.0/10\n(1 đánh giá)\nChuyên môn\n8.0/10\nThái độ\n9.0/10\nĐúng hạn\n7.0/10\nGửi đánh giá\nNg"
+    }
+  }
+}

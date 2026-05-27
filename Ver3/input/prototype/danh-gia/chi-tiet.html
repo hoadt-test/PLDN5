@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chi tiết Đợt đánh giá — PM hỗ trợ pháp lý doanh nghiệp</title>
+  <meta name="description" content="Chi tiết Đợt đánh giá">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/design-system.css">
+  <link rel="stylesheet" href="../css/layout.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <script src="../js/shell.js" defer></script>
+  <script src="../js/app.js" defer></script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Bỏ qua đến nội dung chính</a>
+  <div class="viewport-warning"><span class="icon">🖥️</span><div class="message">Hệ thống yêu cầu màn hình tối thiểu 1024px.<br>Vui lòng sử dụng máy tính.</div></div>
+  <div class="app-shell">
+    <aside class="sidebar" data-shell></aside>
+    <header class="topbar" data-shell></header>
+    <main class="content" id="main-content">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        
+        <a href="../dashboard.html">Trang chủ</a>
+        <span class="separator">›</span>
+        <a href="danh-sach.html">Đánh giá hiệu quả hỗ trợ pháp lý</a>
+        <span class="separator">›</span>
+        <span class="current">Chi tiết đợt DG-2026-SB01</span>
+      </nav>
+
+      <div class="page-header">
+        <div style="display:flex;align-items:center;gap:12px">
+          <a href="danh-sach.html" class="btn btn-ghost btn-sm">← Quay lại</a>
+          <h1 class="page-title">Đợt đánh giá DG-2026-SB01</h1>
+          <span class="badge badge-warning">Đang thực hiện</span>
+        </div>
+        <div class="page-actions">
+          <button class="btn btn-secondary btn-sm">Xuất báo cáo</button>
+          <button class="btn btn-primary btn-sm">Trình phê duyệt</button>
+        </div>
+      </div>
+
+      <!-- Info summary -->
+      <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-bottom:24px">
+        <div class="card" style="padding:16px;text-align:center"><div style="font-size:13px;color:var(--color-text-secondary);margin-bottom:4px">Loại đánh giá</div><div style="font-weight:600">Sơ bộ 6 tháng</div></div>
+        <div class="card" style="padding:16px;text-align:center"><div style="font-size:13px;color:var(--color-text-secondary);margin-bottom:4px">Kỳ đánh giá</div><div style="font-weight:600">01/2026 – 06/2026</div></div>
+        <div class="card" style="padding:16px;text-align:center"><div style="font-size:13px;color:var(--color-text-secondary);margin-bottom:4px">Đơn vị</div><div style="font-weight:600">Sở TP Hà Nội</div></div>
+        <div class="card" style="padding:16px;text-align:center"><div style="font-size:13px;color:var(--color-text-secondary);margin-bottom:4px">Tiến độ</div><div style="font-weight:600;color:var(--color-warning)">65%</div></div>
+      </div>
+
+      <!-- 4 Tabs per spec MH-08.1 -->
+      <div class="tabs">
+        <div class="tab active">Kế hoạch ĐG</div>
+        <div class="tab">Tiêu chí & Trọng số</div>
+        <div class="tab">Chấm điểm</div>
+        <div class="tab">Báo cáo ĐG</div>
+      </div>
+
+      <!-- Tab 1: Kế hoạch -->
+      <div class="card" style="margin-top:16px">
+        <div class="card-header"><span class="card-title">Kế hoạch đánh giá</span></div>
+        <div class="card-body">
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;font-size:13px;margin-bottom:24px">
+            <div class="form-group"><label class="form-label">Tên đợt đánh giá</label><input type="text" class="form-control" value="Sơ bộ 6 tháng đầu năm 2026" readonly style="background:#f3f4f6"></div>
+            <div class="form-group"><label class="form-label">Người lập KH</label><input type="text" class="form-control" value="Nguyễn Admin — CB NV TW" readonly style="background:#f3f4f6"></div>
+            <div class="form-group"><label class="form-label">Ngày bắt đầu</label><input type="text" class="form-control" value="01/04/2026" readonly style="background:#f3f4f6"></div>
+            <div class="form-group"><label class="form-label">Ngày kết thúc</label><input type="text" class="form-control" value="30/06/2026" readonly style="background:#f3f4f6"></div>
+          </div>
+          <h4 style="font-size:14px;font-weight:600;margin-bottom:12px">Đơn vị được đánh giá</h4>
+          <table class="data-table">
+            <thead><tr><th>STT</th><th>Đơn vị</th><th>Cấp</th><th>Người phụ trách</th><th>Trạng thái</th></tr></thead>
+            <tbody>
+              <tr><td>1</td><td>Sở TP Hà Nội</td><td>BN</td><td>Trần Văn Bình</td><td><span class="badge badge-warning">Đang đánh giá</span></td></tr>
+              <tr><td>2</td><td>Sở TP TP.HCM</td><td>BN</td><td>Lê Thị Hoa</td><td><span class="badge badge-success">Hoàn thành</span></td></tr>
+              <tr><td>3</td><td>Sở TP Đà Nẵng</td><td>BN</td><td>Phạm Đức Anh</td><td><span class="badge badge-info">Chưa bắt đầu</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

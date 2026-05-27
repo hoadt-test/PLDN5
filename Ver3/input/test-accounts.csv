@@ -1,0 +1,16 @@
+Username,Email,Vai trò,Đơn vị,Cấp,Mật khẩu
+admin,admin@htpldn.gov.vn,Quản trị hệ thống TW,Cục BTTP - Bộ Tư pháp,TW,(existing)
+qtht_tw,qtht_tw@htpldn.gov.vn,Quản trị hệ thống TW,Cục BTTP - Bộ Tư pháp,TW,Test@1234
+lanhdao_tw,lanhdao_tw@htpldn.gov.vn,Lãnh đạo TW,Cục BTTP - Bộ Tư pháp,TW,Test@1234
+canbo_tw,canbo_tw@htpldn.gov.vn,Cán bộ TW,Cục BTTP - Bộ Tư pháp,TW,Test@1234
+qtht_bn,qtht_bn@htpldn.gov.vn,Quản trị hệ thống BN,Bộ Kế hoạch và Đầu tư,BN,Test@1234
+lanhdao_bn,lanhdao_bn@htpldn.gov.vn,Lãnh đạo BN,Bộ Kế hoạch và Đầu tư,BN,Test@1234
+canbo_bn,canbo_bn@htpldn.gov.vn,Cán bộ BN,Bộ Kế hoạch và Đầu tư,BN,Test@1234
+qtht_dp,qtht_dp@htpldn.gov.vn,Quản trị hệ thống ĐP,Sở Tư pháp Hà Nội,DP,Test@1234
+lanhdao_dp,lanhdao_dp@htpldn.gov.vn,Lãnh đạo ĐP,Sở Tư pháp Hà Nội,DP,Test@1234
+canbo_tinh,canbo_tinh@htpldn.gov.vn,Cán bộ Tỉnh,Sở Tư pháp Hà Nội,DP,Test@1234
+nht_user,nht@example.com,Người hưởng thụ,,Portal,Test@1234
+tvv_user,tvv@example.com,Tư vấn viên,,Portal,Test@1234
+chuyengia_user,cg@example.com,Chuyên gia,,Portal,Test@1234
+dn_user,dn@example.com,Doanh nghiệp,,Portal,Test@1234
+giangvien_user,gv@example.com,Giảng viên,,Portal,Test@1234

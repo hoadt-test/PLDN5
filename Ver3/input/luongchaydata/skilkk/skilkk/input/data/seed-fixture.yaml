@@ -1,0 +1,1800 @@
+# =============================================================================
+# seed-fixture.yaml — Single source of truth cho giá trị nhập khi seed data test
+# =============================================================================
+#
+# TERMINOLOGY NOTE (2026-04-24 v2.3):
+#   - Trong file này các cụm "test function" / "test function phase" / "TEST FUNCTION"
+#     tương đương "T3 workflow phase" theo plan/todo v1.6. Giữ thuật ngữ cũ trong
+#     comment để tránh churn toàn file; logic vẫn đúng (mô tả phase sau seed).
+#   - Khi tester đọc fixture: "test function" = "workflow phase T3" = advance state machine.
+#
+# MINDSET PURE SEED (chốt 2026-04-23):
+#   - Mục tiêu: TẠO DATA thành công, KHÔNG test workflow.
+#   - Module SM: chỉ seed ở ENTRY STATE (state đầu sau khi thêm mới). KHÔNG advance.
+#     State transitions (kiểm tra, phân công, phê duyệt, ...) = việc của T3 workflow phase.
+#   - Seed OK = record xuất hiện đúng entry state, counter KPI hiển thị đúng.
+#     Nếu gặp bug khi seed → NOTE lại, KHÔNG log bug ngay. Log ở T3 workflow phase.
+#   - Tester KHÔNG cần switch account nhiều khi seed — chỉ cần account tạo mới (CB NV).
+#
+# Hệ quả của pure seed:
+#   - Entity phụ thuộc workflow (KET_QUA_DAO_TAO, KET_QUA_DANH_GIA, HĐ liên kết VV HOÀN THÀNH)
+#     KHÔNG seed được ở phase này → populate ở T3 workflow phase.
+#   - Dashboard KPI values post-seed KHÁC với post-test-function — xem 2 section riêng.
+#
+# Cách dùng:
+#   - Mở file này BÊN CẠNH trình duyệt khi seed data.
+#   - Mỗi entity có array variant. Seed lặp cho từng variant từ index 1 → N.
+#   - `state_target` = state ENTRY cần đạt khi tạo mới (với module có SM).
+#   - `*_link` = reference cross-module. Link chỉ valid nếu entity đích đã seed trước.
+#   - Workflow chi tiết (button, account switch) → xem ../flow-module.md — KHÔNG làm trong seed.
+#
+# Khi SRS update hoặc thêm module mới → bump fixture_version + note changelog.
+# =============================================================================
+
+fixture_version: "2.3.1-2026-04-24"  # Hotfix v2.3: rewrite ho_so_phap_ly_dn_variants + m13/m16 config theo SRS đúng (v2.3 có bịa enum/field/path).
+# Changelog:
+#   v2.3.1 (2026-04-24 chiều) HOTFIX v2.3 — verify với SRS sau khi user nhắc:
+#     - ho_so_phap_ly_dn_variants: v2.3 bịa enum (DKKD/DIEU_LE/...) + field (so_hieu, file_scan, file_kich_thuoc, ghi_chu).
+#       v2.3.1 rewrite theo SRS FR-X.1-04 UC150 đúng: enum GIAY_PHEP/HOP_DONG/GIAY_CN/QUYET_DINH/KHAC,
+#       field ma_ho_so (auto)/ten_ho_so/loai_ho_so/linh_vuc_id/ngay_cap/ngay_het_han/co_quan_cap/mo_ta/trang_thai/file_dinh_kem.
+#     - m13_dashboard_config: v2.3 thiếu CAU_HINH_SLA + thêm HO_SO_CHI_TRA sai vị trí (SRS FR-01 line 48 liệt 7 entity chính, HO_SO_CHI_TRA là "KPI bổ sung" line 462).
+#     - m16_api_config: v2.3 bịa /kho-cau-hoi + sai path /chuong-trinh-htpldn (đúng /chuong-trinh-htpl) + thiếu 5 endpoint (/tu-van-vien, /vu-viec, /danh-gia, /ho-so-pl-dn, /search variants) + bịa POST inbound path.
+#       v2.3.1 list đủ 18 endpoint outbound GET theo SRS FR-XII-01..18 + inbound note (không có path cố định, dùng LGSP protocol).
+#   v2.3 (2026-04-24 sáng): Sync với tasks/plan.md v1.6 + flow-module.md refactor — một số field/enum chưa verify SRS, đã hotfix v2.3.1.
+#   v2.2 (2026-04-23): Full SRS field coverage, +18 Y + ~35 N, enum alignment, THU_MUC_BIEU_MAU parent, DANG_KY_DAO_TAO fill.
+tier_strategy: "Y"
+track: "A_UI_only"       # Track A (UI click-chain) — Track B (BE script) chưa khả dụng
+srs_version: "v3"
+seed_mode: "pure"        # pure = entry state only | hybrid = mixed states (v1.x, deprecated)
+
+# =============================================================================
+# TIER 0 — PREREQUISITE (BƯỚC 1 DỮ LIỆU NỀN TẢNG — M0 QTHT)
+# Giả định QTHT đã seed danh mục + đơn vị + tài khoản + SLA trước khi chạy fixture.
+# =============================================================================
+# Verify trước khi chạy seed — nếu thiếu, nhờ QTHT seed bằng M0.
+
+tier_0_prerequisite:
+  danh_muc_required:
+    linh_vuc_phap_ly:
+      - { code: "LAO_DONG",  name: "Lao động" }
+      - { code: "THUE",      name: "Thuế" }
+      - { code: "HOP_DONG",  name: "Hợp đồng" }
+      - { code: "DOANH_NGHIEP", name: "Doanh nghiệp" }
+      - { code: "SHTT",      name: "Sở hữu trí tuệ" }
+      - { code: "DAT_DAI",   name: "Đất đai" }
+    loai_dn:
+      - { code: "TNHH",  name: "Công ty TNHH" }
+      - { code: "CP",    name: "Công ty Cổ phần" }
+      - { code: "DNTN",  name: "Doanh nghiệp Tư nhân" }
+      - { code: "HKD",   name: "Hộ kinh doanh" }
+
+  don_vi_required:
+    - { code: "TW-CUC",  name: "Cục Bổ trợ Tư pháp",         level: "TW" }
+    - { code: "BN-BTP",  name: "Bộ Tư pháp",                 level: "BN" }
+    - { code: "DP-HN",   name: "Sở Tư pháp Hà Nội",          level: "DP" }
+    - { code: "DP-HP",   name: "Sở Tư pháp Hải Phòng",       level: "DP" }
+    - { code: "DP-DN",   name: "Sở Tư pháp Đà Nẵng",         level: "DP" }
+
+  tai_khoan_required:
+    # Reference từ input/users.csv — login/OTP chuẩn
+    - { username: "cb_nv_tw_01",    role: "CB_NV",   cap: "TW", password: "Secret@123" }
+    - { username: "cb_pd_tw_01",  role: "CB_PD",   cap: "TW", password: "Secret@123" }
+    - { username: "qtht_01",       role: "QTHT",    cap: "—",  password: "Secret@123" }
+  otp_bypass: "666666"
+
+# =============================================================================
+# TIER 1 — MASTER ACTOR (BƯỚC 2 MASTER DATA)
+# Gồm: M1 Doanh nghiệp, M2 Tư vấn viên
+# =============================================================================
+
+# M1 — Hồ sơ Doanh nghiệp (FR-V.III-01, CRUD thuần, 6 records)
+# Screen: SCR-V.III-02
+# Field names khớp SRS Inputs FR-V.III-01. Enum SRS:
+#   quy_mo: SIEU_NHO/NHO/VUA  |  nganh_nghe: NONG_LAM/CONG_NGHIEP/THUONG_MAI
+dn_variants:
+  - index: 1
+    ma_so_thue: "0100100101"
+    ten_doanh_nghiep: "Công ty TNHH Kiểm thử Alpha"
+    giay_cndk: "0100100101-HN-01"
+    dia_chi: "Số 1 Trần Hưng Đạo, Hoàn Kiếm, Hà Nội"
+    tinh_thanh_id: "DP-HN"               # FK → DON_VI (code)
+    loai_doanh_nghiep_id: "TNHH"         # FK → DANH_MUC.loai_dn
+    quy_mo: "NHO"
+    nganh_nghe: "THUONG_MAI"             # Tư vấn pháp luật → Thương mại/DV
+    so_lao_dong: 50
+    doanh_thu_nam: 3000000000            # VNĐ (3 tỷ)
+    tong_nguon_von: 5000000000           # 5 tỷ
+    nguoi_dai_dien: "Nguyễn Văn Alpha"
+    chuc_vu_dd: "Giám đốc"
+    email: "alpha@test.htpldn.vn"
+    so_dien_thoai: "0241000001"
+    linh_vuc_kinh_doanh: "Tư vấn pháp luật, soạn thảo hợp đồng"
+    ghi_chu: "DN seed test — cấp TW quản lý"
+    file_dinh_kem: null
+    don_vi_quan_ly: "TW-CUC"
+  - index: 2
+    ma_so_thue: "0100100102"
+    ten_doanh_nghiep: "Công ty Cổ phần Beta"
+    giay_cndk: "0100100102-HN-02"
+    dia_chi: "Số 2 Lý Thường Kiệt, Hoàn Kiếm, Hà Nội"
+    tinh_thanh_id: "DP-HN"
+    loai_doanh_nghiep_id: "CP"
+    quy_mo: "SIEU_NHO"
+    nganh_nghe: "CONG_NGHIEP"            # Xây dựng
+    so_lao_dong: 8
+    doanh_thu_nam: 2000000000
+    tong_nguon_von: 2500000000
+    nguoi_dai_dien: "Trần Thị Beta"
+    chuc_vu_dd: "Chủ tịch HĐQT"
+    email: "beta@test.htpldn.vn"
+    so_dien_thoai: "0241000002"
+    linh_vuc_kinh_doanh: "Xây dựng dân dụng, công nghiệp"
+    ghi_chu: null
+    file_dinh_kem: null
+    don_vi_quan_ly: "TW-CUC"
+  - index: 3
+    ma_so_thue: "0200200203"
+    ten_doanh_nghiep: "Công ty TNHH Gamma Sản xuất"
+    giay_cndk: "0200200203-HP-03"
+    dia_chi: "Số 10 Điện Biên Phủ, Ngô Quyền, Hải Phòng"
+    tinh_thanh_id: "DP-HP"
+    loai_doanh_nghiep_id: "TNHH"
+    quy_mo: "VUA"
+    nganh_nghe: "CONG_NGHIEP"            # Sản xuất công nghiệp
+    so_lao_dong: 200
+    doanh_thu_nam: 80000000000           # 80 tỷ
+    tong_nguon_von: 90000000000
+    nguoi_dai_dien: "Lê Văn Gamma"
+    chuc_vu_dd: "Tổng giám đốc"
+    email: "gamma@test.htpldn.vn"
+    so_dien_thoai: "0225000003"
+    linh_vuc_kinh_doanh: "Sản xuất, lắp ráp linh kiện điện tử"
+    ghi_chu: "DN lớn, cấp Bộ quản lý"
+    file_dinh_kem: null
+    don_vi_quan_ly: "BN-BTP"
+  - index: 4
+    ma_so_thue: "0200200204"
+    ten_doanh_nghiep: "Doanh nghiệp Tư nhân Delta"
+    giay_cndk: "0200200204-HP-04"
+    dia_chi: "Số 50 Lê Lợi, Lê Chân, Hải Phòng"
+    tinh_thanh_id: "DP-HP"
+    loai_doanh_nghiep_id: "DNTN"
+    quy_mo: "NHO"
+    nganh_nghe: "THUONG_MAI"             # Thương mại xuất nhập khẩu
+    so_lao_dong: 15
+    doanh_thu_nam: 5000000000
+    tong_nguon_von: 8000000000
+    nguoi_dai_dien: "Phạm Văn Delta"
+    chuc_vu_dd: "Chủ doanh nghiệp"
+    email: "delta@test.htpldn.vn"
+    so_dien_thoai: "0225000004"
+    linh_vuc_kinh_doanh: "Xuất nhập khẩu hàng tiêu dùng, nông sản"
+    ghi_chu: null
+    file_dinh_kem: null
+    don_vi_quan_ly: "BN-BTP"
+  - index: 5
+    ma_so_thue: "0300300305"
+    ten_doanh_nghiep: "Công ty Cổ phần Epsilon IT"
+    giay_cndk: "0300300305-DN-05"
+    dia_chi: "Số 100 Nguyễn Văn Linh, Hải Châu, Đà Nẵng"
+    tinh_thanh_id: "DP-DN"
+    loai_doanh_nghiep_id: "CP"
+    quy_mo: "VUA"
+    nganh_nghe: "THUONG_MAI"             # Dịch vụ CNTT
+    so_lao_dong: 100
+    doanh_thu_nam: 50000000000
+    tong_nguon_von: 60000000000
+    nguoi_dai_dien: "Hoàng Thị Epsilon"
+    chuc_vu_dd: "CEO"
+    email: "epsilon@test.htpldn.vn"
+    so_dien_thoai: "0236000005"
+    linh_vuc_kinh_doanh: "Phát triển phần mềm, dịch vụ CNTT, cloud"
+    ghi_chu: "DN công nghệ, cấp ĐP quản lý"
+    file_dinh_kem: null
+    don_vi_quan_ly: "DP-DN"
+  - index: 6
+    ma_so_thue: "0300300306"
+    ten_doanh_nghiep: "Công ty TNHH Zeta Giáo dục"
+    giay_cndk: "0300300306-DN-06"
+    dia_chi: "Số 200 Trần Phú, Hải Châu, Đà Nẵng"
+    tinh_thanh_id: "DP-DN"
+    loai_doanh_nghiep_id: "TNHH"
+    quy_mo: "SIEU_NHO"
+    nganh_nghe: "THUONG_MAI"             # Dịch vụ giáo dục
+    so_lao_dong: 3
+    doanh_thu_nam: 1000000000
+    tong_nguon_von: 1500000000
+    nguoi_dai_dien: "Vũ Văn Zeta"
+    chuc_vu_dd: "Giám đốc"
+    email: "zeta@test.htpldn.vn"
+    so_dien_thoai: "0236000006"
+    linh_vuc_kinh_doanh: "Đào tạo kỹ năng, giáo dục trực tuyến"
+    ghi_chu: null
+    file_dinh_kem: null
+    don_vi_quan_ly: "DP-DN"
+
+# M2 — Tư vấn viên (FR-IV-01, SM-TVV, 6 records at ENTRY state)
+# Screen: SCR-IV-02
+# Entry state: MỚI ĐĂNG KÝ (CB NV thêm mới, chưa tiếp nhận)
+# Workflow advance (CHỜ THẨM ĐỊNH → ĐANG THẨM ĐỊNH → CHỜ PHÊ DUYỆT → ĐANG HOẠT ĐỘNG):
+# → phase TEST FUNCTION, KHÔNG làm ở seed.
+# Enum SRS: gioi_tinh (NAM/NU)  |  trinh_do (Cử nhân/Thạc sĩ/Tiến sĩ/Khác)
+tvv_variants:
+  - index: 1
+    ho_ten: "Nguyễn Văn Tư Vấn"
+    ngay_sinh: "1985-03-15"
+    gioi_tinh: "NAM"
+    cmnd_cccd: "001085000001"
+    email: "nguyen.tuvan.01@test.htpldn.vn"
+    so_dien_thoai: "0901000001"
+    dia_chi: "Số 25 Trần Duy Hưng, Cầu Giấy, Hà Nội"
+    trinh_do: "Thạc sĩ"
+    to_chuc_chinh_id: "Đoàn Luật sư Hà Nội"    # FK → TO_CHUC_TU_VAN (code)
+    to_chuc_doi_tac_ids: []                    # N:N, rỗng ở seed
+    linh_vuc_ids: ["LAO_DONG", "HOP_DONG"]     # FK[] → DANH_MUC
+    dia_ban_ids: ["DP-HN"]                     # FK[] → DON_VI
+    chung_chi: "LS-HN-2020-001"
+    so_the: null
+    anh_chan_dung: null
+    kinh_nghiem: "10 năm hành nghề luật sư tư vấn HĐ lao động và tranh chấp lao động"
+    file_bang_cap: null
+    ghi_chu: null
+    state_target: "MỚI ĐĂNG KÝ"
+  - index: 2
+    ho_ten: "Trần Thị Tư Vấn"
+    ngay_sinh: "1980-07-22"
+    gioi_tinh: "NU"
+    cmnd_cccd: "001080000002"
+    email: "tran.tuvan.02@test.htpldn.vn"
+    so_dien_thoai: "0901000002"
+    dia_chi: "Số 10 Láng Hạ, Ba Đình, Hà Nội"
+    trinh_do: "Tiến sĩ"
+    to_chuc_chinh_id: "Văn phòng Luật sư ABC"
+    to_chuc_doi_tac_ids: []
+    linh_vuc_ids: ["THUE", "DOANH_NGHIEP"]
+    dia_ban_ids: ["DP-HN"]
+    chung_chi: "LS-HN-2019-002"
+    so_the: null
+    anh_chan_dung: null
+    kinh_nghiem: "15 năm tư vấn thuế và luật DN, tiến sĩ chuyên ngành Luật Kinh tế"
+    file_bang_cap: null
+    ghi_chu: null
+    state_target: "MỚI ĐĂNG KÝ"
+  - index: 3
+    ho_ten: "Lê Văn Chuyên Gia"
+    ngay_sinh: "1978-11-05"
+    gioi_tinh: "NAM"
+    cmnd_cccd: "001078000003"
+    email: "le.chuyengia.03@test.htpldn.vn"
+    so_dien_thoai: "0901000003"
+    dia_chi: "Số 87 Nguyễn Chí Thanh, Đống Đa, Hà Nội"
+    trinh_do: "Thạc sĩ"
+    to_chuc_chinh_id: "Trường ĐH Luật Hà Nội"
+    to_chuc_doi_tac_ids: []
+    linh_vuc_ids: ["HOP_DONG", "SHTT"]
+    dia_ban_ids: ["DP-HN", "DP-HP"]
+    chung_chi: "LS-HP-2021-003"
+    so_the: null
+    anh_chan_dung: null
+    kinh_nghiem: "Giảng viên Luật + luật sư SHTT 12 năm"
+    file_bang_cap: null
+    ghi_chu: null
+    state_target: "MỚI ĐĂNG KÝ"
+  - index: 4
+    ho_ten: "Phạm Thị Đào Tạo"
+    ngay_sinh: "1975-02-18"
+    gioi_tinh: "NU"
+    cmnd_cccd: "001075000004"
+    email: "pham.daotao.04@test.htpldn.vn"
+    so_dien_thoai: "0901000004"
+    dia_chi: "Số 33 Hai Bà Trưng, Hoàn Kiếm, Hà Nội"
+    trinh_do: "Tiến sĩ"
+    to_chuc_chinh_id: "Hội Luật gia Việt Nam"
+    to_chuc_doi_tac_ids: []
+    linh_vuc_ids: ["DOANH_NGHIEP", "DAT_DAI"]
+    dia_ban_ids: ["DP-HN"]
+    chung_chi: "LS-HN-2018-004"
+    so_the: null
+    anh_chan_dung: null
+    kinh_nghiem: "18 năm chuyên tư vấn Luật DN và Luật đất đai cho DN"
+    file_bang_cap: null
+    ghi_chu: null
+    state_target: "MỚI ĐĂNG KÝ"
+  - index: 5
+    ho_ten: "Hoàng Văn Năm"
+    ngay_sinh: "1990-06-30"
+    gioi_tinh: "NAM"
+    cmnd_cccd: "048090000005"
+    email: "hoang.nam.05@test.htpldn.vn"
+    so_dien_thoai: "0901000005"
+    dia_chi: "Số 15 Bạch Đằng, Hải Châu, Đà Nẵng"
+    trinh_do: "Cử nhân"
+    to_chuc_chinh_id: "Đoàn Luật sư Đà Nẵng"
+    to_chuc_doi_tac_ids: []
+    linh_vuc_ids: ["SHTT"]
+    dia_ban_ids: ["DP-DN"]
+    chung_chi: "LS-DN-2023-005"
+    so_the: null
+    anh_chan_dung: null
+    kinh_nghiem: "5 năm hỗ trợ DN đăng ký nhãn hiệu, sáng chế"
+    file_bang_cap: null
+    ghi_chu: null
+    state_target: "MỚI ĐĂNG KÝ"
+  - index: 6
+    ho_ten: "Vũ Văn Sáu"
+    ngay_sinh: "1988-09-12"
+    gioi_tinh: "NAM"
+    cmnd_cccd: "001088000006"
+    email: "vu.sau.06@test.htpldn.vn"
+    so_dien_thoai: "0901000006"
+    dia_chi: "Số 77 Phạm Văn Đồng, Cầu Giấy, Hà Nội"
+    trinh_do: "Thạc sĩ"
+    to_chuc_chinh_id: "Văn phòng Luật sư XYZ"
+    to_chuc_doi_tac_ids: []
+    linh_vuc_ids: ["DAT_DAI", "LAO_DONG"]
+    dia_ban_ids: ["DP-HN", "DP-HP"]
+    chung_chi: "LS-HN-2024-006"
+    so_the: null
+    anh_chan_dung: null
+    kinh_nghiem: "8 năm tư vấn tranh chấp đất đai, pháp luật lao động"
+    file_bang_cap: null
+    ghi_chu: null
+    state_target: "MỚI ĐĂNG KÝ"
+
+# =============================================================================
+# TIER 2 — TRANSACTIONAL HUB (BƯỚC 3 GIAO DỊCH CỐT LÕI)
+# Gồm: M3 Vụ việc, M4 Hỏi đáp, M5 Tư vấn chuyên sâu, M6 Đào tạo (4 sub-menu)
+# =============================================================================
+
+# M3 — Vụ việc HTPL (FR-V.I-04 nhập thủ công, SM-VUVIEC, 7 records at ENTRY state)
+# Screen: SCR-V.I-02
+# Entry state: ĐÃ TIẾP NHẬN (CB NV nhập thủ công, bypass 2 state đồng bộ MỚI TẠO / CHỜ TIẾP NHẬN)
+# Workflow advance (ĐANG KIỂM TRA → ĐÃ PHÂN CÔNG → ĐANG XỬ LÝ → CHỜ PHÊ DUYỆT → HOÀN THÀNH):
+# → phase TEST FUNCTION. TVV link không seed ở đây (TVV toàn bộ đang `MỚI ĐĂNG KÝ` chưa hoạt động).
+# Enum SRS FR-V.I-04: kenh_tiep_nhan (TRUC_TIEP/DIEN_THOAI — chỉ 2 value, khác M4 Hỏi đáp)
+# Note: 4 field DN info (ten_doanh_nghiep, ma_so_thue, dia_chi, nguoi_dai_dien) auto từ dn_link, không nhập lại
+vu_viec_variants:
+  - index: 1
+    dn_link: "dn_variants[1]"
+    linh_vuc_id: "LAO_DONG"
+    noi_dung_yeu_cau: "Tư vấn soạn thảo hợp đồng lao động mẫu theo TT10/2020/TT-BLĐTBXH"
+    kenh_tiep_nhan: "TRUC_TIEP"
+    file_scan: null
+    state_target: "ĐÃ TIẾP NHẬN"
+  - index: 2
+    dn_link: "dn_variants[2]"
+    linh_vuc_id: "THUE"
+    noi_dung_yeu_cau: "Tư vấn hoàn thuế GTGT quý IV năm 2025"
+    kenh_tiep_nhan: "DIEN_THOAI"
+    file_scan: null
+    state_target: "ĐÃ TIẾP NHẬN"
+  - index: 3
+    dn_link: "dn_variants[3]"
+    linh_vuc_id: "HOP_DONG"
+    noi_dung_yeu_cau: "Review và tư vấn sửa đổi hợp đồng hợp tác chiến lược"
+    kenh_tiep_nhan: "TRUC_TIEP"
+    file_scan: null
+    state_target: "ĐÃ TIẾP NHẬN"
+  - index: 4
+    dn_link: "dn_variants[4]"
+    linh_vuc_id: "SHTT"
+    noi_dung_yeu_cau: "Doanh nghiệp dự định xuất khẩu sản phẩm sang thị trường EU và Mỹ. Xin tư vấn thủ tục đăng ký bảo hộ nhãn hiệu quốc tế theo hệ thống Madrid để tránh rủi ro mất thương hiệu."
+    kenh_tiep_nhan: "DIEN_THOAI"
+    file_scan: null
+    state_target: "ĐÃ TIẾP NHẬN"
+  - index: 5
+    dn_link: "dn_variants[5]"
+    linh_vuc_id: "DAT_DAI"
+    noi_dung_yeu_cau: "Công ty cần thuê 2.000m2 đất tại Khu CNTT tập trung để lập trung tâm R&D. Xin tư vấn quy định mới nhất của Luật Đất đai 2024 về miễn giảm tiền thuê đất và hình thức trả tiền."
+    kenh_tiep_nhan: "TRUC_TIEP"
+    file_scan: null
+    state_target: "ĐÃ TIẾP NHẬN"
+  - index: 6
+    dn_link: "dn_variants[6]"
+    linh_vuc_id: "DOANH_NGHIEP"
+    noi_dung_yeu_cau: "Doanh nghiệp muốn bổ sung ngành nghề để mở nền tảng dạy học trực tuyến. Đề nghị hướng dẫn hồ sơ thay đổi đăng ký kinh doanh và các giấy phép con (giấy phép ICP/đào tạo) liên quan."
+    kenh_tiep_nhan: "TRUC_TIEP"
+    file_scan: null
+    state_target: "ĐÃ TIẾP NHẬN"
+  - index: 7
+    dn_link: "dn_variants[1]"       # share DN[1] — DN có thể có nhiều VV cùng lĩnh vực
+    linh_vuc_id: "LAO_DONG"
+    noi_dung_yeu_cau: "Công ty cần tư vấn xây dựng quy chế trả lương và điều kiện thưởng Tết Nguyên đán cho nhân viên để đưa vào nội quy, đồng thời đảm bảo chi phí này được trừ hợp lệ khi tính thuế TNDN."
+    kenh_tiep_nhan: "DIEN_THOAI"
+    file_scan: null
+    state_target: "ĐÃ TIẾP NHẬN"
+    scenario_reserve: "Admin mở lại (test function advance: DA_TIEP_NHAN → kiểm tra fail → TU_CHOI → Admin reopen → DA_TIEP_NHAN)"
+
+# M4 — Hỏi đáp pháp lý (FR-II-01, SM-HOIDAP, 6 records at ENTRY state)
+# Screen: SCR-II-01
+# Entry state: MỚI (CB NV nhập hộ DN)
+# Workflow advance (TIẾP NHẬN → ĐANG XỬ LÝ → CHỜ PHÊ DUYỆT → ĐÃ DUYỆT → CÔNG KHAI → HOÀN THÀNH):
+# → phase TEST FUNCTION. Không seed câu trả lời ở đây (soạn ở phase xử lý).
+# Enum SRS FR-II-01: kenh_tiep_nhan (DVC/CONG_PLQG/TRUC_TIEP/HE_THONG_KHAC — 4 value, khác M3 VV)
+hoi_dap_variants:
+  - index: 1
+    doanh_nghiep_id: "dn_variants[1]"    # N — liên kết DN có sẵn (dn_link)
+    dn_link: "dn_variants[1]"            # Alias backward-compat (giữ cho linkage_assertions)
+    linh_vuc_id: "LAO_DONG"
+    tieu_de: "Hỏi về thời gian nghỉ phép năm"
+    noi_dung: "Công ty chúng tôi có 50 lao động, theo luật mới thì phép năm tối thiểu là bao nhiêu ngày?"
+    kenh_tiep_nhan: "TRUC_TIEP"
+    ten_nguoi_gui: "Nguyễn Văn Alpha"    # N — nhân danh DN[1] nguoi_dai_dien
+    email_nguoi_gui: "alpha@test.htpldn.vn"
+    sdt_nguoi_gui: "0241000001"
+    file_dinh_kem: null
+    state_target: "MỚI"
+  - index: 2
+    doanh_nghiep_id: "dn_variants[2]"
+    dn_link: "dn_variants[2]"
+    linh_vuc_id: "THUE"
+    tieu_de: "Hoàn thuế GTGT đầu vào hàng nhập khẩu"
+    noi_dung: "Doanh nghiệp nhập khẩu máy móc thiết bị có được hoàn thuế GTGT đầu vào không?"
+    kenh_tiep_nhan: "DVC"
+    ten_nguoi_gui: "Trần Thị Beta"
+    email_nguoi_gui: "beta@test.htpldn.vn"
+    sdt_nguoi_gui: "0241000002"
+    file_dinh_kem: null
+    state_target: "MỚI"
+  - index: 3
+    doanh_nghiep_id: "dn_variants[3]"
+    dn_link: "dn_variants[3]"
+    linh_vuc_id: "HOP_DONG"
+    tieu_de: "Thời hạn HĐ lao động xác định thời hạn"
+    noi_dung: "HĐLĐ xác định thời hạn có thể ký tối đa bao nhiêu lần với cùng 1 người?"
+    kenh_tiep_nhan: "CONG_PLQG"
+    ten_nguoi_gui: "Lê Văn Gamma"
+    email_nguoi_gui: "gamma@test.htpldn.vn"
+    sdt_nguoi_gui: "0225000003"
+    file_dinh_kem: null
+    state_target: "MỚI"
+  - index: 4
+    doanh_nghiep_id: "dn_variants[4]"
+    dn_link: "dn_variants[4]"
+    linh_vuc_id: "DOANH_NGHIEP"
+    tieu_de: "Thủ tục tăng vốn điều lệ công ty TNHH 2 thành viên"
+    noi_dung: "Hồ sơ và thủ tục tăng vốn điều lệ cần chuẩn bị những gì?"
+    kenh_tiep_nhan: "DVC"
+    ten_nguoi_gui: "Phạm Văn Delta"
+    email_nguoi_gui: "delta@test.htpldn.vn"
+    sdt_nguoi_gui: "0225000004"
+    file_dinh_kem: null
+    state_target: "MỚI"
+  - index: 5
+    doanh_nghiep_id: "dn_variants[5]"
+    dn_link: "dn_variants[5]"
+    linh_vuc_id: "SHTT"
+    tieu_de: "Thủ tục đăng ký bảo hộ nhãn hiệu cho sản phẩm mới"
+    noi_dung: "Công ty chúng tôi sắp ra mắt dòng sản phẩm thực phẩm chức năng mới và muốn đăng ký bảo hộ độc quyền nhãn hiệu. Xin tư vấn hồ sơ và quy trình nộp đơn đăng ký bảo hộ nhãn hiệu theo quy định của Luật Sở hữu trí tuệ hiện hành áp dụng cho doanh nghiệp nhỏ và vừa?"
+    kenh_tiep_nhan: "CONG_PLQG"
+    ten_nguoi_gui: "Hoàng Thị Epsilon"
+    email_nguoi_gui: "epsilon@test.htpldn.vn"
+    sdt_nguoi_gui: "0236000005"
+    file_dinh_kem: null
+    state_target: "MỚI"
+  - index: 6
+    doanh_nghiep_id: "dn_variants[6]"
+    dn_link: "dn_variants[6]"
+    linh_vuc_id: "DAT_DAI"
+    tieu_de: "Quyền thế chấp khi thuê đất KCN trả tiền hàng năm"
+    noi_dung: "Doanh nghiệp tôi dự định thuê đất tại Khu công nghiệp để xây dựng nhà xưởng sản xuất theo hình thức trả tiền thuê đất hàng năm. Xin hỏi theo Luật Đất đai 2024, công ty có được quyền thế chấp tài sản gắn liền với đất thuê trả tiền hàng năm tại ngân hàng để vay vốn hay không?"
+    kenh_tiep_nhan: "HE_THONG_KHAC"
+    ten_nguoi_gui: "Vũ Văn Zeta"
+    email_nguoi_gui: "zeta@test.htpldn.vn"
+    sdt_nguoi_gui: "0236000006"
+    file_dinh_kem: null
+    state_target: "MỚI"
+
+# M5 — Tư vấn chuyên sâu (FR-X.1-01, SM-TVCS, 6 records at ENTRY state)
+# Screen: SCR-X1-02
+# Entry state: TIẾP NHẬN (CB NV nhập hộ DN)
+# Workflow advance (PHÂN CÔNG → ĐANG TƯ VẤN → CHỜ PHÊ DUYỆT → ĐÃ DUYỆT):
+# → phase TEST FUNCTION. chuyen_gia_id KHÔNG seed ở đây (TVV chưa active; SRS conflict Y/N, pure seed skip).
+# Enum SRS ERD NOI_DUNG_TU_VAN_CS: hinh_thuc_tv (HO_SO/VIDEO_CALL/DIEN_THOAI default HO_SO)
+#                                  trang_thai_xu_ly (CHO_XU_LY/DANG_XU_LY/DA_XU_LY/DONG default CHO_XU_LY)
+tv_cs_variants:
+  - index: 1
+    doanh_nghiep_id: "dn_variants[1]"
+    dn_link: "dn_variants[1]"            # Alias backward-compat
+    linh_vuc_id: "DOANH_NGHIEP"
+    noi_dung_tu_van: "DN đang gặp khó khăn tài chính do ảnh hưởng kinh tế vĩ mô. Cần tư vấn tái cấu trúc nợ với ngân hàng, đàm phán giãn thời hạn trả nợ, và các phương án pháp lý khác để duy trì hoạt động kinh doanh."
+    tom_tat: "Tư vấn cơ cấu lại nợ và tái cấu trúc tài chính DN"
+    hinh_thuc_tv: "VIDEO_CALL"
+    ngay_tu_van: "2026-05-10"
+    trang_thai_xu_ly: "CHO_XU_LY"
+    ghi_chu: null
+    state_target: "TIẾP NHẬN"
+  - index: 2
+    doanh_nghiep_id: "dn_variants[2]"
+    dn_link: "dn_variants[2]"
+    linh_vuc_id: "HOP_DONG"
+    noi_dung_tu_van: "Đối tác nước ngoài không thực hiện nghĩa vụ thanh toán đúng hạn theo HĐ cung ứng dịch vụ xây dựng. Cần tư vấn căn cứ pháp lý để khởi kiện hoặc thương lượng hòa giải, bảo vệ quyền lợi DN."
+    tom_tat: "Tranh chấp HĐ thương mại quốc tế — đối tác không thanh toán"
+    hinh_thuc_tv: "VIDEO_CALL"
+    ngay_tu_van: "2026-05-12"
+    trang_thai_xu_ly: "CHO_XU_LY"
+    ghi_chu: null
+    state_target: "TIẾP NHẬN"
+  - index: 3
+    doanh_nghiep_id: "dn_variants[3]"
+    dn_link: "dn_variants[3]"
+    linh_vuc_id: "LAO_DONG"
+    noi_dung_tu_van: "Công ty sản xuất có 200 lao động, cần tư vấn xây dựng nội quy lao động và thang bảng lương theo BLLĐ 2019 để đăng ký với Sở LĐTBXH. Đồng thời rà soát quy trình xử lý kỷ luật lao động và thỏa ước lao động tập thể cho phù hợp quy định mới."
+    tom_tat: "Xây dựng nội quy lao động + thang bảng lương DN sản xuất 200 LĐ"
+    hinh_thuc_tv: "HO_SO"
+    ngay_tu_van: "2026-05-15"
+    trang_thai_xu_ly: "CHO_XU_LY"
+    ghi_chu: null
+    state_target: "TIẾP NHẬN"
+  - index: 4
+    doanh_nghiep_id: "dn_variants[4]"
+    dn_link: "dn_variants[4]"
+    linh_vuc_id: "THUE"
+    noi_dung_tu_van: "DN bị cơ quan thuế xử phạt hành chính do kê khai sai thuế GTGT hàng nhập khẩu. Cần tư vấn căn cứ pháp lý để khiếu nại quyết định xử phạt và giảm thiểu thiệt hại."
+    tom_tat: "Khiếu nại quyết định xử phạt thuế GTGT"
+    hinh_thuc_tv: "DIEN_THOAI"
+    ngay_tu_van: "2026-05-17"
+    trang_thai_xu_ly: "CHO_XU_LY"
+    ghi_chu: "Hồ sơ khiếu nại có thời hạn 90 ngày"
+    state_target: "TIẾP NHẬN"
+  - index: 5
+    doanh_nghiep_id: "dn_variants[5]"
+    dn_link: "dn_variants[5]"
+    linh_vuc_id: "SHTT"
+    noi_dung_tu_van: "DN muốn đăng ký bảo hộ nhãn hiệu tại thị trường EU và Mỹ thông qua hệ thống Madrid. Cần tư vấn hồ sơ đăng ký quốc tế, chi phí, thời gian xử lý và cách phản bác khi nhãn hiệu bị từ chối."
+    tom_tat: "Bảo hộ nhãn hiệu quốc tế EU và Mỹ qua hệ thống Madrid"
+    hinh_thuc_tv: "HO_SO"
+    ngay_tu_van: "2026-05-20"
+    trang_thai_xu_ly: "CHO_XU_LY"
+    ghi_chu: null
+    state_target: "TIẾP NHẬN"
+  - index: 6
+    doanh_nghiep_id: "dn_variants[6]"
+    dn_link: "dn_variants[6]"
+    linh_vuc_id: "DAT_DAI"
+    noi_dung_tu_van: "Công ty muốn thuê 500m2 đất tại trung tâm Đà Nẵng để mở cơ sở đào tạo trực tiếp. Cần tư vấn thủ tục thuê đất, lựa chọn hình thức trả tiền thuê đất (một lần hay hàng năm) và điều kiện chuyển mục đích sử dụng đất theo Luật Đất đai 2024."
+    tom_tat: "Thuê đất mở cơ sở đào tạo — tư vấn thủ tục + hình thức trả tiền"
+    hinh_thuc_tv: "VIDEO_CALL"
+    ngay_tu_van: "2026-05-22"
+    trang_thai_xu_ly: "CHO_XU_LY"
+    ghi_chu: null
+    state_target: "TIẾP NHẬN"
+
+# M5 UC150 — Hồ sơ pháp lý DN (SRS FR-X.1-04 UC150, HO_SO_PHAP_LY_DN, 6 records at ENTRY state)
+# Screen: tab "Hồ sơ pháp lý DN" trong MH-07.2 (chi tiết DN) — SCR-X1-03 DEPRECATED v2.1 đã chuyển về tab trong DN detail
+# Sync 2026-04-24 v2.3.1: rewrite theo SRS sau khi verify (v2.3 bịa enum + field name, đã fix).
+# Entry state: HIEU_LUC (default theo SRS FR-X.1-04 Inputs #10) — không có workflow phê duyệt
+# Actor: Cán bộ Nghiệp vụ (TW/BN/ĐP), Người hỗ trợ
+# SRS fields Y: doanh_nghiep_id (FK), ten_ho_so (≤500), loai_ho_so (enum), trang_thai (enum default HIEU_LUC)
+# SRS fields N: linh_vuc_id (FK), ngay_cap, ngay_het_han, co_quan_cap, mo_ta, file_dinh_kem (PDF/image ≤20MB)
+# Y auto: ma_ho_so (HSPL-{YYYYMMDD}-{SEQ}) — hệ thống sinh, KHÔNG user nhập
+# Enum loai_ho_so (SRS FR-X.1-04 Inputs #4): GIAY_PHEP / HOP_DONG / GIAY_CN / QUYET_DINH / KHAC
+# Enum trang_thai (SRS FR-X.1-04 Inputs #10): HIEU_LUC / HET_HAN / THU_HOI (default HIEU_LUC)
+ho_so_phap_ly_dn_variants:
+  - index: 1
+    doanh_nghiep_id: "dn_variants[1]"
+    ten_ho_so: "Giấy chứng nhận đăng ký kinh doanh Alpha"
+    loai_ho_so: "GIAY_CN"                 # SRS enum — GIAY_CN dùng cho GCN ĐKKD
+    linh_vuc_id: "DOANH_NGHIEP"
+    ngay_cap: "2020-03-15"
+    ngay_het_han: null                    # GCN ĐKKD không hết hạn
+    co_quan_cap: "Sở KHĐT Hà Nội"
+    mo_ta: "GCN ĐKKD lần đầu — bản scan công chứng"
+    file_dinh_kem: "hspl/alpha-gcn-dkkd-2020.pdf"
+    trang_thai: "HIEU_LUC"
+  - index: 2
+    doanh_nghiep_id: "dn_variants[2]"
+    ten_ho_so: "Điều lệ CTCP Beta (bản sửa đổi lần 2)"
+    loai_ho_so: "QUYET_DINH"              # Điều lệ được phê duyệt qua QĐ → QUYET_DINH
+    linh_vuc_id: "DOANH_NGHIEP"
+    ngay_cap: "2021-06-20"
+    ngay_het_han: null
+    co_quan_cap: "Nội bộ DN — đã công chứng"
+    mo_ta: "Sửa đổi điều khoản góp vốn HĐQT"
+    file_dinh_kem: "hspl/beta-dieule-2021-v2.pdf"
+    trang_thai: "HIEU_LUC"
+  - index: 3
+    doanh_nghiep_id: "dn_variants[3]"
+    ten_ho_so: "Hợp đồng thuê xưởng sản xuất Gamma"
+    loai_ho_so: "HOP_DONG"
+    linh_vuc_id: "HOP_DONG"
+    ngay_cap: "2024-01-15"
+    ngay_het_han: "2029-01-14"
+    co_quan_cap: null                     # HĐ giữa 2 bên không có "cơ quan cấp"
+    mo_ta: "HĐ thuê xưởng 5 năm tại KCN Đình Vũ"
+    file_dinh_kem: "hspl/gamma-hd-thuexuong.pdf"
+    trang_thai: "HIEU_LUC"
+  - index: 4
+    doanh_nghiep_id: "dn_variants[4]"
+    ten_ho_so: "Quyết định bổ nhiệm Chủ DNTN Delta"
+    loai_ho_so: "QUYET_DINH"
+    linh_vuc_id: "DOANH_NGHIEP"
+    ngay_cap: "2023-01-10"
+    ngay_het_han: null
+    co_quan_cap: "Nội bộ DN"
+    mo_ta: null
+    file_dinh_kem: "hspl/delta-qd-bonhiem.pdf"
+    trang_thai: "HIEU_LUC"
+  - index: 5
+    doanh_nghiep_id: "dn_variants[5]"
+    ten_ho_so: "Giấy phép hoạt động CNTT Epsilon"
+    loai_ho_so: "GIAY_PHEP"
+    linh_vuc_id: "DOANH_NGHIEP"
+    ngay_cap: "2024-07-15"
+    ngay_het_han: "2029-07-14"            # Giấy phép có hạn 5 năm
+    co_quan_cap: "Bộ TT&TT"
+    mo_ta: "Giấy phép 5 năm, cần gia hạn trước 2029"
+    file_dinh_kem: "hspl/epsilon-gp-cntt.pdf"
+    trang_thai: "HIEU_LUC"
+  - index: 6
+    doanh_nghiep_id: "dn_variants[6]"
+    ten_ho_so: "Giấy phép hoạt động giáo dục Zeta"
+    loai_ho_so: "GIAY_PHEP"
+    linh_vuc_id: "DOANH_NGHIEP"
+    ngay_cap: "2025-01-20"
+    ngay_het_han: "2030-01-19"
+    co_quan_cap: "Sở GD&ĐT Đà Nẵng"
+    mo_ta: "Giấy phép đào tạo kỹ năng, có hạn 5 năm"
+    file_dinh_kem: "hspl/zeta-gp-daotao.pdf"
+    trang_thai: "HIEU_LUC"
+
+# =============================================================================
+# TIER 2 — ĐÀO TẠO, TẬP HUẤN (M6 — 4 sub-menu)
+# =============================================================================
+
+# M6.1-parent — Chương trình Đào tạo (FR-III-01, CHUONG_TRINH_DAO_TAO, 4 records at ENTRY state)
+# Screen: SCR-III-01
+# Entry state: DU_THAO (CB NV tạo mới CTDT cha)
+# SRS Section 3.4.3.19: trang_thai CHECK IN ('DU_THAO','CHO_DUYET','DA_DUYET','DANG_THUC_HIEN','HOAN_THANH','HUY') default 'DU_THAO'
+# hinh_thuc CHECK IN ('TRUC_TUYEN','TRUC_TIEP','KET_HOP')
+# PREREQ cho khoa_hoc_variants: BE KHÔNG auto-create CTDT từ tên — phải seed trước
+chuong_trinh_dao_tao_variants:
+  - index: 1
+    ten_chuong_trinh: "CTĐT 2026 - Pháp luật cho DN nhỏ"
+    mo_ta: "Chương trình đào tạo tổng hợp về pháp luật DN, thuế, hợp đồng, lao động cho DN SME"
+    linh_vuc_id: "DOANH_NGHIEP"             # Y — FK → DANH_MUC
+    muc_tieu: "Phổ biến kiến thức pháp luật kinh doanh, thuế, HĐ cho DN SME"
+    doi_tuong: "Chủ DN, kế toán trưởng, cán bộ pháp chế DN SME"
+    hinh_thuc: "KET_HOP"
+    thoi_gian_bat_dau: "2026-01-01"
+    thoi_gian_ket_thuc: "2026-12-31"
+    ngan_sach_du_kien: 800000000            # VNĐ
+    so_luong_khoa: 6                        # Dự kiến 6 khóa trong CTĐT này
+    file_dinh_kem: null
+    state_target: "DỰ THẢO"
+  - index: 2
+    ten_chuong_trinh: "CTĐT 2026 - ATLĐ ngành xây dựng"
+    mo_ta: "Chương trình đào tạo an toàn lao động chuyên sâu cho DN xây dựng"
+    linh_vuc_id: "LAO_DONG"
+    muc_tieu: "Đào tạo an toàn vệ sinh lao động cho công nhân xây dựng"
+    doi_tuong: "CB quản lý + công nhân ngành xây dựng"
+    hinh_thuc: "TRUC_TIEP"
+    thoi_gian_bat_dau: "2026-04-01"
+    thoi_gian_ket_thuc: "2026-07-31"
+    ngan_sach_du_kien: 500000000
+    so_luong_khoa: 3
+    file_dinh_kem: null
+    state_target: "DỰ THẢO"
+  - index: 3
+    ten_chuong_trinh: "CTĐT 2026 - SHTT cho startup"
+    mo_ta: "Hỗ trợ startup đăng ký, bảo vệ và khai thác sở hữu trí tuệ"
+    linh_vuc_id: "SHTT"
+    muc_tieu: "Hỗ trợ DN khởi nghiệp đăng ký và bảo vệ sở hữu trí tuệ"
+    doi_tuong: "Founders/CEO startup, DN công nghệ"
+    hinh_thuc: "TRUC_TUYEN"
+    thoi_gian_bat_dau: "2026-03-01"
+    thoi_gian_ket_thuc: "2026-06-30"
+    ngan_sach_du_kien: 300000000
+    so_luong_khoa: 2
+    file_dinh_kem: null
+    state_target: "DỰ THẢO"
+  - index: 4
+    ten_chuong_trinh: "CTĐT 2025 - Luật đất đai"
+    mo_ta: "Cập nhật Luật Đất đai 2024 và hướng dẫn áp dụng thực tiễn cho DN"
+    linh_vuc_id: "DAT_DAI"
+    muc_tieu: "Cập nhật Luật đất đai 2024 áp dụng thực tiễn"
+    doi_tuong: "DN bất động sản, kế toán, pháp chế"
+    hinh_thuc: "KET_HOP"
+    thoi_gian_bat_dau: "2026-01-01"
+    thoi_gian_ket_thuc: "2026-06-30"
+    ngan_sach_du_kien: 400000000
+    so_luong_khoa: 2
+    file_dinh_kem: null
+    state_target: "DỰ THẢO"
+
+# M6.1 — Khóa học (FR-III-01 entity con, SM-KHOAHOC, 6 records at ENTRY state)
+# Screen: SCR-III-01/02
+# Entry state: DỰ THẢO (CB NV tạo mới khóa học)
+# SRS: ctdt_id bắt buộc FK → CHUONG_TRINH_DAO_TAO (phải seed chuong_trinh_dao_tao_variants trước)
+# Workflow advance (CHỜ DUYỆT → ĐÃ DUYỆT → ĐANG DIỄN RA → ĐÃ KẾT THÚC → CHỜ DUYỆT KQ → HOÀN THÀNH):
+# → phase TEST FUNCTION. Đăng ký học viên + nhập điểm + cấp chứng nhận cũng làm ở test function.
+# Enum SRS ERD KHOA_HOC: hinh_thuc (TRUC_TUYEN/TRUC_TIEP default TRUC_TUYEN)
+# Note: giang_vien_link giữ làm reference phụ (SRS ERD KHOA_HOC không có giang_vien_id trực tiếp —
+#       relation N:N qua bảng phụ, cần CĐT clarify)
+khoa_hoc_variants:
+  - index: 1
+    ctdt_id: "chuong_trinh_dao_tao_variants[1]"
+    ctdt_link: "chuong_trinh_dao_tao_variants[1]"   # Alias backward-compat
+    ten_khoa_hoc: "Pháp luật doanh nghiệp căn bản"
+    hinh_thuc: "TRUC_TUYEN"
+    ngay_bat_dau: "2026-05-15"
+    ngay_ket_thuc: "2026-05-20"
+    doi_tuong: "Chủ DN, kế toán trưởng DN SME"
+    dia_diem: null
+    link_zoom: "https://zoom.us/j/test-khoa01"
+    so_luong_toi_da: 50
+    ngan_sach: 120000000
+    mo_ta: "Khóa căn bản giới thiệu Luật DN 2020 và các nghĩa vụ pháp lý cơ bản của DN SME"
+    bai_giang_ids: ["bai_giang_variants[1]"]
+    giang_vien_link: "giang_vien_variants[1]"
+    state_target: "DỰ THẢO"
+  - index: 2
+    ctdt_id: "chuong_trinh_dao_tao_variants[1]"
+    ctdt_link: "chuong_trinh_dao_tao_variants[1]"
+    ten_khoa_hoc: "Luật thuế GTGT thực hành"
+    hinh_thuc: "TRUC_TIEP"
+    ngay_bat_dau: "2026-06-01"
+    ngay_ket_thuc: "2026-06-03"
+    doi_tuong: "Kế toán trưởng, cán bộ thuế DN"
+    dia_diem: "Hà Nội - Hội trường Cục Bổ trợ Tư pháp, 60 Trần Phú"
+    link_zoom: null
+    so_luong_toi_da: 80
+    ngan_sach: 200000000
+    mo_ta: "Khóa thực hành hoàn thuế GTGT, xử lý sai sót kê khai"
+    bai_giang_ids: ["bai_giang_variants[3]"]
+    giang_vien_link: "giang_vien_variants[2]"
+    state_target: "DỰ THẢO"
+  - index: 3
+    ctdt_id: "chuong_trinh_dao_tao_variants[1]"
+    ctdt_link: "chuong_trinh_dao_tao_variants[1]"
+    ten_khoa_hoc: "Hợp đồng thương mại quốc tế"
+    hinh_thuc: "TRUC_TUYEN"
+    ngay_bat_dau: "2026-07-10"
+    ngay_ket_thuc: "2026-07-12"
+    doi_tuong: "DN xuất nhập khẩu, pháp chế DN"
+    dia_diem: null
+    link_zoom: "https://zoom.us/j/test-khoa03"
+    so_luong_toi_da: 100
+    ngan_sach: 150000000
+    mo_ta: "Soạn thảo và đàm phán HĐ thương mại với đối tác nước ngoài"
+    bai_giang_ids: ["bai_giang_variants[4]"]
+    giang_vien_link: "giang_vien_variants[3]"
+    state_target: "DỰ THẢO"
+  - index: 4
+    ctdt_id: "chuong_trinh_dao_tao_variants[2]"
+    ctdt_link: "chuong_trinh_dao_tao_variants[2]"
+    ten_khoa_hoc: "An toàn lao động ngành xây dựng"
+    hinh_thuc: "TRUC_TIEP"
+    ngay_bat_dau: "2026-04-20"
+    ngay_ket_thuc: "2026-04-22"
+    doi_tuong: "CB quản lý ATLĐ, công nhân xây dựng"
+    dia_diem: "Hải Phòng - Trung tâm Bồi dưỡng Cán bộ Công đoàn"
+    link_zoom: null
+    so_luong_toi_da: 120
+    ngan_sach: 180000000
+    mo_ta: "Đào tạo ATLĐ theo NĐ 39/2016 cho ngành xây dựng"
+    bai_giang_ids: ["bai_giang_variants[2]"]
+    giang_vien_link: "giang_vien_variants[1]"
+    state_target: "DỰ THẢO"
+  - index: 5
+    ctdt_id: "chuong_trinh_dao_tao_variants[3]"
+    ctdt_link: "chuong_trinh_dao_tao_variants[3]"
+    ten_khoa_hoc: "Sở hữu trí tuệ cho startup"
+    hinh_thuc: "TRUC_TUYEN"
+    ngay_bat_dau: "2026-03-01"
+    ngay_ket_thuc: "2026-03-05"
+    doi_tuong: "Founders/CEO startup"
+    dia_diem: null
+    link_zoom: "https://zoom.us/j/test-khoa05"
+    so_luong_toi_da: 150
+    ngan_sach: 100000000
+    mo_ta: "Đăng ký nhãn hiệu, sáng chế, bản quyền phần mềm cho startup"
+    bai_giang_ids: ["bai_giang_variants[5]"]
+    giang_vien_link: "giang_vien_variants[2]"
+    state_target: "DỰ THẢO"
+  - index: 6
+    ctdt_id: "chuong_trinh_dao_tao_variants[4]"
+    ctdt_link: "chuong_trinh_dao_tao_variants[4]"
+    ten_khoa_hoc: "Luật đất đai cập nhật 2024"
+    hinh_thuc: "TRUC_TIEP"
+    ngay_bat_dau: "2026-02-15"
+    ngay_ket_thuc: "2026-02-17"
+    doi_tuong: "DN bất động sản, CB địa chính"
+    dia_diem: "Đà Nẵng - Trung tâm Hội nghị Quốc tế"
+    link_zoom: null
+    so_luong_toi_da: 100
+    ngan_sach: 200000000
+    mo_ta: "Cập nhật Luật Đất đai 2024 và hướng dẫn áp dụng thực tiễn"
+    bai_giang_ids: ["bai_giang_variants[6]"]
+    giang_vien_link: "giang_vien_variants[1]"
+    state_target: "DỰ THẢO"
+
+# M6.1a — Đăng ký đào tạo (FR-III-04, DANG_KY_DAO_TAO, 6 records at ENTRY state)
+# Screen: SCR-III-01/02 tab "Học viên"
+# Entry state: CHO_DUYET (CB NV thêm thủ công học viên, nguon_dang_ky=NHAP_TAY)
+# SRS FR-III-04 chỉ yêu cầu khoa_hoc_id tồn tại — KHÔNG yêu cầu state cụ thể
+# → Có thể seed ngay ở pure seed (khoa_hoc_variants đã có).
+# Workflow advance (CHO_DUYET → DA_DUYET / TU_CHOI / DA_HUY): → phase TEST FUNCTION.
+# Enum SRS: nguon_dang_ky (CHUYEN_TRANG/NHAP_TAY/IMPORT_EXCEL)
+dang_ky_dao_tao_variants:
+  - index: 1
+    khoa_hoc_id: "khoa_hoc_variants[1]"
+    ho_ten: "Nguyễn Văn Alpha"
+    email: "alpha@test.htpldn.vn"
+    so_dien_thoai: "0241000001"
+    don_vi: "Công ty TNHH Kiểm thử Alpha"
+    nguon_dang_ky: "NHAP_TAY"
+    ghi_chu: "CB NV thêm hộ học viên DN[1]"
+    state_target: "CHO_DUYET"
+  - index: 2
+    khoa_hoc_id: "khoa_hoc_variants[1]"
+    ho_ten: "Trần Thị Beta"
+    email: "beta@test.htpldn.vn"
+    so_dien_thoai: "0241000002"
+    don_vi: "Công ty Cổ phần Beta"
+    nguon_dang_ky: "NHAP_TAY"
+    ghi_chu: null
+    state_target: "CHO_DUYET"
+  - index: 3
+    khoa_hoc_id: "khoa_hoc_variants[2]"
+    ho_ten: "Lê Văn Gamma"
+    email: "gamma@test.htpldn.vn"
+    so_dien_thoai: "0225000003"
+    don_vi: "Công ty TNHH Gamma Sản xuất"
+    nguon_dang_ky: "NHAP_TAY"
+    ghi_chu: null
+    state_target: "CHO_DUYET"
+  - index: 4
+    khoa_hoc_id: "khoa_hoc_variants[3]"
+    ho_ten: "Phạm Văn Delta"
+    email: "delta@test.htpldn.vn"
+    so_dien_thoai: "0225000004"
+    don_vi: "Doanh nghiệp Tư nhân Delta"
+    nguon_dang_ky: "NHAP_TAY"
+    ghi_chu: "Học viên quan tâm HĐ thương mại quốc tế"
+    state_target: "CHO_DUYET"
+  - index: 5
+    khoa_hoc_id: "khoa_hoc_variants[5]"
+    ho_ten: "Hoàng Thị Epsilon"
+    email: "epsilon@test.htpldn.vn"
+    so_dien_thoai: "0236000005"
+    don_vi: "Công ty Cổ phần Epsilon IT"
+    nguon_dang_ky: "NHAP_TAY"
+    ghi_chu: null
+    state_target: "CHO_DUYET"
+  - index: 6
+    khoa_hoc_id: "khoa_hoc_variants[6]"
+    ho_ten: "Vũ Văn Zeta"
+    email: "zeta@test.htpldn.vn"
+    so_dien_thoai: "0236000006"
+    don_vi: "Công ty TNHH Zeta Giáo dục"
+    nguon_dang_ky: "NHAP_TAY"
+    ghi_chu: "Đăng ký học Luật đất đai 2024"
+    state_target: "CHO_DUYET"
+
+# M6.1b — Kết quả đào tạo (KET_QUA_DAO_TAO) — KHÔNG SEED ở pure seed phase
+# Prereq: khoa_hoc phải ở state ĐÃ KẾT THÚC + CB NV nhập điểm → T3 workflow phase.
+# Populate ở test function sau khi test M6.1 workflow. Khi đó:
+#   Entity field chuẩn SRS 3.4.3.23: khoa_hoc_id, hoc_vien_id, diem_kiem_tra (0-10),
+#   xep_loai ('DAT'|'KHONG_DAT'|'GIOI'|'KHA'|'TRUNG_BINH'), trang_thai.
+ket_qua_dao_tao_variants: null
+ket_qua_dao_tao_note: |
+  Seed ở phase TEST FUNCTION khi advance khoa_hoc_variants[1..6] qua ĐÃ KẾT THÚC
+  rồi CB NV nhập điểm. Dashboard KPI-09 sẽ empty state ở phase seed.
+
+# M6.2 — Bài giảng (FR-III-07, BAI_GIANG 3.4.3.20, 6 records at DEFAULT state)
+# Tab: Bài giảng trong SCR-III-03
+# Entry state: KICH_HOAT + cong_khai=false (mặc định khi thêm mới, chưa gạt công khai)
+# Toggle cong_khai + VO_HIEU_HOA: T3 workflow phase.
+# SRS enum: loai_tai_lieu (SLIDE/PDF/VIDEO)
+#   - Nếu VIDEO → dùng link_video (URL YouTube), file_path = null
+#   - Nếu SLIDE/PDF → dùng file_path, link_video = null
+bai_giang_variants:
+  - index: 1
+    ten_bai_giang: "Bài giảng 01 - Tổng quan Luật Doanh nghiệp"
+    mo_ta: "Giới thiệu tổng quan về các quy định hiện hành của Luật DN 2020"
+    loai_tai_lieu: "SLIDE"
+    file_path: "slides/baigiang-01.pdf"
+    link_video: null
+    linh_vuc_id: "DOANH_NGHIEP"
+    state_target: "KÍCH HOẠT"
+    cong_khai: false
+  - index: 2
+    ten_bai_giang: "Bài giảng 02 - Luật Lao động cơ bản"
+    mo_ta: "Các quy định BLLĐ 2019 áp dụng DN nhỏ"
+    loai_tai_lieu: "SLIDE"
+    file_path: "slides/baigiang-02.pdf"
+    link_video: null
+    linh_vuc_id: "LAO_DONG"
+    state_target: "KÍCH HOẠT"
+    cong_khai: false
+  - index: 3
+    ten_bai_giang: "Bài giảng 03 - Thuế GTGT thực hành"
+    mo_ta: "Hướng dẫn tính và kê khai thuế GTGT"
+    loai_tai_lieu: "VIDEO"
+    file_path: null
+    link_video: "https://youtube.com/watch?v=TEST_003"
+    linh_vuc_id: "THUE"
+    state_target: "KÍCH HOẠT"
+    cong_khai: false
+  - index: 4
+    ten_bai_giang: "Bài giảng 04 - Hợp đồng thương mại"
+    mo_ta: "Các điều khoản cần lưu ý trong HĐ thương mại"
+    loai_tai_lieu: "SLIDE"
+    file_path: "slides/baigiang-04.pdf"
+    link_video: null
+    linh_vuc_id: "HOP_DONG"
+    state_target: "KÍCH HOẠT"
+    cong_khai: false
+  - index: 5
+    ten_bai_giang: "Bài giảng 05 - Sở hữu trí tuệ"
+    mo_ta: "Đăng ký và bảo vệ SHTT cho DN"
+    loai_tai_lieu: "VIDEO"
+    file_path: null
+    link_video: "https://youtube.com/watch?v=TEST_005"
+    linh_vuc_id: "SHTT"
+    state_target: "KÍCH HOẠT"
+    cong_khai: false
+  - index: 6
+    ten_bai_giang: "Bài giảng 06 - Đất đai cơ bản"
+    mo_ta: "Luật đất đai 2024 cho DN"
+    loai_tai_lieu: "SLIDE"
+    file_path: "slides/baigiang-06.pdf"
+    link_video: null
+    linh_vuc_id: "DAT_DAI"
+    state_target: "KÍCH HOẠT"
+    cong_khai: false
+
+# M6.3 — Ngân hàng câu hỏi (NGAN_HANG_CAU_HOI 3.4.3.21, CRUD, 7 records)
+# Enum SRS: loai_cau_hoi (TRAC_NGHIEM/TU_LUAN)  |  muc_do (DE/TB/KHO)
+# Note: [6]+[7] cùng DAT_DAI để cung cấp đủ câu cho de_kiem_tra[3] "Luật đất đai 2024".
+ngan_hang_ch_variants:
+  - index: 1
+    cau_hoi: "Theo BLLĐ 2019, lao động phổ thông có hợp đồng thử việc tối đa bao lâu?"
+    loai_cau_hoi: "TRAC_NGHIEM"
+    muc_do: "DE"
+    linh_vuc_id: "LAO_DONG"
+    lua_chon: ["6 ngày", "30 ngày", "60 ngày", "180 ngày"]
+    dap_an_dung: "30 ngày"
+  - index: 2
+    cau_hoi: "Công ty TNHH 1 thành viên có bắt buộc phải có Ban kiểm soát không?"
+    loai_cau_hoi: "TRAC_NGHIEM"
+    muc_do: "TB"
+    linh_vuc_id: "DOANH_NGHIEP"
+    lua_chon: ["Có, bắt buộc", "Không bắt buộc", "Chỉ khi vốn > 100 tỷ", "Chỉ khi có > 10 lao động"]
+    dap_an_dung: "Không bắt buộc"
+  - index: 3
+    cau_hoi: "Mức thuế TNDN ưu đãi cho DN khởi nghiệp đổi mới sáng tạo là bao nhiêu?"
+    loai_cau_hoi: "TRAC_NGHIEM"
+    muc_do: "KHO"
+    linh_vuc_id: "THUE"
+    lua_chon: ["0% trong 4 năm", "10% trong 15 năm", "17% trong 10 năm", "20% chuẩn"]
+    dap_an_dung: "10% trong 15 năm"
+  - index: 4
+    cau_hoi: "Phân tích các bước đăng ký nhãn hiệu tại Cục SHTT Việt Nam"
+    loai_cau_hoi: "TU_LUAN"
+    muc_do: "KHO"
+    linh_vuc_id: "SHTT"
+  - index: 5
+    cau_hoi: "HĐLĐ có giá trị pháp lý ngay khi ký hay phải đăng ký với cơ quan nhà nước?"
+    loai_cau_hoi: "TRAC_NGHIEM"
+    muc_do: "DE"
+    linh_vuc_id: "HOP_DONG"
+    lua_chon: ["Có giá trị ngay khi ký", "Phải đăng ký BHXH", "Phải đăng ký với Sở LĐTBXH", "Cả 2 bên đồng ý là đủ"]
+    dap_an_dung: "Có giá trị ngay khi ký"
+  - index: 6
+    cau_hoi: "Phân tích các điều kiện để DN được giao đất, thuê đất có thu tiền sử dụng đất theo Luật Đất đai 2024"
+    loai_cau_hoi: "TU_LUAN"
+    muc_do: "TB"
+    linh_vuc_id: "DAT_DAI"
+  - index: 7
+    cau_hoi: "Theo Luật Đất đai 2024, thời hạn giao đất, cho thuê đất đối với DN sử dụng đất vào mục đích sản xuất, kinh doanh (không thuộc trường hợp đặc biệt) tối đa là bao nhiêu năm?"
+    loai_cau_hoi: "TRAC_NGHIEM"
+    muc_do: "DE"
+    linh_vuc_id: "DAT_DAI"
+    lua_chon: ["30 năm", "50 năm", "70 năm", "99 năm"]
+    dap_an_dung: "50 năm"
+
+# M6.3b — Đề kiểm tra (DE_KIEM_TRA, 3 records at ENTRY state)
+# Screen: SCR-III-04 tab "De kiem tra"
+# SRS Section 3.4.3.22: CHECK IN ('DU_THAO','DA_PHAN_PHOI','HOAN_THANH','HUY'), default 'DU_THAO'
+# Prereq: khoa_hoc_id bắt buộc (FK → KHOA_HOC) + ngan_hang_ch_variants đã seed
+# 2 cách tạo đề (FR-III-NEW-01): NGAU_NHIEN (random từ NH câu hỏi) / THU_CONG (chọn từng câu)
+de_kiem_tra_variants:
+  - index: 1
+    ten_de: "Đề kiểm tra - Pháp luật DN căn bản"
+    khoa_hoc_id: "khoa_hoc_variants[1]"
+    cach_tao: "NGAU_NHIEN"
+    so_cau_hoi: 3
+    random_config: { DE: 1, TB: 1, KHO: 1 }
+    cau_hoi_ids: null
+    thoi_gian_lam_bai: 30
+    diem_toi_da: 10
+    diem_dat: 5
+    state_target: "DỰ THẢO"
+  - index: 2
+    ten_de: "Đề kiểm tra - Luật thuế GTGT"
+    khoa_hoc_id: "khoa_hoc_variants[2]"
+    cach_tao: "THU_CONG"
+    cau_hoi_ids: ["ngan_hang_ch_variants[3]", "ngan_hang_ch_variants[5]"]
+    so_cau_hoi: null
+    random_config: null
+    thoi_gian_lam_bai: 20
+    diem_toi_da: 10
+    diem_dat: 5
+    state_target: "DỰ THẢO"
+  - index: 3
+    ten_de: "Đề kiểm tra - Luật đất đai 2024"
+    khoa_hoc_id: "khoa_hoc_variants[6]"
+    cach_tao: "THU_CONG"
+    cau_hoi_ids: ["ngan_hang_ch_variants[6]", "ngan_hang_ch_variants[7]"]
+    so_cau_hoi: null
+    random_config: null
+    thoi_gian_lam_bai: 45
+    diem_toi_da: 10
+    diem_dat: 6
+    state_target: "DỰ THẢO"
+
+# M6.4 — Giảng viên (FR-III-11, GIANG_VIEN 3.4.3.25, 6 records at DEFAULT state)
+# Default state khi thêm mới = DANG_GIANG_DAY (SRS FR-III-11 Y enum DANG_GIANG_DAY/TAM_DUNG).
+# State TAM_DUNG = CB NV manual toggle → phase TEST FUNCTION.
+# Enum SRS: trang_thai (DANG_GIANG_DAY/TAM_DUNG)
+giang_vien_variants:
+  - index: 1
+    ho_ten: "GS.TS Trần Giảng Viên"
+    chuyen_nganh: "Luật dân sự"
+    trinh_do: "Tiến sĩ"                   # Y
+    linh_vuc_ids: ["DOANH_NGHIEP", "HOP_DONG"]    # Y, ≥1 FK → DANH_MUC
+    don_vi: "Trường ĐH Luật Hà Nội"
+    email: "gs.tran@test.htpldn.vn"
+    so_dien_thoai: "0911000001"
+    mo_ta_nang_luc: "GS.TS chuyên ngành Luật dân sự, 20 năm giảng dạy ĐH + tư vấn HĐ"
+    file_dinh_kem: null
+    state_target: "ĐANG HOẠT ĐỘNG"
+  - index: 2
+    ho_ten: "PGS.TS Lê Sư Phạm"
+    chuyen_nganh: "Luật kinh tế"
+    trinh_do: "Tiến sĩ"
+    linh_vuc_ids: ["THUE", "DOANH_NGHIEP"]
+    don_vi: "Học viện Chính sách & Phát triển"
+    email: "pgs.le@test.htpldn.vn"
+    so_dien_thoai: "0911000002"
+    mo_ta_nang_luc: "PGS.TS Luật Kinh tế, giảng dạy và đào tạo DN nhiều năm"
+    file_dinh_kem: null
+    state_target: "ĐANG HOẠT ĐỘNG"
+  - index: 3
+    ho_ten: "ThS. Phạm Trẻ Trung"
+    chuyen_nganh: "Luật lao động"
+    trinh_do: "Thạc sĩ"
+    linh_vuc_ids: ["LAO_DONG"]
+    don_vi: "Đoàn Luật sư Hà Nội"
+    email: "ths.pham@test.htpldn.vn"
+    so_dien_thoai: "0911000003"
+    mo_ta_nang_luc: "ThS. Luật LĐ, 10 năm tư vấn tranh chấp lao động"
+    file_dinh_kem: null
+    state_target: "ĐANG HOẠT ĐỘNG"
+  - index: 4
+    ho_ten: "TS. Hoàng SHTT"
+    chuyen_nganh: "Sở hữu trí tuệ"
+    trinh_do: "Tiến sĩ"
+    linh_vuc_ids: ["SHTT"]
+    don_vi: "Viện Khoa học Pháp lý"
+    email: "ts.hoang@test.htpldn.vn"
+    so_dien_thoai: "0911000004"
+    mo_ta_nang_luc: "TS. SHTT, chuyên gia tư vấn đăng ký nhãn hiệu, sáng chế"
+    file_dinh_kem: null
+    state_target: "ĐANG HOẠT ĐỘNG"
+  - index: 5
+    ho_ten: "ThS. Vũ Thuế"
+    chuyen_nganh: "Luật thuế"
+    trinh_do: "Thạc sĩ"
+    linh_vuc_ids: ["THUE"]
+    don_vi: "Tổng cục Thuế"
+    email: "ths.vu@test.htpldn.vn"
+    so_dien_thoai: "0911000005"
+    mo_ta_nang_luc: "ThS. Luật Thuế, chuyên viên cao cấp Tổng cục Thuế"
+    file_dinh_kem: null
+    state_target: "ĐANG HOẠT ĐỘNG"
+  - index: 6
+    ho_ten: "GS. Đỗ Hoàng"
+    chuyen_nganh: "Luật hành chính"
+    trinh_do: "Tiến sĩ"
+    linh_vuc_ids: ["DAT_DAI", "DOANH_NGHIEP"]
+    don_vi: "ĐH Luật HN"
+    email: "gs.do@test.htpldn.vn"
+    so_dien_thoai: "0911000006"
+    mo_ta_nang_luc: "GS. Luật hành chính, chuyên gia Luật đất đai"
+    file_dinh_kem: null
+    state_target: "ĐANG HOẠT ĐỘNG"
+
+# =============================================================================
+# TIER 3 — DOWNSTREAM (BƯỚC 4 HẬU KỲ & LIÊN KẾT)
+# Gồm: M7 Hợp đồng TV, M8 Chi trả (BLOCKED), M9 Đánh giá HQ, M10 TV nhanh + Kho Q&A
+# Phụ thuộc Tier 2 (VV, Hỏi đáp, TVV/CG)
+# =============================================================================
+
+# M7 — Hợp đồng tư vấn (FR-X.3-01, HOP_DONG_TU_VAN 3.4.3.13, CRUD thuần, 6 records)
+# Screen: SCR-X3-01
+# Trạng thái enum: NHAP / HIEU_LUC / HET_HAN / HUY (field đơn, không phải SM)
+# Pure seed: state NHAP (default khi create) — HIEU_LUC/HET_HAN/HUY là manual toggle ở test function.
+# vu_viec_ids: all [] vì yêu cầu VV HOÀN THÀNH — không có ở pure seed phase.
+# Note: ben_b_type + mocs_tien_do là field custom (không có trong SRS Inputs FR-X.3-01 — cần CĐT confirm)
+hop_dong_tv_variants:
+  - index: 1
+    ten_hop_dong: "HĐ Tư vấn pháp lý DN Zeta - TVV Nguyễn VT"
+    ben_a: "Cục Bổ trợ Tư pháp"              # Y auto đơn vị
+    ben_b: "Nguyễn Văn Tư Vấn (TVV)"          # Y text (SRS)
+    ben_b_type: "TVV"                         # Custom — phân biệt TVV vs TO_CHUC
+    ben_b_link: "tvv_variants[1]"             # Custom alias
+    tvv_id: "tvv_variants[1]"                 # N FK → TU_VAN_VIEN (SRS)
+    gia_tri: 50000000
+    thoi_han_bat_dau: "2026-01-01"
+    thoi_han_ket_thuc: "2026-12-31"
+    noi_dung: "Tư vấn pháp lý định kỳ về HĐ lao động, tranh chấp lao động cho DN Zeta"
+    vu_viec_ids: []
+    mocs_tien_do:                             # Custom — mốc tiến độ thanh toán
+      - { gd: 1, mo_ta: "Ký kết + tạm ứng 30%", so_tien: 15000000 }
+      - { gd: 2, mo_ta: "Hoàn thành tư vấn + thanh toán 70%", so_tien: 35000000 }
+    ghi_chu: null
+    file_dinh_kem: null
+    trang_thai: "NHAP"
+  - index: 2
+    ten_hop_dong: "HĐ Tư vấn thuế DN Gamma - TVV Trần TV"
+    ben_a: "Cục Bổ trợ Tư pháp"
+    ben_b: "Trần Thị Tư Vấn (TVV)"
+    ben_b_type: "TVV"
+    ben_b_link: "tvv_variants[2]"
+    tvv_id: "tvv_variants[2]"
+    gia_tri: 30000000
+    thoi_han_bat_dau: "2026-02-01"
+    thoi_han_ket_thuc: "2026-08-31"
+    noi_dung: "Tư vấn thuế GTGT, TNDN, quyết toán thuế cho DN Gamma"
+    vu_viec_ids: []
+    mocs_tien_do: null
+    ghi_chu: null
+    file_dinh_kem: null
+    trang_thai: "NHAP"
+  - index: 3
+    ten_hop_dong: "HĐ Tư vấn HĐ thương mại - TVV Lê CG"
+    ben_a: "Cục Bổ trợ Tư pháp"
+    ben_b: "Lê Văn Chuyên Gia (TVV)"
+    ben_b_type: "TVV"
+    ben_b_link: "tvv_variants[3]"
+    tvv_id: "tvv_variants[3]"
+    gia_tri: 80000000
+    thoi_han_bat_dau: "2026-03-01"
+    thoi_han_ket_thuc: "2027-02-28"
+    noi_dung: "Tư vấn soạn thảo và đàm phán HĐ thương mại quốc tế cho DN"
+    vu_viec_ids: []
+    mocs_tien_do: null
+    ghi_chu: null
+    file_dinh_kem: null
+    trang_thai: "NHAP"
+  - index: 4
+    ten_hop_dong: "HĐ Tư vấn đa vụ việc - Đoàn LS HN"
+    ben_a: "Cục Bổ trợ Tư pháp"
+    ben_b: "Đoàn Luật sư Hà Nội"
+    ben_b_type: "TO_CHUC"
+    ben_b_link: null
+    tvv_id: null                              # N — HĐ với tổ chức, không có TVV cụ thể
+    gia_tri: 200000000
+    thoi_han_bat_dau: "2026-01-15"
+    thoi_han_ket_thuc: "2026-12-15"
+    noi_dung: "HĐ khung tư vấn đa vụ việc cho DNNVV — Đoàn Luật sư điều phối LS thành viên"
+    vu_viec_ids: []
+    mocs_tien_do: null
+    ghi_chu: "HĐ khung 12 tháng, thanh toán theo từng vụ việc"
+    file_dinh_kem: null
+    trang_thai: "NHAP"
+  - index: 5
+    ten_hop_dong: "HĐ Tư vấn năm 2025"
+    ben_a: "Cục Bổ trợ Tư pháp"
+    ben_b: "Phạm Thị Đào Tạo (TVV)"
+    ben_b_type: "TVV"
+    ben_b_link: "tvv_variants[4]"
+    tvv_id: "tvv_variants[4]"
+    gia_tri: 25000000
+    thoi_han_bat_dau: "2025-01-01"
+    thoi_han_ket_thuc: "2025-12-31"
+    noi_dung: "Tư vấn pháp luật DN năm 2025"
+    vu_viec_ids: []
+    mocs_tien_do: null
+    ghi_chu: null
+    file_dinh_kem: null
+    trang_thai: "NHAP"
+  - index: 6
+    ten_hop_dong: "HĐ Tư vấn ngắn hạn DN Epsilon"
+    ben_a: "Cục Bổ trợ Tư pháp"
+    ben_b: "Hoàng Văn Năm (TVV)"
+    ben_b_type: "TVV"
+    ben_b_link: "tvv_variants[5]"
+    tvv_id: "tvv_variants[5]"
+    gia_tri: 10000000
+    thoi_han_bat_dau: "2026-02-01"
+    thoi_han_ket_thuc: "2026-06-30"
+    noi_dung: "Tư vấn đăng ký nhãn hiệu SHTT cho DN Epsilon trong 5 tháng"
+    vu_viec_ids: []
+    mocs_tien_do: null
+    ghi_chu: null
+    file_dinh_kem: null
+    trang_thai: "NHAP"
+
+# M8 — Hồ sơ Chi trả (BLOCKED — không seed UI được)
+chi_tra_variants: null
+chi_tra_blocked_reason: |
+  Spec cấm CB NV tạo thủ công trên UI — hồ sơ phải đồng bộ từ DVC qua LGSP.
+  Test API chưa có. Bỏ qua phần seed Chi trả cho đến khi BE enable:
+    (a) POST /api/v1/test/chi-tra/seed, HOẶC
+    (b) SQL seed script, HOẶC
+    (c) env flag TEST_CHI_TRA_MANUAL_CREATE=true tạm thời
+  Negative test bắt buộc: verify SCR-V.II-01 KHÔNG có nút [+ Thêm mới] với CB NV.
+
+# M9 — Đánh giá hiệu quả (FR-VI-01, SM-DANHGIA, 3 đợt at ENTRY state)
+# Screen: SCR-VI-01
+# Entry state: LẬP KẾ HOẠCH (CB NV tạo đợt đánh giá, nhập trọng số, chưa phân công)
+# Workflow advance (PHÂN CÔNG → CHỜ DUYỆT PC → THỰC HIỆN → BÁO CÁO → CHỜ PD → HOÀN THÀNH):
+# → phase TEST FUNCTION. Prereq ≥3 VV_HOAN_THANH → có sau khi test function M3 chạy.
+# Enum SRS FR-VI-01: tan_suat (SO_BO_6_THANG/TRON_NAM)  |  doi_tuong (VU_VIEC/DAO_TAO/TONG_HOP)
+# BR-CALC-04: tổng trọng số = 100. Note: trong_so không có trong FR-VI-01 Inputs, có thể thuộc FR-VI-02
+danh_gia_hq_variants:
+  - index: 1
+    ten_dot: "Đợt sơ bộ 6 tháng đầu 2026"
+    muc_tieu: "Đánh giá hiệu quả HTPLDN 6 tháng đầu 2026 theo TT17/2025/TT-BTP. Tổng hợp số VV hoàn thành, chất lượng tư vấn, thời gian xử lý và mức độ hài lòng DN."
+    tan_suat: "SO_BO_6_THANG"
+    tu_ngay: "2026-01-01"
+    den_ngay: "2026-06-30"
+    doi_tuong: "VU_VIEC"
+    ghi_chu: "Đợt sơ bộ, số liệu sẽ gộp vào báo cáo tròn năm"
+    trong_so: { phap_ly: 30, nang_luc: 30, hieu_qua: 20, mang_luoi: 20 }
+    state_target_sm: "LẬP KẾ HOẠCH"
+    state_target_db: "NHAP"
+  - index: 2
+    ten_dot: "Đợt tròn năm 2025"
+    muc_tieu: "Báo cáo tròn năm 2025 về toàn bộ HTPLDN: vụ việc, đào tạo, chi trả. Cơ sở để lập kế hoạch 2026."
+    tan_suat: "TRON_NAM"
+    tu_ngay: "2025-01-01"
+    den_ngay: "2025-12-31"
+    doi_tuong: "TONG_HOP"
+    ghi_chu: "Báo cáo tròn năm chính thức lên Bộ Tư pháp"
+    trong_so: { phap_ly: 25, nang_luc: 25, hieu_qua: 30, mang_luoi: 20 }
+    state_target_sm: "LẬP KẾ HOẠCH"
+    state_target_db: "NHAP"
+  - index: 3
+    ten_dot: "Đợt sơ bộ 6 tháng cuối 2025"
+    muc_tieu: "Đánh giá bổ sung 6 tháng cuối 2025 tập trung vào khóa đào tạo, bổ sung số liệu cho báo cáo tròn năm."
+    tan_suat: "SO_BO_6_THANG"
+    tu_ngay: "2025-07-01"
+    den_ngay: "2025-12-31"
+    doi_tuong: "DAO_TAO"
+    ghi_chu: null
+    trong_so: { phap_ly: 30, nang_luc: 30, hieu_qua: 20, mang_luoi: 20 }
+    state_target_sm: "LẬP KẾ HOẠCH"
+    state_target_db: "NHAP"
+
+# M9b — Kết quả đánh giá chi tiết (KET_QUA_DANH_GIA) — KHÔNG SEED ở pure seed phase
+# Prereq: danh_gia_hq advance đến THỰC HIỆN + có VV HOÀN THÀNH chấm điểm → T3 workflow phase.
+ket_qua_danh_gia_variants: null
+ket_qua_danh_gia_note: |
+  Seed ở phase TEST FUNCTION sau khi advance đợt đánh giá qua THỰC HIỆN +
+  có ≥1 VV HOÀN THÀNH để chấm điểm. Dashboard KPI-08 sẽ empty state ở phase seed.
+
+# M10A — Phiên Tư vấn nhanh (BLOCKED — không seed UI được)
+tv_nhanh_phien_variants: null
+tv_nhanh_blocked_reason: |
+  Phiên TV nhanh do DN chủ động khởi tạo từ khung chat chuyên trang Cổng PLQG.
+  CB NV chỉ tham gia ở bước 4 khi DN không hài lòng gợi ý.
+  BỎ QUA seed UI phần này.
+
+# M10B — Kho câu hỏi Q&A (CRUD với SM, 6 records at ENTRY state)
+# Screen: SCR-X2-01
+# Entry state: CHO_DUYET (CB NV nhập tay, nguon=THU_CONG)
+# Workflow advance (CHO_DUYET → DA_DUYET → toggle hieu_luc): → phase TEST FUNCTION.
+# Nguồn TU_DONG (auto-push từ M4 Hỏi đáp khi DA_DUYET): KHÔNG seed ở pure seed (M4 đang toàn bộ MỚI).
+kho_qa_variants:
+  - index: 1
+    cau_hoi: "Thành lập công ty TNHH 1 thành viên cần bao nhiêu vốn tối thiểu?"
+    cau_tra_loi: "Luật DN 2020 KHÔNG quy định vốn pháp định cho công ty TNHH 1TV (trừ 1 số ngành nghề kinh doanh có điều kiện)."
+    linh_vuc_id: "DOANH_NGHIEP"
+    tu_khoa: "thành lập, TNHH, vốn pháp định"
+    nguon: "THU_CONG"
+    state_target: "CHO_DUYET"
+  - index: 2
+    cau_hoi: "Mức phạt vi phạm hợp đồng thương mại tối đa là bao nhiêu?"
+    cau_tra_loi: "Theo Điều 301 Luật Thương mại 2005, mức phạt vi phạm hợp đồng do các bên thỏa thuận nhưng không được vượt quá 8% giá trị phần nghĩa vụ hợp đồng bị vi phạm. Doanh nghiệp cần phân biệt rõ với hợp đồng dân sự thông thường (không giới hạn mức phạt) để soạn thảo điều khoản cho hợp lệ."
+    linh_vuc_id: "HOP_DONG"
+    tu_khoa: "phạt vi phạm, hợp đồng thương mại, Điều 301"
+    nguon: "THU_CONG"
+    state_target: "CHO_DUYET"
+  - index: 3
+    cau_hoi: "Thủ tục đóng mã số thuế tạm ngưng"
+    cau_tra_loi: "Mẫu 23/ĐK-TCT nộp tại cơ quan thuế quản lý, kèm quyết định tạm ngưng..."
+    linh_vuc_id: "THUE"
+    tu_khoa: "tạm ngưng, MST, thuế"
+    nguon: "THU_CONG"
+    state_target: "CHO_DUYET"
+  - index: 4
+    cau_hoi: "Mức lương tối thiểu vùng 2026"
+    cau_tra_loi: "Theo NĐ dự kiến 2026: Vùng I: 4.960.000đ, Vùng II: 4.410.000đ, Vùng III: 3.860.000đ, Vùng IV: 3.450.000đ"
+    linh_vuc_id: "LAO_DONG"
+    tu_khoa: "lương tối thiểu, vùng"
+    nguon: "THU_CONG"
+    state_target: "CHO_DUYET"
+  - index: 5
+    cau_hoi: "Thủ tục xin giấy phép xây dựng cho DN"
+    cau_tra_loi: "Hồ sơ nộp tại Sở Xây dựng gồm: đơn đề nghị, bản vẽ thiết kế, giấy tờ đất, báo cáo kinh tế kỹ thuật..."
+    linh_vuc_id: "DAT_DAI"
+    tu_khoa: "giấy phép xây dựng, DN"
+    nguon: "THU_CONG"
+    state_target: "CHO_DUYET"
+  - index: 6
+    cau_hoi: "Đăng ký nhãn hiệu có thời hạn bao lâu?"
+    cau_tra_loi: "Nhãn hiệu đăng ký tại Cục SHTT có hiệu lực 10 năm kể từ ngày cấp, có thể gia hạn nhiều lần, mỗi lần 10 năm."
+    linh_vuc_id: "SHTT"
+    tu_khoa: "nhãn hiệu, đăng ký, thời hạn"
+    nguon: "THU_CONG"
+    state_target: "CHO_DUYET"
+
+# (M5 Tư vấn chuyên sâu đã move lên Tier 2 — xem block tv_cs_variants sau hoi_dap_variants)
+
+# =============================================================================
+# M11 — CT HTPLDN (sync 2026-04-24 v1.6: tách 2 giai đoạn theo flow-module.md)
+#   - M11.1 Kế hoạch (SM-KH-CTHTPL) — BƯỚC 2 Tier 1 (chỉ cần FR-10, độc lập).
+#     → flow-module §4. Seed được ở pure-seed phase (P2 T2.C1).
+#   - M11.2 Đợt Báo cáo (SM-DOT-BC) — BƯỚC 5 Tier 4 (cần VV/Chi trả/Đào tạo).
+#     → flow-module §13. KHÔNG seed ở pure-seed. Seed ở T3.8 workflow phase sau
+#     khi M11.1 advance → ĐANG THỰC HIỆN và Tier 3 có data trong kỳ.
+# =============================================================================
+
+# M11.1 — Kế hoạch CT HTPLDN (flow-module §4 BƯỚC 2, 4 records at ENTRY state)
+# Screen: SCR-XI-01 Tab Thông tin
+ct_htpldn_variants:
+  # Entry state: DỰ THẢO (CB NV tạo kế hoạch mới)
+  # Workflow advance (CHỜ PHÊ DUYỆT → ĐÃ DUYỆT → ĐÃ CÔNG BỐ → ĐANG THỰC HIỆN): T3.8 workflow phase.
+  ke_hoach_variants:
+    - index: 1
+      ten_chuong_trinh: "CT HTPLDN năm 2026"
+      muc_tieu: "Hỗ trợ 500 DN SME về pháp lý + đào tạo 2000 lượt CB DN"
+      thoi_gian_bat_dau: "2026-01-01"
+      thoi_gian_ket_thuc: "2026-12-31"
+      ngan_sach: 5000000000
+      doi_tuong: "Doanh nghiệp nhỏ và vừa trên toàn quốc, ưu tiên DN khởi nghiệp và DN do phụ nữ làm chủ"
+      ghi_chu: "Chương trình trọng tâm 2026"
+      don_vi_id: "TW-CUC"
+      don_vi_chu_tri: "TW-CUC"               # Alias backward-compat
+      state_target: "DỰ THẢO"
+    - index: 2
+      ten_chuong_trinh: "CT HTPLDN năm 2025 (hậu kiểm)"
+      muc_tieu: "Tổng kết năm 2025"
+      thoi_gian_bat_dau: "2025-01-01"
+      thoi_gian_ket_thuc: "2025-12-31"
+      ngan_sach: 4200000000
+      doi_tuong: "DNNVV đã được hỗ trợ trong năm 2025 để tổng kết đánh giá"
+      ghi_chu: "Báo cáo tổng kết cho Bộ Tư pháp"
+      don_vi_id: "TW-CUC"
+      don_vi_chu_tri: "TW-CUC"
+      state_target: "DỰ THẢO"
+    - index: 3
+      ten_chuong_trinh: "CT HTPLDN dự thảo 2027"
+      muc_tieu: "Tiếp nối CT 2026"
+      thoi_gian_bat_dau: "2027-01-01"
+      thoi_gian_ket_thuc: "2027-12-31"
+      ngan_sach: 6000000000
+      doi_tuong: "DNNVV mở rộng: bổ sung DN ngành công nghệ cao, DN xuất khẩu"
+      ghi_chu: "Dự thảo đang xây dựng"
+      don_vi_id: "TW-CUC"
+      don_vi_chu_tri: "TW-CUC"
+      state_target: "DỰ THẢO"
+    - index: 4
+      ten_chuong_trinh: "CT HTPLDN chuyên đề SHTT 2026"
+      muc_tieu: "Hỗ trợ DN đăng ký sở hữu trí tuệ quốc tế"
+      thoi_gian_bat_dau: "2026-06-01"
+      thoi_gian_ket_thuc: "2026-11-30"
+      ngan_sach: 2500000000
+      doi_tuong: "DN công nghệ, startup có sản phẩm cần bảo hộ SHTT tại EU/Mỹ"
+      ghi_chu: "Chương trình chuyên đề 6 tháng"
+      don_vi_id: "TW-CUC"
+      don_vi_chu_tri: "TW-CUC"
+      state_target: "DỰ THẢO"
+      scenario_reserve: "Tạm dừng / Hủy công bố (test function advance qua ĐANG THỰC HIỆN rồi trigger branch)"
+
+  # M11.2 — Đợt Báo cáo (flow-module §13 BƯỚC 5 Tier 4) — KHÔNG seed ở pure-seed phase
+  # Prereq: CT phải state = ĐANG THỰC HIỆN (từ M11.1 advance qua SM-KH-CTHTPL).
+  # Seed ở T3.8 workflow phase sau khi Tier 3 (VV/Chi trả/Đào tạo) có data trong kỳ.
+  dot_bao_cao_variants: null
+  dot_bao_cao_note: |
+    Seed ở T3.8 workflow phase (2026-04-24 v1.6 sync, trước đây ghi "T3 workflow phase").
+    Prereq: advance ke_hoach_variants[1] qua CHỜ PHÊ DUYỆT → ĐÃ DUYỆT → ĐÃ CÔNG BỐ → ĐANG THỰC HIỆN
+    (Phase A SM-KH-CTHTPL trong T3.8) + Tier 3 có ≥1 VV/Chi trả/KHOAHOC trong kỳ.
+
+# =============================================================================
+# TIER 1 — MASTER TÀI LIỆU (BƯỚC 2 MASTER DATA — sync 2026-04-24 flow-module §3)
+# Gồm: M14-parent Thư mục biểu mẫu + M14 Thư viện biểu mẫu
+# Độc lập, không phụ thuộc transaction. Có thể seed song song với M1 DN / M2 TVV.
+# =============================================================================
+
+# M14-parent — Thư mục biểu mẫu (FR-VII-01, THU_MUC_BIEU_MAU, 4 records at ENTRY state)
+# Screen: SCR-VII-02
+# PREREQ cho bieu_mau_variants: BE bắt buộc biểu mẫu thuộc thư mục (FK thu_muc_id Y)
+# Enum SRS: trang_thai (NHAP/CONG_KHAI default NHAP)
+thu_muc_bieu_mau_variants:
+  - index: 1
+    ten_thu_muc: "HĐ Lao động"
+    linh_vuc_id: "LAO_DONG"
+    mo_ta: "Kho mẫu HĐ lao động theo BLLĐ 2019"
+    thu_tu_hien_thi: 1
+    state_target: "NHÁP"
+  - index: 2
+    ten_thu_muc: "HĐ Dân sự - Thương mại"
+    linh_vuc_id: "HOP_DONG"
+    mo_ta: "Kho mẫu HĐ dịch vụ, NDA, HĐ thương mại"
+    thu_tu_hien_thi: 2
+    state_target: "NHÁP"
+  - index: 3
+    ten_thu_muc: "Biểu mẫu Doanh nghiệp"
+    linh_vuc_id: "DOANH_NGHIEP"
+    mo_ta: "Biên bản họp, điều lệ, đơn thay đổi ĐKKD"
+    thu_tu_hien_thi: 3
+    state_target: "NHÁP"
+  - index: 4
+    ten_thu_muc: "Biểu mẫu Thuế"
+    linh_vuc_id: "THUE"
+    mo_ta: "Tờ khai thuế GTGT, TNDN, môn bài"
+    thu_tu_hien_thi: 4
+    state_target: "NHÁP"
+
+# M14 — Thư viện biểu mẫu (FR-VII-04, BIEU_MAU, 6 records at ENTRY state) — BƯỚC 2 Tier 1 master tài liệu
+# Screen: SCR-VII-02
+# Entry state: NHÁP (CB NV upload file mới)
+# Workflow advance (CÔNG KHAI → ẨN): T3 workflow phase (không có SM phức tạp).
+# SRS FR-VII-04 Y: thu_muc_id (FK → THU_MUC_BIEU_MAU), ten_bieu_mau, file (binary)
+# Y auto: file_dinh_dang (doc/docx/xls/xlsx), file_kich_thuoc (≤20MB)
+bieu_mau_variants:
+  - index: 1
+    thu_muc_id: "thu_muc_bieu_mau_variants[1]"
+    ten_bieu_mau: "Mẫu Hợp đồng lao động chuẩn"
+    file: "templates/hdld-mau.docx"         # Y binary
+    file_dinh_dang: "docx"                  # Y auto từ extension
+    file_kich_thuoc: 45000                  # Y auto bytes (45KB, <20MB)
+    linh_vuc_id: "LAO_DONG"
+    loai_hinh: "HĐ lao động"
+    mo_ta: "Mẫu HĐ lao động chuẩn BLLĐ 2019 áp dụng DN SME"
+    thu_tu_hien_thi: 1
+    state_target: "NHÁP"
+  - index: 2
+    thu_muc_id: "thu_muc_bieu_mau_variants[2]"
+    ten_bieu_mau: "Mẫu Hợp đồng dịch vụ"
+    file: "templates/hddv-mau.docx"
+    file_dinh_dang: "docx"
+    file_kich_thuoc: 38000
+    linh_vuc_id: "HOP_DONG"
+    loai_hinh: "HĐ dịch vụ"
+    mo_ta: "Mẫu HĐ dịch vụ tổng quát, áp dụng nhiều ngành"
+    thu_tu_hien_thi: 1
+    state_target: "NHÁP"
+  - index: 3
+    thu_muc_id: "thu_muc_bieu_mau_variants[3]"
+    ten_bieu_mau: "Mẫu Biên bản họp HĐTV"
+    file: "templates/bb-hdtv.docx"
+    file_dinh_dang: "docx"
+    file_kich_thuoc: 25000
+    linh_vuc_id: "DOANH_NGHIEP"
+    loai_hinh: "Biên bản họp"
+    mo_ta: "Mẫu biên bản họp Hội đồng thành viên công ty TNHH"
+    thu_tu_hien_thi: 1
+    state_target: "NHÁP"
+  - index: 4
+    thu_muc_id: "thu_muc_bieu_mau_variants[2]"
+    ten_bieu_mau: "Mẫu Hợp đồng thuê đất Khu công nghiệp"
+    file: "templates/hd-thuedat-kcn.docx"
+    file_dinh_dang: "docx"
+    file_kich_thuoc: 18000
+    linh_vuc_id: "DAT_DAI"
+    loai_hinh: "HĐ thuê đất"
+    mo_ta: "Mẫu HĐ thuê đất KCN trả tiền thuê đất hàng năm theo Luật Đất đai 2024"
+    thu_tu_hien_thi: 3
+    state_target: "NHÁP"
+  - index: 5
+    thu_muc_id: "thu_muc_bieu_mau_variants[4]"
+    ten_bieu_mau: "Mẫu Tờ khai thuế GTGT"
+    file: "templates/tokhai-gtgt.xlsx"
+    file_dinh_dang: "xlsx"
+    file_kich_thuoc: 65000
+    linh_vuc_id: "THUE"
+    loai_hinh: "Tờ khai thuế"
+    mo_ta: "Mẫu tờ khai thuế GTGT tháng/quý theo NĐ126/2020"
+    thu_tu_hien_thi: 1
+    state_target: "NHÁP"
+  - index: 6
+    thu_muc_id: "thu_muc_bieu_mau_variants[2]"
+    ten_bieu_mau: "Mẫu Hợp đồng NDA chuẩn"
+    file: "templates/nda-chuan.docx"
+    file_dinh_dang: "docx"
+    file_kich_thuoc: 22000
+    linh_vuc_id: "SHTT"
+    loai_hinh: "HĐ bảo mật"
+    mo_ta: "Mẫu Non-Disclosure Agreement áp dụng DN công nghệ + startup"
+    thu_tu_hien_thi: 2
+    state_target: "NHÁP"
+
+# =============================================================================
+# BƯỚC 5 — BÁO CÁO THỐNG KÊ (FR-IX-01..23)
+# =============================================================================
+
+# M12 — Báo cáo Thống kê (23 FR, 3 variants đại diện)
+# Screen: module Báo cáo — chọn loại BC + filter + chạy
+# State machine đơn giản: DANG_TAO → HOAN_THANH | LOI
+# Prereq: data upstream đã seed (fixture chạy xong các variants khác)
+bao_cao_variants:
+  - index: 1
+    fr_code: "FR-IX-01"
+    loai: "BC Số lượng hỏi đáp/vướng mắc"
+    uc_ref: "UC120"
+    nguon_data: "hoi_dap_variants"
+    filter:
+      tu_ngay: "2026-01-01"
+      den_ngay: "2026-12-31"
+      don_vi_id: "TW-CUC"
+    state_target: "HOAN_THANH"
+    expected_record_count: 6      # = count(hoi_dap_variants), tất cả 6 đều MỚI trong kỳ
+    ghi_chu: "Happy path — có data, verify count = 6 khớp fixture hỏi đáp"
+  - index: 2
+    fr_code: "FR-IX-04"
+    loai: "BC Vụ việc đã hoàn thành"
+    uc_ref: "UC123"
+    nguon_data: "vu_viec_variants (filter state = HOAN_THANH)"
+    filter:
+      tu_ngay: "2026-01-01"
+      den_ngay: "2026-12-31"
+      don_vi_id: "TW-CUC"
+    state_target: "HOAN_THANH"
+    expected_record_count: 0      # Pure seed: 0 VV HOÀN THÀNH (all ĐÃ TIẾP NHẬN)
+    ghi_chu: "Empty edge case ở phase seed — verify BC generate được với 0 record không fail. Sau test function M3, count sẽ tăng."
+  - index: 3
+    fr_code: "FR-IX-15"
+    loai: "BC Chi phí chi trả hỗ trợ"
+    uc_ref: "UC134"
+    nguon_data: "ho_so_chi_tra (BLOCKED)"
+    filter:
+      tu_ngay: "2026-01-01"
+      den_ngay: "2026-12-31"
+      don_vi_id: "TW-CUC"
+    state_target: "HOAN_THANH"
+    expected_record_count: 0      # M8 BLOCKED → chi trả rỗng
+    ghi_chu: "Empty edge case — verify BC vẫn generate được với 0 record (không fail)"
+
+# =============================================================================
+# BƯỚC 5 — M13 DASHBOARD + M16 API KẾT NỐI (no-seed — verify aggregate post-seed)
+# Sync 2026-04-24 v1.6: bổ sung placeholder cho đủ BƯỚC 5 theo flow-module §15+§16.
+# =============================================================================
+# 2 module này KHÔNG có entity owned → không có *_variants.
+# Test approach ở T4.7 (Dashboard functional) + T4.16 (API functional) sau khi seed xong.
+
+m13_dashboard_config:
+  note: "Dashboard read-only aggregate. Expected KPI values — xem dashboard_expected_kpi_post_seed bên dưới."
+  screen: "SCR-I-01"
+  srs_ref: "FR-01 Dashboard §3 line 48 (Entity nguồn)"
+  aggregate_entities:
+    # Per SRS FR-01 line 48 (7 entity nguồn chính)
+    - "HOI_DAP"
+    - "VU_VIEC"
+    - "KHOA_HOC"
+    - "TU_VAN_VIEN"
+    - "KET_QUA_DANH_GIA"
+    - "KET_QUA_DAO_TAO"
+    - "CAU_HINH_SLA"
+  aggregate_entities_kpi_bonus:
+    # Per SRS FR-01 line 462 (referenced cho KPI bổ sung)
+    - "HO_SO_CHI_TRA"
+  test_tasks: ["T4.7 Dashboard functional 34 TC"]
+
+m16_api_config:
+  note: |
+    FR-XII (SRS srs-fr-16-api.md): 18 endpoint outbound GET — 9 module × 2 (chia sẻ + tìm kiếm).
+    Inbound: KHÔNG định nghĩa path riêng ở FR-16 — luồng inbound nằm trong FR-V.I-02 (UC52
+    hồ sơ YC HTPL qua LGSP), FR-V.I-05 (UC55 REST API trực tiếp), FR-V.II-01 (UC68 chi trả
+    qua DVC/LGSP), FR-X.1-05 (UC151 hồ sơ PLDN inbound). Protocol là LGSP/NDXP, không phải
+    REST endpoint path cố định trong SRS.
+  srs_ref: "srs-fr-16-api.md table line 34-43 + FR-XII-01..FR-XII-18 Endpoint declarations"
+  endpoints_outbound:
+    # 18 endpoints per SRS FR-16 — đúng paths verified từ file SRS
+    - { fr: "FR-XII-01", uc: "UC171", path: "GET /api/v1/hoi-dap",              source_module: "FR-02" }
+    - { fr: "FR-XII-02", uc: "UC172", path: "GET /api/v1/hoi-dap/search",       source_module: "FR-02" }
+    - { fr: "FR-XII-03", uc: "UC173", path: "GET /api/v1/dao-tao",              source_module: "FR-03" }
+    - { fr: "FR-XII-04", uc: "UC174", path: "GET /api/v1/dao-tao/search",       source_module: "FR-03" }
+    - { fr: "FR-XII-05", uc: "UC175", path: "GET /api/v1/tu-van-vien",          source_module: "FR-04" }
+    - { fr: "FR-XII-06", uc: "UC176", path: "GET /api/v1/tu-van-vien/search",   source_module: "FR-04" }
+    - { fr: "FR-XII-07", uc: "UC177", path: "GET /api/v1/vu-viec",              source_module: "FR-05" }
+    - { fr: "FR-XII-08", uc: "UC178", path: "GET /api/v1/vu-viec/search",       source_module: "FR-05" }
+    - { fr: "FR-XII-09", uc: "UC179", path: "GET /api/v1/danh-gia",             source_module: "FR-08" }
+    - { fr: "FR-XII-10", uc: "UC180", path: "GET /api/v1/danh-gia/search",      source_module: "FR-08" }
+    - { fr: "FR-XII-11", uc: "UC181", path: "GET /api/v1/bieu-mau",             source_module: "FR-09" }
+    - { fr: "FR-XII-12", uc: "UC182", path: "GET /api/v1/bieu-mau/search",      source_module: "FR-09" }
+    - { fr: "FR-XII-13", uc: "UC183", path: "GET /api/v1/tu-van-chuyen-sau",    source_module: "FR-12" }
+    - { fr: "FR-XII-14", uc: "UC184", path: "GET /api/v1/tu-van-chuyen-sau/search", source_module: "FR-12" }
+    - { fr: "FR-XII-15", uc: "UC185", path: "GET /api/v1/chuong-trinh-htpl",    source_module: "FR-15" }
+    - { fr: "FR-XII-16", uc: "UC186", path: "GET /api/v1/chuong-trinh-htpl/search", source_module: "FR-15" }
+    - { fr: "FR-XII-17", uc: "UC189", path: "GET /api/v1/ho-so-pl-dn",          source_module: "FR-X.1 (HSPL)" }
+    - { fr: "FR-XII-18", uc: "UC190", path: "GET /api/v1/ho-so-pl-dn/search",   source_module: "FR-X.1 (HSPL)" }
+  endpoints_inbound:
+    note: "Inbound KHÔNG ở FR-16. Xem các FR sau để biết protocol + schema payload."
+    sources:
+      - { fr: "FR-V.I-02",  uc: "UC52",  target_entity: "VU_VIEC",         protocol: "LGSP/NDXP" }
+      - { fr: "FR-V.I-05",  uc: "UC55",  target_entity: "VU_VIEC",         protocol: "REST API trực tiếp (không LGSP)" }
+      - { fr: "FR-V.II-01", uc: "UC68",  target_entity: "HO_SO_CHI_TRA",   protocol: "LGSP (DVC → PM)" }
+      - { fr: "FR-X.1-05",  uc: "UC151", target_entity: "HO_SO_PHAP_LY_DN", protocol: "API inbound (CONG_PLQG)" }
+  test_tasks: ["T4.16 Functional API 42 TC"]
+  prereq: "Seed xong các module upstream ở state tương ứng — xem từng FR-XII-xx SRS để biết state_filter chính xác (thay vì đoán)."
+
+# =============================================================================
+# DASHBOARD EXPECTED KPI — 2 SECTIONS (POST-SEED + POST-TEST-FUNCTION)
+# =============================================================================
+# Dashboard KHÔNG seed entity — chỉ đọc aggregate từ data đã seed.
+#
+# 2 snapshot giá trị kỳ vọng:
+#   (A) POST-SEED — sau khi seed pure xong. Hầu hết KPI = count records at entry state.
+#   (B) POST-TEST-FUNCTION — sau khi T3 workflow phase advance state. Giá trị varied.
+#
+# Nếu KPI khác expected (A) ngay sau seed = BUG aggregate / scope filter / state filter.
+#
+# LƯU Ý: fixture assume role cấp TW (cb_nv_tw_01) → dashboard scope toàn quốc.
+# Với BN/ĐP scope hẹp hơn → value ≤ các số dưới.
+
+dashboard_expected_kpi_post_seed:
+  scope_assumption: "Role TW (cb_nv_tw_01), filter kỳ 2026-01-01 → 2026-12-31, NGAY SAU khi seed pure xong"
+  cascade_block_adjust: |
+    Nếu có cascade-block trong P2 (task T2.A* BLOCKED → 0 record entity đó),
+    expected KPI phải ADJUST XUỐNG 0 cho entity bị block. Đừng log bug khi KPI = 0
+    vì upstream BE bug — mark "Cascade-affected" trong checkpoint-P2.
+    Tracker actual: xem todo.md § Cascade-block registry.
+    Ví dụ round 4 tại 2026-04-24:
+      - T2.A1 HOI_DAP BLOCKED → KPI-01 expected = 0 (không phải 6)
+      - T2.A3 TV_CHUYEN_SAU BLOCKED → KPI ref TVCS = 0
+      - T2.B4 HO_SO_CHI_TRA BE-sync empty → KPI-Chi-trả = 0
+      - T2.B5 TV_NHANH BE-sync empty → KPI TV Nhanh = 0
+  kpis:
+    - kpi: "KPI-01"
+      fr: "FR-I-01"
+      nhan: "Tổng hỏi đáp"
+      expected: 6
+      derivation: "count(hoi_dap_variants) = 6 (tất cả state MỚI)"
+    - kpi: "KPI-02"
+      fr: "FR-I-02"
+      nhan: "VV đã tiếp nhận"
+      expected: 7
+      derivation: "count(vu_viec_variants) = 7 (tất cả state ĐÃ TIẾP NHẬN — entry state; variant[7] reserve scenario Admin mở lại)"
+    - kpi: "KPI-03"
+      fr: "FR-I-03"
+      nhan: "VV đang hỗ trợ"
+      expected: 7
+      derivation: |
+        SRS FR-I-03 strict (NotebookLM verify 2026-04-23): count WHERE state IN
+        (DA_TIEP_NHAN, DANG_XU_LY, DA_PHAN_CONG). Fixture: all 7 VV ở DA_TIEP_NHAN → 7.
+      srs_ambiguity_flag: |
+        SM-VUVIEC 12 state, KPI-03 bỏ qua DANG_KIEM_TRA, CHO_PHE_DUYET.
+        Ở pure seed không ảnh hưởng (toàn bộ DA_TIEP_NHAN). Ở post-test-function thì quan trọng.
+    - kpi: "KPI-04"
+      fr: "FR-I-04"
+      nhan: "VV hoàn thành"
+      expected: 0
+      derivation: "Pure seed: 0 VV HOÀN THÀNH. Sau test function M3 → số sẽ tăng."
+    - kpi: "KPI-05"
+      fr: "FR-I-05"
+      nhan: "Khóa ĐT đang diễn ra"
+      expected: 0
+      derivation: "Pure seed: 0 khóa học DANG_DIEN_RA (all DỰ THẢO)."
+    - kpi: "KPI-06"
+      fr: "FR-I-06"
+      nhan: "Khóa ĐT đã diễn ra"
+      expected: 0
+      derivation: "Pure seed: 0 khóa học KET_THUC/HOAN_THANH (all DỰ THẢO)."
+      srs_ambiguity_flag: |
+        SRS typo: FR-I-06 ghi 'KET_THUC' nhưng entity KHOA_HOC enum chỉ có DA_KET_THUC, HOAN_THANH.
+        Ở pure seed không trigger ambiguity (value = 0 both ways). Cần CĐT clarify ở post-test.
+    - kpi: "KPI-07"
+      fr: "FR-I-07"
+      nhan: "Tổng CG/TVV"
+      expected: 0
+      derivation: "Pure seed: 0 TVV DANG_HOAT_DONG (all MỚI ĐĂNG KÝ). Sau test function M2 → số sẽ tăng."
+    - kpi: "KPI-08"
+      fr: "FR-I-08"
+      nhan: "Biểu đồ đánh giá HQ"
+      expected: "empty_state"
+      derivation: |
+        Pure seed: ket_qua_danh_gia_variants = null (chưa chấm điểm VV nào).
+        → Chart render empty state 'Chưa có dữ liệu đánh giá'.
+        Formula khi có data: AVG(diem_tong) + BR-SLA-05.
+    - kpi: "KPI-09"
+      fr: "FR-I-09"
+      nhan: "Biểu đồ chất lượng đào tạo"
+      expected: "empty_state"
+      derivation: |
+        Pure seed: ket_qua_dao_tao_variants = null (chưa nhập điểm khóa nào).
+        → Chart render empty state.
+        Formula khi có data: COUNT(xep_loai='DAT')/COUNT(*) × 100 + AVG(diem_kiem_tra).
+
+# Post-test-function values — ước tính sau khi phase test function chạy xong
+# Giá trị CỤ THỂ phụ thuộc test plan advance bao nhiêu records đến state gì.
+# Placeholder — cập nhật khi test plan chi tiết được định nghĩa.
+dashboard_expected_kpi_post_test_function:
+  status: "PLACEHOLDER"
+  note: |
+    Phase test function sẽ advance một số SM records qua state cao hơn (vd:
+    test M3 VV → advance 1-2 VV đến HOÀN THÀNH; test M2 TVV → advance 2-4 TVV
+    đến ĐANG HOẠT ĐỘNG). Khi đó Dashboard KPI-04, KPI-05, KPI-06, KPI-07,
+    KPI-08, KPI-09 sẽ có giá trị > 0.
+    Giá trị cụ thể phụ thuộc test plan → cập nhật section này khi test plan finalize.
+
+# =============================================================================
+# CROSS-LINK VERIFICATION — LINKAGE ASSERTION POST-SEED
+# =============================================================================
+# Sau khi seed xong, verify các link cross-module hiện đúng trên UI.
+# Mỗi assertion ghi: entity A → expect render ở màn hình B.
+
+linkage_assertions:
+  # --- DN detail tabs (all VV ở ĐÃ TIẾP NHẬN) ---
+  - from: "dn_variants[1]"
+    at_screen: "SCR-V.III-02 tab #3 Lịch sử hỗ trợ"
+    expect:
+      - "Hiện 2 VV = vu_viec_variants[1] + vu_viec_variants[7] (cả 2 state ĐÃ TIẾP NHẬN)"
+      - "KPI Tổng VV: 2, Hoàn thành: 0, Tổng chi phí: 0 VND"
+  - from: "dn_variants[i] (i=2..6)"
+    at_screen: "SCR-V.III-02 tab #3 Lịch sử hỗ trợ"
+    expect:
+      - "Hiện 1 VV = vu_viec_variants[i] (state ĐÃ TIẾP NHẬN)"
+      - "KPI Tổng VV: 1, Hoàn thành: 0, Tổng chi phí: 0 VND"
+  - from: "dn_variants[1..6]"
+    at_screen: "SCR-V.III-02 tab #4 Hồ sơ Chi trả"
+    expect:
+      - "EMPTY — không có chi trả (M8 BLOCKED)"
+  # --- TVV tab lịch sử (TVV toàn bộ ở MỚI ĐĂNG KÝ chưa được gán) ---
+  - from: "tvv_variants[1..6]"
+    at_screen: "SCR-IV-02 tab Lịch sử hỗ trợ"
+    expect:
+      - "EMPTY — TVV toàn bộ MỚI ĐĂNG KÝ, chưa được phân công VV/Hỏi đáp/HĐ/TV CS"
+  # --- HĐ Tư vấn (vu_viec_lien_ket = [] vì no VV HOÀN THÀNH) ---
+  - from: "hop_dong_tv_variants[1..6]"
+    at_screen: "SCR-X3-01 detail HĐ → accordion Vụ việc liên kết"
+    expect:
+      - "Danh sách rỗng — không có VV HOÀN THÀNH để liên kết ở phase seed"
+  # --- Kho Q&A ---
+  - from: "hoi_dap_variants[1..6]"
+    at_screen: "SCR-X2-01 Kho câu hỏi (filter nguon=TU_DONG)"
+    expect:
+      - "EMPTY auto-push — Hỏi đáp toàn bộ đang state MỚI chưa duyệt"
+  - from: "kho_qa_variants[1..6]"
+    at_screen: "SCR-X2-01 Kho câu hỏi tab 'Chờ duyệt'"
+    expect:
+      - "Hiện 6 records nguon=THU_CONG, state=CHO_DUYET"
+  # --- Đánh giá HQ ---
+  - from: "danh_gia_hq_variants[1..3]"
+    at_screen: "SCR-VI-01 list đợt đánh giá"
+    expect:
+      - "Hiện 3 đợt all state LẬP KẾ HOẠCH (SM) / NHAP (DB)"
+      - "Chưa có đợt nào advance đến PHÂN CÔNG → danh sách chấm điểm empty"
+  # --- CT HTPLDN ---
+  - from: "ct_htpldn_variants.ke_hoach_variants[1..4]"
+    at_screen: "SCR-XI-01 list kế hoạch + tab Thông tin"
+    expect:
+      - "Hiện 4 CT all state DỰ THẢO"
+      - "Tab Đợt báo cáo: DISABLED hoặc báo 'Cần công bố + kích hoạt CT trước' — vì CT ở DỰ THẢO, chưa ĐANG THỰC HIỆN"
+      - "dot_bao_cao_variants = null → danh sách đợt BC empty (seed ở T3 workflow phase)"
+  # --- Dashboard ---
+  - from: "ALL seeded fixture"
+    at_screen: "SCR-I-01 Dashboard (FR-I-01..09) NGAY SAU SEED"
+    expect:
+      - "KPI-01=6 (Hỏi đáp MỚI)"
+      - "KPI-02=7, KPI-03=7 (VV all DA_TIEP_NHAN, match cả 2 KPI)"
+      - "KPI-04=0, KPI-05=0, KPI-06=0, KPI-07=0"
+      - "KPI-08: empty state 'Chưa có dữ liệu đánh giá'"
+      - "KPI-09: empty state 'Chưa có dữ liệu đào tạo'"
+  # --- Báo cáo ---
+  - from: "bao_cao_variants[1] (FR-IX-01 BC Hỏi đáp)"
+    at_screen: "Module Báo cáo chạy BC"
+    expect:
+      - "Bảng kết quả 6 records (count hoi_dap_variants)"
+      - "State BAO_CAO = HOAN_THANH, xuất Excel/Word OK"
+  - from: "bao_cao_variants[2] (FR-IX-04 BC VV hoàn thành)"
+    at_screen: "Module Báo cáo chạy BC"
+    expect:
+      - "Bảng kết quả EMPTY (0 VV HOÀN THÀNH ở phase seed)"
+      - "State BAO_CAO = HOAN_THANH (BC chạy OK với 0 record, không fail)"

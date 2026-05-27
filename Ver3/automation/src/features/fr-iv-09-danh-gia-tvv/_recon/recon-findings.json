@@ -1,0 +1,194 @@
+{
+  "timestamp": "2026-04-20T11:46:15.034Z",
+  "loginUser": "canbo_tinh",
+  "postLoginUrl": "http://103.172.236.130:3000/dashboard",
+  "listUrl": "http://103.172.236.130:3000/chuyen-gia-tvv/danh-sach",
+  "list": {
+    "tabs": [
+      "Đang hoạt động",
+      "Tạm dừng",
+      "Mới đăng ký",
+      "Chờ thẩm định",
+      "Chờ phê duyệt"
+    ],
+    "tableHeaders": [
+      "",
+      "Ảnh",
+      "Mã TVV",
+      "Họ tên",
+      "Loại",
+      "Lĩnh vực",
+      "Tổ chức",
+      "Điểm ĐG",
+      "Trạng thái",
+      "Ngày công nhận",
+      "Công khai",
+      "Hành động"
+    ],
+    "rowCount": 1,
+    "firstRowLinks": []
+  },
+  "detailUrl": "http://103.172.236.130:3000/chuyen-gia-tvv/268fa2bc-a8b2-4e91-9d41-01002c3924c6",
+  "detailGeneric": {
+    "tabs": [
+      "Hồ sơ",
+      "Thẩm định",
+      "Năng lực",
+      "Lịch sử hỗ trợ",
+      "HĐ tư vấn",
+      "Đánh giá"
+    ],
+    "headerText": "",
+    "badges": [
+      "Đang hoạt động",
+      "Dân sự",
+      "Hà Nội"
+    ],
+    "actionButtons": [
+      "Tổng quan",
+      "Quản lý hỏi đáp pháp lý",
+      "Quản lý đào tạo, tập huấn\n▶",
+      "Chương trình đào tạo",
+      "Khóa học",
+      "Ngân hàng câu hỏi",
+      "Giảng viên",
+      "Quản lý chuyên gia / tư vấn viên",
+      "Quản lý vụ việc hỗ trợ pháp lý",
+      "Quản lý chi trả chi phí",
+      "Quản lý doanh nghiệp được hỗ trợ",
+      "Đánh giá hiệu quả hỗ trợ pháp lý",
+      "Quản lý thư viện biểu mẫu",
+      "Quản lý tư vấn\n▶",
+      "Tư vấn chuyên sâu",
+      "Tư vấn nhanh",
+      "Quản lý chương trình hỗ trợ pháp lý doanh nghiệp",
+      "Báo cáo thống kê",
+      "Quản trị hệ thống\n▶",
+      "Danh mục dùng chung",
+      "Cấu hình hệ thống",
+      "Tài khoản & phân quyền",
+      "Nhật ký hệ thống",
+      "31",
+      "Quay lại danh sách",
+      "Sửa hồ sơ",
+      "Cập nhật trạng thái",
+      "Công khai lên Cổng PLQG"
+    ]
+  },
+  "tabDanhGiaFound": 1,
+  "danhGiaTab": {
+    "activePanelFound": true,
+    "panelHtmlExcerpt": "(trimmed)",
+    "h": [
+      "—/10"
+    ],
+    "sectionTexts": [
+      "—/10",
+      "(0 đánh giá)",
+      "Chuyên môn",
+      "0.0/10",
+      "Thái độ",
+      "0.0/10",
+      "Đúng hạn",
+      "0.0/10",
+      "Gửi đánh giá",
+      "Người đánh giá\tVụ việc\tNgày đánh giá\tChuyên môn\tThái độ\tĐúng hạn\tNhận xét",
+      "Trống"
+    ],
+    "buttonsInPanel": [
+      "Gửi đánh giá"
+    ],
+    "inputsInPanel": [],
+    "selectsInPanel": [],
+    "ratesInPanel": 31,
+    "ratesAttrs": [
+      {
+        "classes": "ant-rate css-dev-only-do-not-override-ch9ese css-var-_r_0_ ant-rate-disabled",
+        "count": 10
+      }
+    ],
+    "progressBars": [
+      {
+        "text": "0.0/10",
+        "title": ""
+      },
+      {
+        "text": "0.0/10",
+        "title": ""
+      },
+      {
+        "text": "0.0/10",
+        "title": ""
+      }
+    ],
+    "pagination": "",
+    "emptyHint": "Trống"
+  },
+  "modalGuiDanhGia": {
+    "modalFound": true,
+    "title": "Gửi đánh giá tư vấn viên",
+    "labels": [
+      "Vụ việc liên kết",
+      "Điểm chuyên môn",
+      "Điểm thái độ",
+      "Điểm đúng hạn",
+      "Điểm tổng (tính tự động)",
+      "Nhận xét"
+    ],
+    "inputs": [
+      {
+        "tag": "INPUT",
+        "placeholder": "",
+        "name": "",
+        "type": "search",
+        "disabled": false,
+        "maxlength": -1
+      },
+      {
+        "tag": "TEXTAREA",
+        "placeholder": "Nhập nhận xét (tùy chọn)",
+        "name": "",
+        "type": "textarea",
+        "disabled": false,
+        "maxlength": 5000
+      }
+    ],
+    "selects": [
+      {
+        "idx": 0,
+        "placeholder": "",
+        "text": "Không có vụ việc liên kết"
+      }
+    ],
+    "rates": [
+      {
+        "idx": 0,
+        "count": 10,
+        "disabled": false
+      },
+      {
+        "idx": 1,
+        "count": 10,
+        "disabled": false
+      },
+      {
+        "idx": 2,
+        "count": 10,
+        "disabled": false
+      }
+    ],
+    "buttons": [
+      "Hủy",
+      "Gửi đánh giá"
+    ],
+    "formItemTexts": [
+      "Vụ việc liên kết Không có vụ việc liên kết",
+      "Điểm chuyên môn",
+      "Điểm thái độ",
+      "Điểm đúng hạn",
+      "Điểm tổng (tính tự động) 0.0 / 10",
+      "Nhận xét 0 / 5000"
+    ],
+    "htmlExcerpt": "<div class=\"ant-modal-container\"><button type=\"button\" aria-label=\"Close\" class=\"ant-modal-close\"><span class=\"ant-modal-close-x\" aria-label=\"Đóng\"><span role=\"img\" aria-label=\"close\" class=\"anticon anticon-close ant-modal-close-icon\"><svg fill-rule=\"evenodd\" viewBox=\"64 64 896 896\" focusable=\"false\" data-icon=\"close\" width=\"1em\" height=\"1em\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M799.86 166.31c.02 0 .04.02.08.06l57.69 57.7c.04.03.05.05.06.08a.12.12 0 010 .06c0 .03-.02.05-.06.09L569.93 512l287.7 287.7c.04.04.05.06.06.09a.12.12 0 010 .07c0 .02-.02.04-.06.08l-57.7 57.69c-.03.04-.05.05-.07.06a.12.12 0 01-.07 0c-.03 0-.05-.02-.09-.06L512 569.93l-287.7 287.7c-.04.04-.06.05-.09.06a.12.12 0 01-.07 0c-.02 0-.04-.02-.08-.06l-57.69-57.7c-.04-.03-.05-.05-.06-.07a.12.12 0 010-.07c0-.03.02-.05.06-.09L454.07 512l-287.7-287.7c-.04-.04-.05-.06-.06-.09a.12.12 0 010-.07c0-.02.02-.04.06-.08l57.7-57.69c.03-.04.05-.05.07-.06a.12.12 0 01.07 0c.03 0 .05.02.09.06L512 454.07l287.7-287.7c.04-.04.06-.05.09-.06a.12.12 0 01.07 0z\"></path></svg></span></span></button><div class=\"ant-modal-header\"><div class=\"ant-modal-title\" id=\"_r_o_\">Gửi đánh giá tư vấn viên</div></div><div class=\"ant-modal-body\"><form class=\"ant-form ant-form-vertical css-var-_r_0_ ant-form-css-var css-dev-only-do-not-override-ch9ese\"><div class=\"ant-form-item css-var-_r_0_ ant-form-css-var css-dev-only-do-not-override-ch9ese ant-form-item-vertical\"><div class=\"ant-row ant-form-item-row css-dev-only-do-not-override-ch9ese css-var-_r_0_\"><div class=\"ant-col ant-form-item-label css-dev-only-do-not-override-ch9ese css-var-_r_0_\"><label for=\"vuViecId\" class=\"\" title=\"Vụ việc liên kết\">Vụ việc liên kết</label></div><div class=\"ant-col ant-form-item-control css-dev-only-do-not-override-ch9ese css-var-_r_0_\"><div class=\"ant-form-item-control-input\"><div class=\"ant-form-item-control-input-content\"><div class=\"ant-select ant-select-outlined ant-select-in-form-item css-var-_r_0_ ant-select-css-var css-dev-only-do-not-override-ch9ese ant-select-single ant-select-show-arrow\"><div class=\"ant-select-content\"><div class=\"ant-select-placeholder\" style=\"visibility: visible;\">Không có vụ việc liên kết</div><input id=\"vuViecId\" readonly=\"\" autocomplete=\"off\" class=\"ant-select-input\" role=\"combobox\" aria-expanded=\"false\" aria-haspopup=\"listbox\" aria-autocomplete=\"list\" type=\"search\" value=\"\" style=\"\"></div><div class=\"ant-select-suffix\"><span role=\"img\" aria-label=\"down\" class=\"anticon anticon-down\"><svg viewBox=\"64 64 896 896\" focusable=\"false\" data-icon=\"down\" width=\"1em\" height=\"1em\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z\"></path></svg></span></div></div></div></div></div></div></div><div class=\"ant-form-item css-var-_r_0_ ant-form-css-var css-dev-only-do-not-override-ch9ese ant-form-item-vertical\"><div class=\"ant-row ant-form-item-row css-dev-only-do-not-override-ch9ese css-var-_r_0_\"><div class=\"ant-col ant-form-item-label css-dev-only-do-not-override-ch9ese css-var-_r_0_\"><label for=\"diemChuyenMon\" class=\"ant-form-item-required\" title=\"Điểm chuyên môn\">Điểm chuyên môn</label></div><div class=\"ant-col ant-form-item-control css-dev-only-do-not-override-ch9ese css-var-_r_0_\"><div class=\"ant-form-item-control-input\"><div class=\"ant-form-item-control-input-content\"><ul class=\"ant-rate css-dev-only-do-not-override-ch9ese css-var-_r_0_\" tabindex=\"0\" id=\"diemChuyenMon\" aria-required=\"true\"><li class=\"ant-rate-star ant-rate-star-zero\"><div role=\"radio\" aria-checked=\"false\" aria-posinset=\"1\" aria-setsize=\"10\" tabindex=\"0\"><div class=\"ant-rate-star-first\"><span role=\"img\" aria-label=\"star\" class=\"anticon anticon-star\"><svg viewBox=\"64 64 896 896\" focusable=\"false\" data-icon=\"star\" width=\"1em\" height=\"1em\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M908.1 353.1l-253.9-36.9L540.7 86.1c-3.1-6.3-8.2-11.4-14.5-14.5-15.8-7.8-35-1.3-42.9 14.5L369.8 316.2l-253.9 36.9c-7 1-13.4 4.3-18.3 9.3a32.05 32.05 0 00.6 45.3l183.7 179.1-43.4 252.9a31.95 31.95 0 0046.4 33.7L512 754l227.1 119.4c6.2 3.3 13.4 4.4 20.3 3.2 17.4-3 29.1-19.5 26.1-36.9l-43.4-252.9 183.7-179.1c5-4.9 8.3-11.3 9.3-18.3 2.7-17.5-9.5-33.7-27-36.3z\"></path></svg></span></div><div class=\"ant-rate-star-second\"><span role=\"img\" aria-label=\"star\" class=\"anticon anticon-star\"><svg viewBox=\"64 64 896 896\" focusable=\"false\" data-icon=\"star\" width=\"1em\" height=\"1em\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M908.1 353.1l-253.9-36.9L540.7 86.1c-3.1-6.3-8.2-11.4-14.5-14.5-15.8-7.8-35-1.3-42.9 14.5L369.8 316.2l-253.9 36.9c-7 1-13.4 4.3-18.3 9.3a32.05 32.05 0 00.6 45.3l183.7 179.1-43.4 252.9a31.95 31.95 0 0046.4 33.7L512 754l227.1 119.4c6.2 3.3 13.4 4.4 20.3 3.2 17.4-3 29.1-19.5 26.1-36.9l-43.4-252.9 183.7-179.1c5-4.9 8.3-11.3 9.3-18.3 2.7-17.5-9.5-33.7-27-36.3z\"></path></svg></span></div></div></li><li class=\"ant-rate-star ant-rate-star-zero\"><div role=\"radio\" aria-checked=\"false\" aria-posinset=\"2\" aria-setsize=\"10\" tabindex=\"0\"><div class=\"ant-rate-star-first\"><span role=\"img\" aria-label=\"star\" class=\"anticon anticon-star\"><svg viewBox=\"64 64 896 896\" focusable=\"false\" data-icon=\"star\" width=\"1em\" height=\"1em\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M908.1 353.1l-253.9-36.9L540.7 86.1c-3.1-6.3-8.2-11.4-14.5-14.5-15.8-7.8-35-1.3-42.9 14.5L369.8 316.2l-253.9 36.9c-7 1-13.4 4.3-18.3 9.3a32.05 32.05 0 00.6 45.3l183.7 179.1-43.4 252.9a31.95 31.95 0 0046.4 33.7L512 754l227.1 119.4c6.2 3.3 13.4 4.4 20.3 3.2 17.4-3 29.1-19.5 26.1-36.9l-43.4-252.9 183.7-179.1c5-4.9 8.3-11.3 9.3-18.3 2.7-17.5-9.5-33.7-27-36.3z\"></path></svg></span></div><div class=\"ant-rate-star-second\"><span role=\"img\" aria-label=\"star\" class=\"anticon anticon-star\"><svg viewBox=\"64 64 896 896\" focusable=\"false\" data-icon=\"star\" width=\"1em\" height=\"1em\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M908.1 353.1l-253.9-36.9L540.7 86.1c-3.1-6.3-8.2-11.4-14.5-14.5-15.8-7.8-35-1.3-42.9 14.5L369.8 316.2l-253.9 36.9c-7 1-13.4 4.3-18.3 9.3a32.05 32.05 0 00.6 45.3l183.7 179.1-43.4 252.9a31.95 31.95 0 0046.4 33.7L512 754l227.1 119.4c6.2 3.3 13.4 4.4 20.3 3.2 17.4-3 29.1-19.5 26.1-36.9l-43.4-252.9 183.7-179.1c5-4.9 8.3-11.3 9.3-18.3 2.7-17.5-9.5-33.7-27-36.3z\"></path></svg></span></div></div></li><li class=\"ant-rate-star ant-rate-star-zero\"><div role=\"radio\" aria-checked=\"false\" aria-posinset=\"3\" aria-setsize=\"10\" tabindex=\"0\"><div class=\"ant-rate-star-first\"><span role=\"img\" aria-label=\"star\" class=\"anticon anticon-star\"><svg viewBox=\"64 64 896 896\" focusable=\"false\" data-icon=\"star\" width=\"1em\" height=\"1em\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M908.1 353.1l-253.9-36.9L540.7 86.1c-3.1-6.3-8.2-11.4-14.5-14.5-15.8-7.8-35-1.3-42.9 14.5L369.8 316.2l-253.9 36.9c-7 1-13.4 4.3-18.3 9.3a32.05 32.05 0 00.6 45.3l183.7 179.1-43.4 252.9a31.95 31.95 0 0046.4 33.7L512 754l227.1 119.4c6.2 3.3 13.4 4.4 20.3 3.2 17.4-3 29.1-19.5 26.1-36.9l-43.4-252.9 183.7-179.1c5-4.9 8.3-11.3 9.3-18.3 2.7-17.5-9.5-33.7-27-36.3z\"></path></svg></span></div><div class=\"ant-rate-star-second\"><span role=\"img\" aria-label=\"star\" class=\"anticon anticon-star\"><svg viewBox=\"64 64 896 896\" focusable=\"false\" data-icon=\"star\" width=\"1em\" height=\"1em\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M908.1 353.1l-253.9-36.9L540.7 86.1c-3.1-6.3-8.2-11.4-14.5-14.5-15.8-7.8-35-1.3-42.9 14.5L369.8 316.2l-253.9 36.9c-7 1-13.4 4.3-18.3 9.3a32.05 32.05 0 00.6 45.3l183.7 179.1-43.4 252.9a31.95 31.95 0 0046.4 33.7L512 754l227.1 119.4c6.2 3.3 13.4 4.4 20.3 3.2 17.4-3 29.1-19.5 26.1-36.9l-43.4-252.9 183.7-179.1c5-4.9 8.3-11.3 9.3-18.3 2.7-17.5-9.5-33.7-27-36.3z\"></path></svg></span></div></div></li><li class=\"ant-rate-star ant-rate-star-zero\"><div role=\"radio\" aria-checked=\"false\" aria-posinset=\"4\" aria-setsize=\"10\" tabindex=\"0\"><div class=\"ant-rate-star-first\"><span role=\"img\" aria-label=\"star\" class=\"anticon anticon-star\"><svg viewBox=\"64 64 896 896\" focusable=\"false\" data-icon=\"star\" width=\"1em\" height=\"1em\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M908.1 353.1l-253.9-36.9L540.7 86.1c-3.1-6.3-8.2-11.4-14.5-14.5-15.8-7.8-35-1.3-42.9 14.5L369.8 316.2l-253.9 36.9c-7 1-13.4 4.3-18.3 9.3a32.05 32.05 0 00.6 45.3l183.7 179.1-43.4 252.9a31.95 31.95 0 0046.4 33.7L512 754l227.1 119.4c6.2 3.3 13.4 4.4 20.3 3.2 17.4-3 29.1-19.5 26.1-36.9l-43.4-252.9 183.7-179.1c5-4.9 8.3-11.3 9.3-18.3 2.7-17.5-9.5-33.7-27-36.3z\"></path></svg></span></div><div class=\"ant-rate-star-second\"><span role=\"img\" aria-label=\"star\" class=\"anticon anticon-star\"><svg viewBox=\"64 64 896 896\" focusable=\"false\" data-icon=\"star\" width=\"1em\" height=\"1em\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M908.1 353.1l-253.9-36.9L540.7 86.1c-3.1-6.3-8.2-11.4-14.5-14.5-15.8-7.8-35-1.3-42.9 14.5L369.8 316.2l-253.9 36.9c-7 1-13.4 4.3-18.3 9.3a32.05 32.05 0 00.6 45.3l183.7 179.1-43.4 252.9a31.95 31.95 0 0046.4 33.7L512 754l227.1 119.4c6.2 3.3 13.4 4.4 20.3 3.2 17.4-3 29.1-19.5 26.1-36.9l-43.4-252.9 183.7-179.1c5-4.9 8.3-11.3 9.3-18.3 2.7-17.5-9.5-33.7-27-36.3z\"></path></svg></span></div></div></li><li class=\"ant-rate-star ant-rate-star-zero\"><div role=\"radio\" aria-checked=\"false\" aria-posinset=\"5\" aria-setsize=\"10\" tabindex=\"0\"><div class=\"ant-rate-star-first\"><span role=\"img\" aria-label=\"star\" class=\"anticon anticon-star\"><svg viewBox=\"64 64 896 896\" focusable=\"false\" data-icon=\"star\" width=\"1em\" height=\"1em\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M908.1 353.1l-253.9-36.9L540.7 86.1c-3.1-6.3-8.2-11.4-14.5-14.5-15.8-7.8-35-1.3-42.9 14.5L369.8 316.2l-253.9 36.9c-7 1-13.4 4.3-18.3 9.3a32.05 32.05 0 00.6 45.3l183.7 179.1-43.4 252.9a31.95 31.95 0 0046.4 33.7L512 754l227.1 119.4c6.2 3.3 13.4 4.4 20.3 3.2 17.4-3 29.1-19.5 26.1-36.9l-43.4-252.9 183.7-179.1c5-4.9 8.3-11.3 9.3-18.3 2.7-17.5-9.5-33.7-27-36.3z\"></path></svg></span></div><div class=\"ant-rate-star-second\"><span role=\"img\" aria-label=\"star\" class=\"anticon anticon-star\"><svg viewBox=\"64 64 896 896\" focusable=\"false\" data-icon=\"star\" width=\"1em\" height=\"1em\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M908.1 353.1l-253.9-36.9L540.7 86.1c-3.1-6.3-8.2-11.4-14.5-14.5-15.8-7.8-35-1.3-42.9 14.5L369.8 316.2l-253.9 36.9c-7 1-13.4 4.3-18.3 9.3a32.05 32.05 0 00.6 45.3l183.7 179.1-43.4 252.9a31.95 31.95 0 0046.4 33.7L512 754l227.1 119.4c6.2 3.3 13.4 4.4 20.3 3.2 17.4-3 29.1-19.5 26.1-36.9l-43.4-252.9 183.7-179.1c5-4.9 8.3-11.3 9.3-18.3 2.7-17.5-9.5-33.7-27-36.3z\"></path></svg></span></div></div></li><li class=\"ant-rate-star ant-rate-star-zero\"><div role=\"radio\" aria-checked=\"false\" aria-posinset=\"6\" aria-setsize=\"10\" tabindex=\"0\"><div class=\"ant-rate-star-first\"><span role=\"img\" aria-label=\"star\" class=\"anticon anticon-star\"><svg viewBox=\"64 64 896 896\" focusable=\"false\" data-icon=\"star\" width=\"1em\" height=\"1em\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M908.1 353.1l-253.9-36.9L540.7 86.1c-3.1-6.3-8.2-11.4-14.5-14.5-15.8-7.8-35-1.3-42.9 14.5L369.8 316.2l-253.9 36.9c-7 1-13.4 4.3-18.3 9.3a32.05 32.05 0 00.6 45.3l183.7 179.1-43.4 252.9a31.95 31.95 0 0046.4 33.7L512 754l227.1 119.4c6.2 3.3 13.4 4.4 20.3 3.2 17.4-3 29.1-19.5 26.1-36.9l-43.4-252.9 183.7-179.1c5-4.9 8.3-11.3 9.3-18.3 2.7-17.5-9.5-33.7-27-36.3z\"></path></svg></span></div><div class=\"ant-rate-star-second\"><span role=\"img\" aria-label=\"star\" class=\"anticon anticon-star\"><svg viewBox=\"64 64 896 896\" focusable=\"false\" data-icon=\"star\" width=\"1em\" height=\"1em\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M908.1 353.1l-253.9-36.9L540.7 86.1c-3.1-6.3-8.2-11.4-14.5-14.5-15.8-7.8-35-1.3-42.9 14.5L369.8 316.2l-253.9 36.9c-7 1-13.4 4.3-18.3 9.3a32.05 32.05 0 00.6 45.3l183.7 179.1-43.4 252.9a31.95 31.95 0 0046.4 33.7L512 754l227.1 119.4c6.2 3.3 13.4 4.4 20.3 3.2 17.4-3 29.1-19.5 26.1-36.9l-43.4-252.9 183.7-179.1c5-4.9 8.3-11.3 9.3-18.3 2.7-17.5-9.5-33.7-27-36.3z\"></path></svg></span></div></div></li><li class=\"ant-rate-star ant-rate-star-zero\"><div role=\"radio\" aria-checked=\"false\" aria-posinset=\"7\" aria-setsize=\"10\" tabindex=\"0\"><div class=\"ant-rate-star-first\"><span role=\"img\" aria-label=\"star\" class=\"anticon anticon-star\"><svg viewBox=\"64 64 896 896\" focusable=\"false\" data-icon=\"star\" width=\"1em\" height=\"1em\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M908.1 353.1l-253.9-36.9L540.7 86.1c-3.1-6.3-8.2-11.4-14.5-14.5-15.8-7.8-35-1.3-42.9 14.5L369.8 316.2l-253.9 36.9c-7 1-13.4 4.3-18.3 9.3a32.05 32.05 0 00.6 45.3l183.7 179.1-43.4 252.9a31.95 31.95 0 0046.4 33.7L512 754l227.1 119.4c6.2 3.3 13.4 4.4 20.3 3.2 17.4-3 29.1-19.5 26.1-36.9l-43.4-252.9 183.7-179.1c5-4.9 8.3-11.3 9.3-18.3 2.7-17.5-9.5-33.7-27-36.3z\"></path></svg></span></div><div class=\"ant-rate-star-second\"><span role=\"img\" aria-label=\"star\" class=\"anticon anticon-star\"><svg viewBox=\"64 64 896 896\" focusable=\"false\" data-icon=\"star\" width=\"1em\" height=\"1em\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M908.1 353.1l-253.9-36.9L540.7 86.1c-3.1-6.3-8.2-11.4-14.5-14.5-15.8-7.8-35-1.3-42.9 14.5L369.8 316.2l-253.9 36.9c-7 1-13.4 4.3-18.3 9.3a32.05 32.05 0 00.6 45.3l183.7 179.1-43.4 252.9a31.95 31.95 0 0046.4 33.7L512 754l227.1 119.4c6.2 3.3 13.4 4.4 20.3 3.2 17.4-3 29.1-19.5 26.1-36.9l-43.4-252.9 183.7-179.1c5-4.9 8.3-11.3 9.3-18.3 2.7-17.5-9.5-33.7-27-36.3z\"></path></svg></span></div></div></li><li class=\"ant-rate-star ant-rate-star-zero\"><div role=\"radio\" aria-checked=\"false\" aria-posinset=\"8\" aria-setsize=\"10\" tabindex=\"0\"><div class=\"ant-rate-star-first\"><span role=\"img\" aria-label=\"star\" class=\"anticon anticon-star\"><svg viewBox=\"64 64 896 896\" focusable=\"false\" data-icon=\"star\" width=\"1em\" height=\"1em\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M908.1 353.1l-253.9-36.9L540.7 86.1c-3.1-6.3-8.2-11.4-14.5-14.5-15.8-7.8-35-1.3-42.9 14.5L369.8 316.2l-253.9 36.9c-7 1-13.4 4.3-18.3 9.3a32.05 32.05 0 00.6 45.3l183.7 179.1-43.4 252.9a31.95 31.95 0 0046.4 33.7L512 754l227.1 119.4c6.2 3.3 13.4 4.4 20.3 3.2 17.4-3 29.1-19.5 26.1-36.9l-43.4-252.9 183.7-179.1c5-4.9 8.3-11.3 9.3-18.3 2.7-17.5-9.5-33.7-27-36.3z\"></path></svg></span></div><div class=\"ant-rate-star-second\"><span role=\"img\" aria-label=\"star\" class=\"anticon anticon-star\"><svg viewBox=\"64 64 896 896\" focusable=\"false\" data-icon=\"star\" width=\"1em\" height=\"1em\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M908.1 353.1l-253.9-36.9L540.7 86.1c-3.1-6.3-8.2-11.4-14.5-14.5-15.8-7.8-35-1.3-42.9 14.5L369.8 316.2l-253.9 36.9c-7 1-13.4 4.3-18.3 9.3a32.05 32.05 0 00.6 45.3l183.7 179.1-43.4 252.9a31.95 31.95 0 0046.4 33.7L512 754l227.1 119.4c6.2 3.3 13.4 4.4 20.3 3.2 17.4-3 29.1-19.5 26.1-36.9l-43.4-252.9 183.7-179.1c5-4.9 8.3-11.3 9.3-18.3 2.7-17.5-9.5-33.7-27-36.3z\"></path></svg></span></div></div></li><li class=\"ant-rate-star ant-rate-star-zero\"><div role=\"radio\" aria-checked=\"false\" aria-posinset=\"9\" aria-setsize=\"10\" tabindex=\"0\"><div class=\"ant-rate-star-first\"><span role=\"img\" aria-label=\"star\" class=\"anticon anticon-star\"><svg viewBox=\"64 64 896 896\" focusable=\"false\" data-icon=\"star\" width=\"1em\" height=\"1em\" fill=\"currentColor\" aria-hidden=\"true\"><pa"
+  }
+}

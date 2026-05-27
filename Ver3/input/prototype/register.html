@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Đăng ký tài khoản — PM hỗ trợ pháp lý doanh nghiệp</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/design-system.css">
+  <link rel="stylesheet" href="css/components.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <div class="viewport-warning"><span class="icon">🖥️</span><div class="message">Yêu cầu màn hình ≥ 1024px</div></div>
+  <div class="login-page">
+    <div class="login-card" style="max-width: 520px;">
+      <div class="login-logo">⚖️</div>
+      <h1 class="login-title">Đăng ký tài khoản</h1>
+      <p class="login-subtitle"></p>
+      <form style="text-align:left;">
+        <div class="form-row">
+          <div class="form-group"><label class="form-label">Họ tên <span class="required">*</span></label><input class="form-control" placeholder="Nguyễn Văn A"></div>
+          <div class="form-group"><label class="form-label">Email <span class="required">*</span></label><input class="form-control" type="email" placeholder="email@example.com"></div>
+        </div>
+        <div class="form-row">
+          <div class="form-group"><label class="form-label">Số CCCD <span class="required">*</span></label><input class="form-control" placeholder="0xxxxxxxxxx"></div>
+          <div class="form-group"><label class="form-label">Số điện thoại <span class="required">*</span></label><input class="form-control" placeholder="0xxx xxx xxx"></div>
+        </div>
+        <div class="form-group"><label class="form-label">Loại tài khoản <span class="required">*</span></label>
+          <select class="form-control"><option>Người hỗ trợ</option><option>Tư vấn viên</option><option>Chuyên gia</option></select>
+        </div>
+        <div class="form-row">
+          <div class="form-group"><label class="form-label">Mật khẩu <span class="required">*</span></label><input class="form-control" type="password" placeholder="≥8 ký tự, chữ hoa + số + đặc biệt"></div>
+          <div class="form-group"><label class="form-label">Xác nhận mật khẩu <span class="required">*</span></label><input class="form-control" type="password" placeholder="Nhập lại mật khẩu"></div>
+        </div>
+        <button type="button" class="btn btn-primary btn-lg w-full" style="margin-top:12px;" onclick="alert('Đăng ký thành công! Email kích hoạt đã được gửi.')">Đăng ký</button>
+      </form>
+      <p style="margin-top:16px; font-size:13px;">Đã có tài khoản? <a href="login.html">Đăng nhập</a></p>
+      <div class="login-footer">© 2026 Cục Bổ trợ Tư pháp — Bộ Tư pháp</div>
+    </div>
+  </div>
+</body>
+</html>

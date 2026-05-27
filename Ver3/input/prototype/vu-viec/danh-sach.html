@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quản lý vụ việc hỗ trợ pháp lý — PM hỗ trợ pháp lý doanh nghiệp</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/design-system.css">
+  <link rel="stylesheet" href="../css/layout.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <script src="../js/shell.js" defer></script>
+  <script src="../js/app.js" defer></script>
+  <meta name="description" content="Quản lý danh sách vụ việc hỗ trợ pháp lý">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Bỏ qua đến nội dung chính</a>
+  <div class="viewport-warning"><span class="icon">🖥️</span><div class="message">Yêu cầu ≥ 1024px</div></div>
+  <div class="app-shell">
+    <aside class="sidebar" data-shell></aside>
+    <header class="topbar" data-shell></header>
+    <main class="content" id="main-content">
+      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="../dashboard.html">Trang chủ</a><span class="separator">›</span><a href="#">Vụ việc</a><span class="separator">›</span><span class="current">Danh sách hồ sơ</span></nav>
+
+      <div class="page-header">
+        <h1 class="page-title">Quản lý vụ việc hỗ trợ pháp lý</h1>
+        <div class="page-actions">
+          <button class="btn btn-ghost btn-sm">Làm mới</button>
+          <button class="btn btn-secondary btn-sm">Xuất Excel</button>
+          <button class="btn btn-secondary btn-sm">+ Nhập thủ công</button>
+          <button class="btn btn-primary">+ Thêm mới</button>
+        </div>
+      </div>
+
+      <!-- Tabs — 6 tab SM-VUVIEC (§MH-05.1) -->
+      <div class="tabs">
+        <div class="tab active">Tất cả <span class="count">245</span></div>
+        <div class="tab">Chờ tiếp nhận <span class="count" style="background:var(--color-danger);color:#fff;padding:1px 6px;border-radius:10px;">15</span></div>
+        <div class="tab">Đang xử lý <span class="count">68</span></div>
+        <div class="tab">Chờ phê duyệt <span class="count">12</span></div>
+        <div class="tab">Hoàn thành <span class="count">142</span></div>
+        <div class="tab">Từ chối <span class="count">8</span></div>
+      </div>
+
+      <!-- Filter Bar -->
+      <div class="filter-bar">
+        <div class="filter-group" style="flex:1.5">
+          <label>Tìm kiếm</label>
+          <input type="text" class="form-control search" placeholder="Mã vụ việc, tên DN...">
+        </div>
+        <div class="filter-group">
+          <label>Lĩnh vực pháp lý</label>
+          <select class="form-control"><option>Tất cả</option><option>Lao động</option><option>Đất đai</option><option>Doanh nghiệp</option><option>Thuế</option><option>Hình sự</option></select>
+        </div>
+        <div class="filter-group">
+          <label>Trạng thái</label>
+          <select class="form-control"><option>Tất cả</option><option>Mới tạo</option><option>Chờ tiếp nhận</option><option>Đã tiếp nhận</option><option>Đang kiểm tra</option><option>Yêu cầu bổ sung</option><option>Đã phân công</option><option>Đang xử lý</option><option>Chờ phê duyệt</option><option>Đã duyệt</option><option>Hoàn thành</option><option>Đã đánh giá</option><option>Từ chối</option></select>
+        </div>
+        <div class="filter-group">
+          <label>Kênh tiếp nhận</label>
+          <select class="form-control"><option>Tất cả</option><option>DVC</option><option>Hệ thống khác</option><option>Trực tiếp</option><option>Bưu chính</option><option>Điện thoại</option></select>
+        </div>
+        <div class="filter-group">
+          <label>Mức thời hạn</label>
+          <select class="form-control"><option>Tất cả</option><option>● Bình thường</option><option>🟡 Sắp hết</option><option>🔴 Quá hạn</option><option>⚫ Quá hạn nghiêm trọng</option></select>
+        </div>
+        <div class="filter-group">
+          <label>Từ ngày</label>
+          <input type="date" class="form-control" value="2026-01-01">
+        </div>
+        <div class="filter-group">
+          <label>Đến ngày</label>
+          <input type="date" class="form-control" value="2026-04-03">
+        </div>
+        <div class="filter-group" style="align-self:flex-end"><button class="btn btn-primary btn-sm">Tìm kiếm</button></div>
+        <div class="filter-group" style="align-self:flex-end"><button class="btn btn-ghost btn-sm">↻ Xóa bộ lọc</button></div>
+      </div>
+
+      <!-- Batch actions -->
+      <div class="batch-bar" id="batchBar" style="display:none;">
+        <span class="batch-count">3 hồ sơ đã chọn</span>
+        <div class="topbar-spacer"></div>
+        <button class="btn btn-sm btn-primary">Trình phê duyệt hàng loạt</button>
+        <button class="btn btn-sm btn-ghost" style="color:var(--color-danger)">× Xóa hàng loạt</button>
+      </div>
+
+      <!-- Data Table -->
+      <div class="card">
+        <div class="data-table-wrapper">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th class="table-checkbox"><input type="checkbox"></th>
+                <th>Mã vụ việc</th>
+                <th style="min-width:180px">Tên doanh nghiệp</th>
+                <th>Lĩnh vực pháp lý</th>
+                <th>Kênh tiếp nhận</th>
+                <th>Trạng thái</th>
+                <th>Người hỗ trợ/Tư vấn viên</th>
+                <th>Ngày tiếp nhận</th>
+                <th>Deadline thời hạn</th>
+                <th>Cảnh báo thời hạn</th>
+                <th>Hành động</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="table-checkbox"><input type="checkbox"></td>
+                <td><a href="chi-tiet.html" style="font-weight:500">VV-HNI-20260403-001</a></td>
+                <td>Công ty TNHH Sao Mai</td>
+                <td>Lao động</td>
+                <td><span class="badge-channel badge-dvc">DVC</span></td>
+                <td><span class="badge badge-warning">🟡 Đang xử lý</span></td>
+                <td>Nguyễn Văn An</td>
+                <td>28/03/2026</td>
+                <td>07/04/2026</td>
+                <td><span class="sla-badge sla-warning">🟡 4 ngày</span></td>
+                <td class="cell-actions">
+                  <a href="chi-tiet.html" class="action-btn">Xem</a>
+                  <button class="action-btn">Sửa</button>
+                  <button class="action-btn action-danger">Xóa</button>
+                </td>
+              </tr>
+              <tr>
+                <td class="table-checkbox"><input type="checkbox"></td>
+                <td><a href="chi-tiet.html" style="font-weight:500">VV-HNI-20260403-002</a></td>
+                <td>Công ty CP Đại Phát</td>
+                <td>Đất đai</td>
+                <td><span class="badge-channel badge-tructiep">Trực tiếp</span></td>
+                <td><span class="badge" style="background:#DBEAFE;color:#1D4ED8">🔵 Chờ tiếp nhận</span></td>
+                <td>—</td>
+                <td>03/04/2026</td>
+                <td>13/04/2026</td>
+                <td><span class="sla-badge sla-normal">● 10 ngày</span></td>
+                <td class="cell-actions">
+                  <a href="chi-tiet.html" class="action-btn">Xem</a>
+                  <button class="action-btn">Sửa</button>
+                  <button class="action-btn action-danger">Xóa</button>
+                </td>
+              </tr>
+              <tr>
+                <td class="table-checkbox"><input type="checkbox"></td>
+                <td><a href="chi-tiet.html" style="font-weight:500">VV-HCM-20260401-015</a></td>
+                <td>Công ty TNHH MTV Thành Công</td>
+                <td>Doanh nghiệp</td>
+                <td><span class="badge-channel badge-htkhac">Hệ thống khác</span></td>
+                <td><span class="badge" style="background:#FEF3C7;color:#D97706">🟡 Chờ phê duyệt</span></td>
+                <td>Lê Thị Hoa</td>
+                <td>25/03/2026</td>
+                <td>04/04/2026</td>
+                <td><span class="sla-badge sla-overdue">🔴 Quá hạn</span></td>
+                <td class="cell-actions">
+                  <a href="chi-tiet.html" class="action-btn">Xem</a>
+                  <button class="action-btn">Sửa</button>
+                  <button class="action-btn action-danger">Xóa</button>
+                </td>
+              </tr>
+              <tr>
+                <td class="table-checkbox"><input type="checkbox"></td>
+                <td><a href="chi-tiet.html" style="font-weight:500">VV-DNG-20260330-008</a></td>
+                <td>DN Tư nhân Minh Hoàng</td>
+                <td>Hình sự</td>
+                <td><span class="badge-channel badge-dvc">DVC</span></td>
+                <td><span class="badge" style="background:#FEE2E2;color:#DC2626">🔴 Từ chối</span></td>
+                <td>Vũ Minh Quân</td>
+                <td>20/03/2026</td>
+                <td>30/03/2026</td>
+                <td><span class="sla-badge sla-critical">⚫ Quá hạn nghiêm trọng</span></td>
+                <td class="cell-actions">
+                  <a href="chi-tiet.html" class="action-btn">Xem</a>
+                  <button class="action-btn">Sửa</button>
+                  <button class="action-btn action-danger">Xóa</button>
+                </td>
+              </tr>
+              <tr>
+                <td class="table-checkbox"><input type="checkbox"></td>
+                <td><a href="chi-tiet.html" style="font-weight:500">VV-HNI-20260328-012</a></td>
+                <td>Hộ KD Nguyễn Thị Lan</td>
+                <td>Thuế</td>
+                <td><span class="badge-channel badge-tructiep">Trực tiếp</span></td>
+                <td><span class="badge badge-success">● Hoàn thành</span></td>
+                <td>Phạm Ngọc Bích</td>
+                <td>18/03/2026</td>
+                <td>28/03/2026</td>
+                <td><span class="sla-badge sla-normal">● Đúng hạn</span></td>
+                <td class="cell-actions">
+                  <a href="chi-tiet.html" class="action-btn">Xem</a>
+                  <button class="action-btn">Sửa</button>
+                  <button class="action-btn action-danger">Xóa</button>
+                </td>
+              </tr>
+              <tr>
+                <td class="table-checkbox"><input type="checkbox"></td>
+                <td><a href="chi-tiet.html" style="font-weight:500">VV-HCM-20260325-009</a></td>
+                <td>Công ty CP Phương Nam</td>
+                <td>Thương mại</td>
+                <td><span class="badge-channel badge-congplqg">Cổng PLQG</span></td>
+                <td><span class="badge" style="background:#E0E7FF;color:#4F46E5">Đã phân công</span></td>
+                <td>—</td>
+                <td>15/03/2026</td>
+                <td>25/03/2026</td>
+                <td><span class="sla-badge sla-overdue">🔴 Quá hạn</span></td>
+                <td class="cell-actions">
+                  <a href="chi-tiet.html" class="action-btn">Xem</a>
+                  <button class="action-btn">Sửa</button>
+                  <button class="action-btn action-danger">Xóa</button>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div style="padding:0 24px">
+          <div class="pagination">
+            <div class="pagination-info">Hiển thị 1-20 / 245 kết quả</div><div class="pagination-size"><label>Hiển thị</label><select class="form-control" style="width:auto;display:inline-block;padding:2px 8px;height:28px;font-size:12px"><option>10</option><option selected>20</option><option>50</option><option>100</option></select><span>/ trang</span></div><div class="pagination-pages">
+              <button class="page-btn" disabled>‹</button>
+              <button class="page-btn active">1</button>
+              <button class="page-btn">2</button>
+              <button class="page-btn">3</button>
+              <button class="page-btn">...</button>
+              <button class="page-btn">13</button>
+              <button class="page-btn">›</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

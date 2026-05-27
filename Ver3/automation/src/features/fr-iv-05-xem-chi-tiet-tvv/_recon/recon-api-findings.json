@@ -1,0 +1,59 @@
+{
+  "byPath": {
+    "/api/v1/don-vi/public": [
+      {
+        "method": "GET",
+        "status": 200,
+        "sample": "{\"success\":true,\"data\":[{\"id\":\"00000000-0000-4000-8001-000000000016\",\"maDonVi\":\"BCA\",\"tenDonVi\":\"Bộ Công an\",\"cap\":\"BN\",\"donViChaId\":\"00000000-0000-4000-8000-000000000001\"},{\"id\":\"00000000-0000-4000-8001-000000000003\",\"maDonVi\":\"BCT\",\"tenDonVi\":\"Bộ Công Thương\",\"cap\":\"BN\",\"donViChaId\":\"00000000-0000-4000-8000-000000000001\"},{\"id\":\"00000000-0000-4000-8001-000000000009\",\"maDonVi\":\"BGDDT\",\"tenDonVi\":"
+      }
+    ],
+    "/api/v1/danh-muc/tree": [
+      {
+        "method": "GET",
+        "status": 200,
+        "sample": "{\"success\":true,\"data\":[{\"id\":\"52fe981b-6d1b-4831-9056-a935f3426ae3\",\"ma\":\"Z\",\"ten\":\"Boundary 1 char\",\"moTa\":null,\"thuTu\":0,\"trangThai\":\"KICH_HOAT\",\"danhMucChaId\":null,\"duLieuMoRong\":null,\"version\":1,\"children\":[]},{\"id\":\"795bd23b-95e7-4732-b7d9-8b1f936c7144\",\"ma\":\"ABCDEFGHIJKLMNOPQRST\",\"ten\":\"Boundary 20 chars\",\"moTa\":null,\"thuTu\":0,\"trangThai\":\"KICH_HOAT\",\"danhMucChaId\":null,\"duLieuMoRong\":null,"
+      }
+    ],
+    "/api/v1/tu-van-viens": [
+      {
+        "method": "GET",
+        "status": 200,
+        "sample": "{\"success\":true,\"data\":[{\"id\":\"a59de7bf-f21a-4d92-a76e-b5462a0e484d\",\"maTvv\":\"TVV-STP-HN-0025\",\"hoTen\":\"Auto TVV tabobserve 1776757482408\",\"loaiTvv\":\"TVV\",\"trangThai\":\"MOI_DANG_KY\",\"ngayCongNhan\":null,\"diemDanhGiaTb\":null,\"soVuViecDaXuLy\":0,\"ngayTao\":\"2026-04-21T07:44:45.836Z\",\"tenToChuc\":\"Trung tâm trợ giúp pháp lý\",\"tenTinhTp\":null,\"linhVucText\":\"Dân sự\",\"laCongKhai\":false}],\"meta\":{\"page\":1,\"pa"
+      },
+      {
+        "method": "GET",
+        "status": 200,
+        "sample": "{\"success\":true,\"data\":[{\"id\":\"268fa2bc-a8b2-4e91-9d41-01002c3924c6\",\"maTvv\":\"TVV-BKH-0001\",\"hoTen\":\"Smoke V2 TVV\",\"loaiTvv\":\"TVV\",\"trangThai\":\"DANG_HOAT_DONG\",\"ngayCongNhan\":\"2026-04-20\",\"diemDanhGiaTb\":\"7.1\",\"soVuViecDaXuLy\":0,\"ngayTao\":\"2026-04-20T07:35:08.675Z\",\"tenToChuc\":\"Trung tâm trợ giúp pháp lý\",\"tenTinhTp\":null,\"linhVucText\":\"Boundary 1 char\",\"laCongKhai\":false}],\"meta\":{\"page\":1,\"pageS"
+      }
+    ],
+    "/api/v1/tu-van-viens/{uuid}": [
+      {
+        "method": "GET",
+        "status": 200,
+        "sample": "{\"success\":true,\"data\":{\"id\":\"268fa2bc-a8b2-4e91-9d41-01002c3924c6\",\"nguoiTaoId\":\"31bdf562-8390-48f9-ab65-c7aae424e464\",\"nguoiCapNhatId\":\"31bdf562-8390-48f9-ab65-c7aae424e464\",\"ngayTao\":\"2026-04-20T07:35:08.675Z\",\"ngayCapNhat\":\"2026-04-21T05:10:35.609Z\",\"isDeleted\":false,\"deletedAt\":null,\"deletedBy\":null,\"donViId\":\"00000000-0000-4000-8001-000000000001\",\"seqId\":\"1\",\"version\":73,\"trangThai\":\"DANG_HO"
+      }
+    ],
+    "/api/v1/tu-van-viens/{uuid}/lich-su-ho-tro": [
+      {
+        "method": "GET",
+        "status": 200,
+        "sample": "{\"success\":true,\"data\":[],\"meta\":{\"page\":1,\"pageSize\":20,\"total\":0}}"
+      }
+    ],
+    "/api/v1/hop-dong-tu-vans": [
+      {
+        "method": "GET",
+        "status": 200,
+        "sample": "{\"success\":true,\"data\":[],\"meta\":{\"page\":1,\"pageSize\":20,\"total\":0,\"totalPages\":0}}"
+      }
+    ],
+    "/api/v1/tu-van-viens/{uuid}/danh-gia": [
+      {
+        "method": "GET",
+        "status": 200,
+        "sample": "{\"success\":true,\"data\":[{\"id\":\"d729e15e-94c7-479a-a548-f921dc26dee0\",\"nguoiTaoId\":\"32796a2a-7ff3-4a2a-98ec-8cc0554fa5d8\",\"nguoiCapNhatId\":null,\"ngayTao\":\"2026-04-21T05:25:50.961Z\",\"ngayCapNhat\":\"2026-04-21T05:25:50.961Z\",\"isDeleted\":false,\"deletedAt\":null,\"deletedBy\":null,\"donViId\":\"00000000-0000-4000-8002-000000000001\",\"seqId\":\"87\",\"version\":1,\"tuVanVienId\":\"268fa2bc-a8b2-4e91-9d41-01002c3924c6\","
+      }
+    ]
+  },
+  "rawCount": 8
+}

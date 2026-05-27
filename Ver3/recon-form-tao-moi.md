@@ -1,0 +1,233 @@
+- generic [ref=e3]:
+  - link "Bỏ qua đến nội dung chính" [ref=e35] [cursor=pointer]:
+    - /url: "#main-content"
+  - generic [ref=e36]:
+    - complementary [ref=e37]:
+      - generic [ref=e38]:
+        - img [ref=e40]
+        - generic [ref=e43]:
+          - text: Hỗ trợ pháp lý doanh nghiệp
+          - text: Bộ Tư pháp
+      - navigation [ref=e44]:
+        - button "Tổng quan" [ref=e45] [cursor=pointer]:
+          - img [ref=e47]
+          - generic [ref=e52]: Tổng quan
+        - button "Quản lý hỏi đáp pháp lý" [ref=e53] [cursor=pointer]:
+          - img [ref=e55]
+          - generic [ref=e59]: Quản lý hỏi đáp pháp lý
+        - button "Quản lý đào tạo, tập huấn ▶" [ref=e60] [cursor=pointer]:
+          - img [ref=e62]
+          - generic [ref=e65]: Quản lý đào tạo, tập huấn
+          - generic [ref=e66]: ▶
+        - button "Quản lý chuyên gia / tư vấn viên" [ref=e67] [cursor=pointer]:
+          - img [ref=e69]
+          - generic [ref=e72]: Quản lý chuyên gia / tư vấn viên
+        - button "Quản lý vụ việc hỗ trợ pháp lý" [ref=e73] [cursor=pointer]:
+          - img [ref=e75]
+          - generic [ref=e78]: Quản lý vụ việc hỗ trợ pháp lý
+        - button "Quản lý chi trả chi phí" [ref=e79] [cursor=pointer]:
+          - img [ref=e81]
+          - generic [ref=e84]: Quản lý chi trả chi phí
+        - button "Quản lý doanh nghiệp được hỗ trợ" [ref=e85] [cursor=pointer]:
+          - img [ref=e87]
+          - generic [ref=e94]: Quản lý doanh nghiệp được hỗ trợ
+        - button "Đánh giá hiệu quả hỗ trợ pháp lý" [ref=e95] [cursor=pointer]:
+          - img [ref=e97]
+          - generic [ref=e99]: Đánh giá hiệu quả hỗ trợ pháp lý
+        - button "Quản lý thư viện biểu mẫu" [ref=e100] [cursor=pointer]:
+          - img [ref=e102]
+          - generic [ref=e104]: Quản lý thư viện biểu mẫu
+        - button "Quản lý tư vấn ▶" [ref=e105] [cursor=pointer]:
+          - img [ref=e107]
+          - generic [ref=e110]: Quản lý tư vấn
+          - generic [ref=e111]: ▶
+        - button "Quản lý chương trình hỗ trợ pháp lý doanh nghiệp" [ref=e112] [cursor=pointer]:
+          - img [ref=e114]
+          - generic [ref=e116]: Quản lý chương trình hỗ trợ pháp lý doanh nghiệp
+        - button "Báo cáo thống kê" [ref=e117] [cursor=pointer]:
+          - img [ref=e119]
+          - generic [ref=e125]: Báo cáo thống kê
+        - button "Quản trị hệ thống ▶" [ref=e126] [cursor=pointer]:
+          - img [ref=e128]
+          - generic [ref=e131]: Quản trị hệ thống
+          - generic [ref=e132]: ▶
+    - banner [ref=e133]:
+      - button "Thu gọn menu" [ref=e134] [cursor=pointer]:
+        - img [ref=e135]
+      - generic [ref=e136]: Bộ Tư pháp — Cục Bổ trợ tư pháp
+      - generic [ref=e137]:
+        - button "Thông báo" [ref=e138] [cursor=pointer]:
+          - img [ref=e139]
+        - generic [ref=e142] [cursor=pointer]:
+          - generic [ref=e143]: CT
+          - generic [ref=e144]:
+            - generic [ref=e145]: Cán bộ TW
+            - generic [ref=e146]: CB_TW
+    - main [ref=e147]:
+      - generic [ref=e567]:
+        - navigation [ref=e568]:
+          - list [ref=e569]:
+            - listitem [ref=e570]:
+              - link "Trang chủ" [ref=e571] [cursor=pointer]:
+                - /url: /
+            - listitem [ref=e572]: /
+            - listitem [ref=e573]:
+              - link "Chuyên gia / TVV" [ref=e574] [cursor=pointer]:
+                - /url: /chuyen-gia-tvv
+            - listitem [ref=e575]: /
+            - listitem [ref=e576]: Thêm mới TVV
+        - heading "Thêm mới Tư vấn viên" [level=3] [ref=e577]
+        - generic [ref=e580]:
+          - generic [ref=e581]:
+            - generic [ref=e582]:
+              - button "expanded Thông tin cá nhân" [expanded] [ref=e583] [cursor=pointer]:
+                - img "expanded" [ref=e585]:
+                  - img [ref=e586]
+                - generic [ref=e588]: Thông tin cá nhân
+              - generic [ref=e590]:
+                - generic [ref=e592]:
+                  - generic "Ảnh chân dung" [ref=e594]
+                  - 'button "inbox Kéo thả hoặc nhấp để chọn tệp đính kèm Tối đa 1 tệp. Định dạng: .doc, .docx, .xls, .xlsx, .pdf, .jpg, .png. Dung lượng tối đa: 20MB." [ref=e600] [cursor=pointer]':
+                    - generic [ref=e601]:
+                      - paragraph [ref=e602]:
+                        - img "inbox" [ref=e603]:
+                          - img [ref=e604]
+                      - paragraph [ref=e606]: Kéo thả hoặc nhấp để chọn tệp đính kèm
+                      - paragraph [ref=e607]: "Tối đa 1 tệp. Định dạng: .doc, .docx, .xls, .xlsx, .pdf, .jpg, .png. Dung lượng tối đa: 20MB."
+                - generic [ref=e609]:
+                  - generic "Họ tên" [ref=e611]: "* Họ tên"
+                  - textbox "* Họ tên" [ref=e616]:
+                    - /placeholder: Nhập họ tên đầy đủ
+                - generic [ref=e619]:
+                  - generic "Ngày sinh" [ref=e621]: "* Ngày sinh"
+                  - generic [ref=e626]:
+                    - textbox "* Ngày sinh" [ref=e627]:
+                      - /placeholder: Vui lòng chọn
+                    - generic:
+                      - img "calendar":
+                        - img
+                - generic [ref=e629]:
+                  - generic "Giới tính" [ref=e631]: "* Giới tính"
+                  - generic [ref=e635] [cursor=pointer]:
+                    - generic [ref=e636]:
+                      - generic: Vui lòng chọn
+                      - combobox "* Giới tính" [ref=e637]
+                    - img "down" [ref=e639]:
+                      - img [ref=e640]
+                - generic [ref=e643]:
+                  - generic "Số CMND/CCCD" [ref=e645]: "* Số CMND/CCCD"
+                  - textbox "* Số CMND/CCCD" [ref=e650]:
+                    - /placeholder: 9-12 chữ số
+                - generic [ref=e653]:
+                  - generic "Email" [ref=e655]: "* Email"
+                  - textbox "* Email" [ref=e660]:
+                    - /placeholder: email@domain.com
+                - generic [ref=e663]:
+                  - generic "Số điện thoại" [ref=e665]: "* Số điện thoại"
+                  - textbox "* Số điện thoại" [ref=e670]:
+                    - /placeholder: 10-11 chữ số
+                - generic [ref=e673]:
+                  - generic "Địa chỉ" [ref=e675]: "* Địa chỉ"
+                  - textbox "* Địa chỉ" [ref=e680]:
+                    - /placeholder: Địa chỉ liên lạc
+            - generic [ref=e682]:
+              - button "expanded Nghề nghiệp" [expanded] [ref=e683] [cursor=pointer]:
+                - img "expanded" [ref=e685]:
+                  - img [ref=e686]
+                - generic [ref=e688]: Nghề nghiệp
+              - generic [ref=e690]:
+                - generic [ref=e692]:
+                  - generic "Trình độ học vấn" [ref=e694]: "* Trình độ học vấn"
+                  - generic [ref=e698] [cursor=pointer]:
+                    - generic [ref=e699]:
+                      - generic: Vui lòng chọn
+                      - combobox "* Trình độ học vấn" [ref=e700]
+                    - img "down" [ref=e702]:
+                      - img [ref=e703]
+                - generic [ref=e706]:
+                  - generic "Chứng chỉ hành nghề / Chuyên ngành" [ref=e708]
+                  - textbox "Chứng chỉ hành nghề / Chuyên ngành" [ref=e713]:
+                    - /placeholder: "Ví dụ: Luật dân sự"
+                - generic [ref=e716]:
+                  - generic "Số thẻ hành nghề" [ref=e718]
+                  - textbox "Số thẻ hành nghề" [ref=e723]:
+                    - /placeholder: Số thẻ (nếu có)
+                - generic [ref=e726]:
+                  - generic "Kinh nghiệm tư vấn" [ref=e728]
+                  - generic [ref=e732]:
+                    - textbox "Kinh nghiệm tư vấn" [ref=e733]:
+                      - /placeholder: Mô tả kinh nghiệm (tối đa 5000 ký tự)
+                    - generic:
+                      - generic: 0 / 5000
+            - generic [ref=e734]:
+              - button "expanded Tổ chức & Mạng lưới" [expanded] [ref=e735] [cursor=pointer]:
+                - img "expanded" [ref=e737]:
+                  - img [ref=e738]
+                - generic [ref=e740]: Tổ chức & Mạng lưới
+              - generic [ref=e742]:
+                - generic [ref=e744]:
+                  - generic "Tổ chức hành nghề chính" [ref=e746]: "* Tổ chức hành nghề chính"
+                  - generic [ref=e750]:
+                    - generic [ref=e751]:
+                      - generic: Tìm kiếm tổ chức tư vấn...
+                      - combobox "* Tổ chức hành nghề chính" [ref=e752]
+                    - img "down" [ref=e754]:
+                      - img [ref=e755]
+                - generic [ref=e758]:
+                  - generic "Tổ chức đối tác" [ref=e760]
+                  - generic [ref=e764]:
+                    - generic [ref=e765]:
+                      - generic:
+                        - generic: Chọn tổ chức đối tác (có thể chọn nhiều)
+                      - combobox "Tổ chức đối tác" [ref=e767]
+                    - img "down" [ref=e769]:
+                      - img [ref=e770]
+                - generic [ref=e773]:
+                  - generic "Lĩnh vực pháp luật" [ref=e775]: "* Lĩnh vực pháp luật"
+                  - generic [ref=e779]:
+                    - generic [ref=e780]:
+                      - generic:
+                        - generic: Chọn lĩnh vực hoạt động
+                      - combobox "* Lĩnh vực pháp luật" [ref=e782]
+                    - img "down" [ref=e784]:
+                      - img [ref=e785]
+                - generic [ref=e788]:
+                  - generic "Địa bàn hoạt động" [ref=e790]
+                  - generic [ref=e794]:
+                    - generic [ref=e795]:
+                      - generic:
+                        - generic: Chọn tỉnh/thành phố hoạt động
+                      - combobox "Địa bàn hoạt động" [ref=e797]
+                    - img "down" [ref=e799]:
+                      - img [ref=e800]
+            - generic [ref=e802]:
+              - button "expanded File đính kèm" [expanded] [ref=e803] [cursor=pointer]:
+                - img "expanded" [ref=e805]:
+                  - img [ref=e806]
+                - generic [ref=e808]: File đính kèm
+              - generic [ref=e812]:
+                - generic "File đính kèm (Bằng cấp / Chứng chỉ)" [ref=e814]
+                - 'button "inbox Kéo thả hoặc nhấp để chọn tệp đính kèm Tối đa 10 tệp. Định dạng: .doc, .docx, .xls, .xlsx, .pdf, .jpg, .png. Dung lượng tối đa: 20MB." [ref=e820] [cursor=pointer]':
+                  - generic [ref=e821]:
+                    - paragraph [ref=e822]:
+                      - img "inbox" [ref=e823]:
+                        - img [ref=e824]
+                    - paragraph [ref=e826]: Kéo thả hoặc nhấp để chọn tệp đính kèm
+                    - paragraph [ref=e827]: "Tối đa 10 tệp. Định dạng: .doc, .docx, .xls, .xlsx, .pdf, .jpg, .png. Dung lượng tối đa: 20MB."
+            - generic [ref=e828]:
+              - button "expanded Ghi chú" [expanded] [ref=e829] [cursor=pointer]:
+                - img "expanded" [ref=e831]:
+                  - img [ref=e832]
+                - generic [ref=e834]: Ghi chú
+              - generic [ref=e838]:
+                - generic "Ghi chú" [ref=e840]
+                - generic [ref=e844]:
+                  - textbox "Ghi chú" [ref=e845]:
+                    - /placeholder: Thông tin bổ sung (tùy chọn, tối đa 5000 ký tự)
+                  - generic:
+                    - generic: 0 / 5000
+          - generic [ref=e846]:
+            - button "Hủy" [ref=e847] [cursor=pointer]:
+              - generic [ref=e848]: Hủy
+            - button "Lưu" [ref=e849] [cursor=pointer]:
+              - generic [ref=e850]: Lưu

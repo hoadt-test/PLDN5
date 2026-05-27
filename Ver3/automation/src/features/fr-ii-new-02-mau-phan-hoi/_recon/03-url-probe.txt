@@ -1,0 +1,7 @@
+/quan-tri/cau-hinh	200	http://103.172.236.130:3000/login	Hệ thống Hỗ trợ Pháp lý Doanh nghiệp	
+/quan-tri-he-thong/cau-hinh	200	http://103.172.236.130:3000/login	Hệ thống Hỗ trợ Pháp lý Doanh nghiệp	
+/admin/cau-hinh	200	http://103.172.236.130:3000/login	Hệ thống Hỗ trợ Pháp lý Doanh nghiệp	
+/cau-hinh	200	http://103.172.236.130:3000/login	Hệ thống Hỗ trợ Pháp lý Doanh nghiệp	
+/quan-tri-he-thong	200	http://103.172.236.130:3000/login	Hệ thống Hỗ trợ Pháp lý Doanh nghiệp	
+/admin	200	http://103.172.236.130:3000/login	Hệ thống Hỗ trợ Pháp lý Doanh nghiệp	
+/admin	ERROR	page.content: Target page, context or browser has been closed

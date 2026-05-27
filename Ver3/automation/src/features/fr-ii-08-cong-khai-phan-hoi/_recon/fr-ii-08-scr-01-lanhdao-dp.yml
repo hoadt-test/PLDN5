@@ -1,0 +1,571 @@
+- generic [ref=e3]:
+  - link "Bỏ qua đến nội dung chính" [ref=e54] [cursor=pointer]:
+    - /url: "#main-content"
+  - generic [ref=e55]:
+    - complementary [ref=e56]:
+      - generic [ref=e57]:
+        - img [ref=e59]
+        - generic [ref=e62]:
+          - text: Hỗ trợ pháp lý doanh nghiệp
+          - text: Bộ Tư pháp
+      - navigation [ref=e63]:
+        - button "Tổng quan" [ref=e64]:
+          - img [ref=e66]
+          - generic [ref=e71]: Tổng quan
+        - button "Quản lý hỏi đáp pháp lý" [active] [ref=e72] [cursor=pointer]:
+          - img [ref=e74]
+          - generic [ref=e78]: Quản lý hỏi đáp pháp lý
+        - button "Quản lý đào tạo, tập huấn ▶" [ref=e79] [cursor=pointer]:
+          - img [ref=e81]
+          - generic [ref=e84]: Quản lý đào tạo, tập huấn
+          - generic [ref=e85]: ▶
+        - button "Quản lý chuyên gia / tư vấn viên" [ref=e86] [cursor=pointer]:
+          - img [ref=e88]
+          - generic [ref=e91]: Quản lý chuyên gia / tư vấn viên
+        - button "Quản lý vụ việc hỗ trợ pháp lý" [ref=e92] [cursor=pointer]:
+          - img [ref=e94]
+          - generic [ref=e97]: Quản lý vụ việc hỗ trợ pháp lý
+        - button "Quản lý chi trả chi phí" [ref=e98] [cursor=pointer]:
+          - img [ref=e100]
+          - generic [ref=e103]: Quản lý chi trả chi phí
+        - button "Quản lý doanh nghiệp được hỗ trợ" [ref=e104] [cursor=pointer]:
+          - img [ref=e106]
+          - generic [ref=e113]: Quản lý doanh nghiệp được hỗ trợ
+        - button "Đánh giá hiệu quả hỗ trợ pháp lý" [ref=e114] [cursor=pointer]:
+          - img [ref=e116]
+          - generic [ref=e118]: Đánh giá hiệu quả hỗ trợ pháp lý
+        - button "Quản lý thư viện biểu mẫu" [ref=e119]:
+          - img [ref=e121]
+          - generic [ref=e123]: Quản lý thư viện biểu mẫu
+        - button "Quản lý tư vấn ▶" [ref=e124] [cursor=pointer]:
+          - img [ref=e126]
+          - generic [ref=e129]: Quản lý tư vấn
+          - generic [ref=e130]: ▶
+        - button "Quản lý chương trình hỗ trợ pháp lý doanh nghiệp" [ref=e131] [cursor=pointer]:
+          - img [ref=e133]
+          - generic [ref=e135]: Quản lý chương trình hỗ trợ pháp lý doanh nghiệp
+        - button "Báo cáo thống kê" [ref=e136] [cursor=pointer]:
+          - img [ref=e138]
+          - generic [ref=e144]: Báo cáo thống kê
+        - button "Quản trị hệ thống ▶" [ref=e145] [cursor=pointer]:
+          - img [ref=e147]
+          - generic [ref=e150]: Quản trị hệ thống
+          - generic [ref=e151]: ▶
+    - banner [ref=e152]:
+      - button "Thu gọn menu" [ref=e153] [cursor=pointer]:
+        - img [ref=e154]
+      - generic [ref=e155]: Bộ Tư pháp — Cục Bổ trợ tư pháp
+      - generic [ref=e156]:
+        - button "Thông báo" [ref=e157] [cursor=pointer]:
+          - img [ref=e158]
+          - generic [ref=e161]: "8"
+        - generic [ref=e162] [cursor=pointer]:
+          - generic [ref=e163]: LĐ
+          - generic [ref=e164]:
+            - generic [ref=e165]: Lãnh đạo ĐP
+            - generic [ref=e166]: LANH_DAO_DP
+    - main [ref=e167]:
+      - generic [ref=e229]:
+        - heading "Quản lý hỏi đáp" [level=4] [ref=e230]
+        - generic [ref=e232]:
+          - generic [ref=e235]:
+            - generic "Từ khóa" [ref=e237]
+            - textbox "Từ khóa" [ref=e242]:
+              - /placeholder: Nhập từ khóa tìm kiếm...
+          - generic [ref=e246]:
+            - generic "Lĩnh vực PL" [ref=e248]
+            - generic [ref=e252] [cursor=pointer]:
+              - generic [ref=e253]:
+                - generic: Chọn lĩnh vực pl
+                - combobox "Lĩnh vực PL" [ref=e254]
+              - img "down" [ref=e256]:
+                - img [ref=e257]
+          - generic [ref=e261]:
+            - generic "Trạng thái" [ref=e263]
+            - generic [ref=e267] [cursor=pointer]:
+              - generic [ref=e268]:
+                - generic: Chọn trạng thái
+                - combobox "Trạng thái" [ref=e269]
+              - img "down" [ref=e271]:
+                - img [ref=e272]
+          - generic [ref=e276]:
+            - generic "Kênh tiếp nhận" [ref=e278]
+            - generic [ref=e282] [cursor=pointer]:
+              - generic [ref=e283]:
+                - generic: Chọn kênh tiếp nhận
+                - combobox "Kênh tiếp nhận" [ref=e284]
+              - img "down" [ref=e286]:
+                - img [ref=e287]
+          - generic [ref=e291]:
+            - generic "Từ ngày" [ref=e293]
+            - generic [ref=e298]:
+              - textbox "Chọn từ ngày" [ref=e299]
+              - generic:
+                - img "calendar":
+                  - img
+          - generic [ref=e302]:
+            - generic "Đến ngày" [ref=e304]
+            - generic [ref=e309]:
+              - textbox "Chọn đến ngày" [ref=e310]
+              - generic:
+                - img "calendar":
+                  - img
+          - generic [ref=e319]:
+            - button "search Tìm kiếm" [ref=e321] [cursor=pointer]:
+              - img "search" [ref=e323]:
+                - img [ref=e324]
+              - generic [ref=e326]: Tìm kiếm
+            - button "clear Xóa bộ lọc" [ref=e328] [cursor=pointer]:
+              - img "clear" [ref=e330]:
+                - img [ref=e331]
+              - generic [ref=e333]: Xóa bộ lọc
+        - generic [ref=e334]:
+          - tablist [ref=e335]:
+            - generic [ref=e337]:
+              - tab "Tất cả" [selected] [ref=e339] [cursor=pointer]
+              - tab "Mới" [ref=e341] [cursor=pointer]
+              - tab "Đang xử lý" [ref=e343] [cursor=pointer]
+              - tab "Chờ phê duyệt" [ref=e345] [cursor=pointer]
+              - tab "Đã duyệt" [ref=e347] [cursor=pointer]
+              - tab "Công khai" [ref=e349] [cursor=pointer]
+              - tab "Hoàn thành" [ref=e351] [cursor=pointer]
+          - generic:
+            - generic:
+              - tabpanel "Tất cả"
+        - generic [ref=e354]:
+          - button "reload Làm mới" [ref=e359] [cursor=pointer]:
+            - img "reload" [ref=e361]:
+              - img [ref=e362]
+            - generic [ref=e364]: Làm mới
+          - generic [ref=e367]:
+            - generic [ref=e369]:
+              - table [ref=e371]:
+                - rowgroup [ref=e383]:
+                  - row "Mã HD Tiêu đề / Nội dung Lĩnh vực PL Người gửi Kênh Trạng thái SLA / Thời hạn Ngày tạo Hành động" [ref=e384]:
+                    - columnheader "Mã HD" [ref=e385]: Mã HD
+                    - columnheader "Tiêu đề / Nội dung" [ref=e387]: Tiêu đề / Nội dung
+                    - columnheader "Lĩnh vực PL" [ref=e389]: Lĩnh vực PL
+                    - columnheader "Người gửi" [ref=e391]: Người gửi
+                    - columnheader "Kênh" [ref=e393]: Kênh
+                    - columnheader "Trạng thái" [ref=e395]: Trạng thái
+                    - columnheader "SLA / Thời hạn" [ref=e397]: SLA / Thời hạn
+                    - columnheader "Ngày tạo" [ref=e399] [cursor=pointer]:
+                      - generic [ref=e400]:
+                        - generic [ref=e401]: Ngày tạo
+                        - generic [ref=e403]:
+                          - img [ref=e404]:
+                            - img [ref=e405]
+                          - img [ref=e407]:
+                            - img [ref=e408]
+                    - columnheader "Hành động" [ref=e411]: Hành động
+                    - columnheader [ref=e413]
+              - table [ref=e415]:
+                - rowgroup [ref=e426]:
+                  - generic [ref=e427]:
+                    - generic [ref=e428]: Ngày tạo
+                    - generic [ref=e430]:
+                      - img [ref=e431]:
+                        - img [ref=e432]
+                      - img [ref=e434]:
+                        - img [ref=e435]
+                  - row "HD-20260419-005 Auto auto_M7_UI_TIEP_NHAN_01_1776583599717 Dân sự - Dịch vụ công Mới Còn 10 ngày LV 19/04/2026 14:26 eye" [ref=e437]:
+                    - cell "HD-20260419-005" [ref=e438]:
+                      - link "HD-20260419-005" [ref=e439] [cursor=pointer]:
+                        - /url: /hoi-dap/ff4cda1a-0a30-4927-a79f-6dab3d399752
+                    - cell "Auto auto_M7_UI_TIEP_NHAN_01_1776583599717" [ref=e440]:
+                      - generic [ref=e441]: Auto auto_M7_UI_TIEP_NHAN_01_1776583599717
+                    - cell "Dân sự" [ref=e442]
+                    - cell "-" [ref=e443]
+                    - cell "Dịch vụ công" [ref=e444]:
+                      - generic [ref=e445]: Dịch vụ công
+                    - cell "Mới" [ref=e446]:
+                      - generic [ref=e447]: Mới
+                    - cell "Còn 10 ngày LV" [ref=e449]:
+                      - generic "0% thời hạn đã dùng" [ref=e450]: Còn 10 ngày LV
+                    - cell "19/04/2026 14:26" [ref=e451]
+                    - cell "eye" [ref=e452]:
+                      - button "eye" [ref=e455] [cursor=pointer]:
+                        - img "eye" [ref=e457]:
+                          - img [ref=e458]
+                  - row "HD-20260419-004 Auto auto_M7_UI_TIEP_NHAN_01_1776583566634 Dân sự - Dịch vụ công Mới Còn 10 ngày LV 19/04/2026 14:26 eye" [ref=e460]:
+                    - cell "HD-20260419-004" [ref=e461]:
+                      - link "HD-20260419-004" [ref=e462] [cursor=pointer]:
+                        - /url: /hoi-dap/03416493-1c5f-4d1d-bf51-09b1fc11fa74
+                    - cell "Auto auto_M7_UI_TIEP_NHAN_01_1776583566634" [ref=e463]:
+                      - generic [ref=e464]: Auto auto_M7_UI_TIEP_NHAN_01_1776583566634
+                    - cell "Dân sự" [ref=e465]
+                    - cell "-" [ref=e466]
+                    - cell "Dịch vụ công" [ref=e467]:
+                      - generic [ref=e468]: Dịch vụ công
+                    - cell "Mới" [ref=e469]:
+                      - generic [ref=e470]: Mới
+                    - cell "Còn 10 ngày LV" [ref=e472]:
+                      - generic "0% thời hạn đã dùng" [ref=e473]: Còn 10 ngày LV
+                    - cell "19/04/2026 14:26" [ref=e474]
+                    - cell "eye" [ref=e475]:
+                      - button "eye" [ref=e478] [cursor=pointer]:
+                        - img "eye" [ref=e480]:
+                          - img [ref=e481]
+                  - row "HD-20260419-003 Auto auto_M2_UI_CREATE_01_1776583545942 Dân sự - Dịch vụ công Mới Còn 10 ngày LV 19/04/2026 14:25 eye" [ref=e483]:
+                    - cell "HD-20260419-003" [ref=e484]:
+                      - link "HD-20260419-003" [ref=e485] [cursor=pointer]:
+                        - /url: /hoi-dap/cc14acfc-3586-4b79-aaf0-3f176d210f19
+                    - cell "Auto auto_M2_UI_CREATE_01_1776583545942" [ref=e486]:
+                      - generic [ref=e487]: Auto auto_M2_UI_CREATE_01_1776583545942
+                    - cell "Dân sự" [ref=e488]
+                    - cell "-" [ref=e489]
+                    - cell "Dịch vụ công" [ref=e490]:
+                      - generic [ref=e491]: Dịch vụ công
+                    - cell "Mới" [ref=e492]:
+                      - generic [ref=e493]: Mới
+                    - cell "Còn 10 ngày LV" [ref=e495]:
+                      - generic "0% thời hạn đã dùng" [ref=e496]: Còn 10 ngày LV
+                    - cell "19/04/2026 14:25" [ref=e497]
+                    - cell "eye" [ref=e498]:
+                      - button "eye" [ref=e501] [cursor=pointer]:
+                        - img "eye" [ref=e503]:
+                          - img [ref=e504]
+                  - row "HD-20260419-002 Auto auto_M2_UI_CREATE_01_1776583313213 Dân sự - Dịch vụ công Mới Còn 10 ngày LV 19/04/2026 14:21 eye" [ref=e506]:
+                    - cell "HD-20260419-002" [ref=e507]:
+                      - link "HD-20260419-002" [ref=e508] [cursor=pointer]:
+                        - /url: /hoi-dap/275a00d6-17d5-47b1-9e5e-9ee2de4e6e45
+                    - cell "Auto auto_M2_UI_CREATE_01_1776583313213" [ref=e509]:
+                      - generic [ref=e510]: Auto auto_M2_UI_CREATE_01_1776583313213
+                    - cell "Dân sự" [ref=e511]
+                    - cell "-" [ref=e512]
+                    - cell "Dịch vụ công" [ref=e513]:
+                      - generic [ref=e514]: Dịch vụ công
+                    - cell "Mới" [ref=e515]:
+                      - generic [ref=e516]: Mới
+                    - cell "Còn 10 ngày LV" [ref=e518]:
+                      - generic "0% thời hạn đã dùng" [ref=e519]: Còn 10 ngày LV
+                    - cell "19/04/2026 14:21" [ref=e520]
+                    - cell "eye" [ref=e521]:
+                      - button "eye" [ref=e524] [cursor=pointer]:
+                        - img "eye" [ref=e526]:
+                          - img [ref=e527]
+                  - row "HD-20260419-001 Auto auto_M2_UI_CREATE_01_1776583292511 Dân sự - Dịch vụ công Mới Còn 10 ngày LV 19/04/2026 14:21 eye" [ref=e529]:
+                    - cell "HD-20260419-001" [ref=e530]:
+                      - link "HD-20260419-001" [ref=e531] [cursor=pointer]:
+                        - /url: /hoi-dap/25cb14af-da9b-4361-a35b-015fd3bd284c
+                    - cell "Auto auto_M2_UI_CREATE_01_1776583292511" [ref=e532]:
+                      - generic [ref=e533]: Auto auto_M2_UI_CREATE_01_1776583292511
+                    - cell "Dân sự" [ref=e534]
+                    - cell "-" [ref=e535]
+                    - cell "Dịch vụ công" [ref=e536]:
+                      - generic [ref=e537]: Dịch vụ công
+                    - cell "Mới" [ref=e538]:
+                      - generic [ref=e539]: Mới
+                    - cell "Còn 10 ngày LV" [ref=e541]:
+                      - generic "0% thời hạn đã dùng" [ref=e542]: Còn 10 ngày LV
+                    - cell "19/04/2026 14:21" [ref=e543]
+                    - cell "eye" [ref=e544]:
+                      - button "eye" [ref=e547] [cursor=pointer]:
+                        - img "eye" [ref=e549]:
+                          - img [ref=e550]
+                  - row "HD-20260417-014 QA-R2 HD-034 Use Mau Hành chính QA Trực tiếp Đang xử lý Còn 10 ngày LV 17/04/2026 15:05 eye" [ref=e552]:
+                    - cell "HD-20260417-014" [ref=e553]:
+                      - link "HD-20260417-014" [ref=e554] [cursor=pointer]:
+                        - /url: /hoi-dap/dd11eb4c-33ef-4050-bf74-a9f6d80307a4
+                    - cell "QA-R2 HD-034 Use Mau" [ref=e555]:
+                      - generic [ref=e556]: QA-R2 HD-034 Use Mau
+                    - cell "Hành chính" [ref=e557]
+                    - cell "QA" [ref=e558]
+                    - cell "Trực tiếp" [ref=e559]:
+                      - generic [ref=e560]: Trực tiếp
+                    - cell "Đang xử lý" [ref=e561]:
+                      - generic [ref=e562]: Đang xử lý
+                    - cell "Còn 10 ngày LV" [ref=e564]:
+                      - generic "0% thời hạn đã dùng" [ref=e565]: Còn 10 ngày LV
+                    - cell "17/04/2026 15:05" [ref=e566]
+                    - cell "eye" [ref=e567]:
+                      - button "eye" [ref=e570] [cursor=pointer]:
+                        - img "eye" [ref=e572]:
+                          - img [ref=e573]
+                  - row "HD-20260417-013 QA-R2 HD-031 Goi Y CB Hành chính QA Trực tiếp Mới Còn 10 ngày LV 17/04/2026 15:03 eye" [ref=e575]:
+                    - cell "HD-20260417-013" [ref=e576]:
+                      - link "HD-20260417-013" [ref=e577] [cursor=pointer]:
+                        - /url: /hoi-dap/0d4e5bef-bc28-4b1d-95bc-3ab52d17f1df
+                    - cell "QA-R2 HD-031 Goi Y CB" [ref=e578]:
+                      - generic [ref=e579]: QA-R2 HD-031 Goi Y CB
+                    - cell "Hành chính" [ref=e580]
+                    - cell "QA" [ref=e581]
+                    - cell "Trực tiếp" [ref=e582]:
+                      - generic [ref=e583]: Trực tiếp
+                    - cell "Mới" [ref=e584]:
+                      - generic [ref=e585]: Mới
+                    - cell "Còn 10 ngày LV" [ref=e587]:
+                      - generic "0% thời hạn đã dùng" [ref=e588]: Còn 10 ngày LV
+                    - cell "17/04/2026 15:03" [ref=e589]
+                    - cell "eye" [ref=e590]:
+                      - button "eye" [ref=e593] [cursor=pointer]:
+                        - img "eye" [ref=e595]:
+                          - img [ref=e596]
+                  - 'row "HD-20260417-012 QA-R2 HD-029 BUG: NHT creates Hành chính NHT Cổng PLQG Mới Còn 10 ngày LV 17/04/2026 15:03 eye" [ref=e598]':
+                    - cell "HD-20260417-012" [ref=e599]:
+                      - link "HD-20260417-012" [ref=e600] [cursor=pointer]:
+                        - /url: /hoi-dap/f5b17b14-a11e-4d75-9131-7129a5b9ee27
+                    - 'cell "QA-R2 HD-029 BUG: NHT creates" [ref=e601]':
+                      - generic [ref=e602]: "QA-R2 HD-029 BUG: NHT creates"
+                    - cell "Hành chính" [ref=e603]
+                    - cell "NHT" [ref=e604]
+                    - cell "Cổng PLQG" [ref=e605]:
+                      - generic [ref=e606]: Cổng PLQG
+                    - cell "Mới" [ref=e607]:
+                      - generic [ref=e608]: Mới
+                    - cell "Còn 10 ngày LV" [ref=e610]:
+                      - generic "0% thời hạn đã dùng" [ref=e611]: Còn 10 ngày LV
+                    - cell "17/04/2026 15:03" [ref=e612]
+                    - cell "eye" [ref=e613]:
+                      - button "eye" [ref=e616] [cursor=pointer]:
+                        - img "eye" [ref=e618]:
+                          - img [ref=e619]
+                  - row "HD-20260417-011 QA-R2 HD-027 DN API create Hành chính DN User Test Cổng PLQG Mới Còn 10 ngày LV 17/04/2026 15:03 eye" [ref=e621]:
+                    - cell "HD-20260417-011" [ref=e622]:
+                      - link "HD-20260417-011" [ref=e623] [cursor=pointer]:
+                        - /url: /hoi-dap/67caca55-9ead-4159-8ccb-35bbf9f8af0b
+                    - cell "QA-R2 HD-027 DN API create" [ref=e624]:
+                      - generic [ref=e625]: QA-R2 HD-027 DN API create
+                    - cell "Hành chính" [ref=e626]
+                    - cell "DN User Test" [ref=e627]
+                    - cell "Cổng PLQG" [ref=e628]:
+                      - generic [ref=e629]: Cổng PLQG
+                    - cell "Mới" [ref=e630]:
+                      - generic [ref=e631]: Mới
+                    - cell "Còn 10 ngày LV" [ref=e633]:
+                      - generic "0% thời hạn đã dùng" [ref=e634]: Còn 10 ngày LV
+                    - cell "17/04/2026 15:03" [ref=e635]
+                    - cell "eye" [ref=e636]:
+                      - button "eye" [ref=e639] [cursor=pointer]:
+                        - img "eye" [ref=e641]:
+                          - img [ref=e642]
+                  - row "HD-20260417-010 t Hành chính x Trực tiếp Mới Còn 10 ngày LV 17/04/2026 15:02 eye" [ref=e644]:
+                    - cell "HD-20260417-010" [ref=e645]:
+                      - link "HD-20260417-010" [ref=e646] [cursor=pointer]:
+                        - /url: /hoi-dap/780b77d6-e0f8-486a-94be-39607333f00d
+                    - cell "t" [ref=e647]:
+                      - generic [ref=e648]: t
+                    - cell "Hành chính" [ref=e649]
+                    - cell "x" [ref=e650]
+                    - cell "Trực tiếp" [ref=e651]:
+                      - generic [ref=e652]: Trực tiếp
+                    - cell "Mới" [ref=e653]:
+                      - generic [ref=e654]: Mới
+                    - cell "Còn 10 ngày LV" [ref=e656]:
+                      - generic "0% thời hạn đã dùng" [ref=e657]: Còn 10 ngày LV
+                    - cell "17/04/2026 15:02" [ref=e658]
+                    - cell "eye" [ref=e659]:
+                      - button "eye" [ref=e662] [cursor=pointer]:
+                        - img "eye" [ref=e664]:
+                          - img [ref=e665]
+                  - 'row "HD-20260417-009 QA-R2 HD-024 BUG: QTHT can create Hành chính Q Trực tiếp Mới Còn 10 ngày LV 17/04/2026 15:01 eye" [ref=e667]':
+                    - cell "HD-20260417-009" [ref=e668]:
+                      - link "HD-20260417-009" [ref=e669] [cursor=pointer]:
+                        - /url: /hoi-dap/8ea0f52e-58ee-48f3-934c-e5fd5dddd560
+                    - 'cell "QA-R2 HD-024 BUG: QTHT can create" [ref=e670]':
+                      - generic [ref=e671]: "QA-R2 HD-024 BUG: QTHT can create"
+                    - cell "Hành chính" [ref=e672]
+                    - cell "Q" [ref=e673]
+                    - cell "Trực tiếp" [ref=e674]:
+                      - generic [ref=e675]: Trực tiếp
+                    - cell "Mới" [ref=e676]:
+                      - generic [ref=e677]: Mới
+                    - cell "Còn 10 ngày LV" [ref=e679]:
+                      - generic "0% thời hạn đã dùng" [ref=e680]: Còn 10 ngày LV
+                    - cell "17/04/2026 15:01" [ref=e681]
+                    - cell "eye" [ref=e682]:
+                      - button "eye" [ref=e685] [cursor=pointer]:
+                        - img "eye" [ref=e687]:
+                          - img [ref=e688]
+                  - row "HD-20260417-008 QTHT try create Hành chính Q Trực tiếp Mới Còn 10 ngày LV 17/04/2026 15:01 eye" [ref=e690]:
+                    - cell "HD-20260417-008" [ref=e691]:
+                      - link "HD-20260417-008" [ref=e692] [cursor=pointer]:
+                        - /url: /hoi-dap/51068360-9d7e-4599-8320-576d4ce138a2
+                    - cell "QTHT try create" [ref=e693]:
+                      - generic [ref=e694]: QTHT try create
+                    - cell "Hành chính" [ref=e695]
+                    - cell "Q" [ref=e696]
+                    - cell "Trực tiếp" [ref=e697]:
+                      - generic [ref=e698]: Trực tiếp
+                    - cell "Mới" [ref=e699]:
+                      - generic [ref=e700]: Mới
+                    - cell "Còn 10 ngày LV" [ref=e702]:
+                      - generic "0% thời hạn đã dùng" [ref=e703]: Còn 10 ngày LV
+                    - cell "17/04/2026 15:01" [ref=e704]
+                    - cell "eye" [ref=e705]:
+                      - button "eye" [ref=e708] [cursor=pointer]:
+                        - img "eye" [ref=e710]:
+                          - img [ref=e711]
+                  - row "HD-20260417-007 QA-R2 HD-023 Attach Test Hành chính QA Auto Trực tiếp Đang xử lý Còn 10 ngày LV 17/04/2026 15:00 eye" [ref=e713]:
+                    - cell "HD-20260417-007" [ref=e714]:
+                      - link "HD-20260417-007" [ref=e715] [cursor=pointer]:
+                        - /url: /hoi-dap/6472b698-1453-456f-a8bf-c67da2fbf5ad
+                    - cell "QA-R2 HD-023 Attach Test" [ref=e716]:
+                      - generic [ref=e717]: QA-R2 HD-023 Attach Test
+                    - cell "Hành chính" [ref=e718]
+                    - cell "QA Auto" [ref=e719]
+                    - cell "Trực tiếp" [ref=e720]:
+                      - generic [ref=e721]: Trực tiếp
+                    - cell "Đang xử lý" [ref=e722]:
+                      - generic [ref=e723]: Đang xử lý
+                    - cell "Còn 10 ngày LV" [ref=e725]:
+                      - generic "0% thời hạn đã dùng" [ref=e726]: Còn 10 ngày LV
+                    - cell "17/04/2026 15:00" [ref=e727]
+                    - cell "eye" [ref=e728]:
+                      - button "eye" [ref=e731] [cursor=pointer]:
+                        - img "eye" [ref=e733]:
+                          - img [ref=e734]
+                  - row "HD-20260417-006 QA-R2 HD-018 Cancel MOI Hành chính QA Auto Trực tiếp Mới Còn 10 ngày LV 17/04/2026 14:57 eye" [ref=e736]:
+                    - cell "HD-20260417-006" [ref=e737]:
+                      - link "HD-20260417-006" [ref=e738] [cursor=pointer]:
+                        - /url: /hoi-dap/60d731cb-9fa5-48d0-a938-bbafb07eb2ef
+                    - cell "QA-R2 HD-018 Cancel MOI" [ref=e739]:
+                      - generic [ref=e740]: QA-R2 HD-018 Cancel MOI
+                    - cell "Hành chính" [ref=e741]
+                    - cell "QA Auto" [ref=e742]
+                    - cell "Trực tiếp" [ref=e743]:
+                      - generic [ref=e744]: Trực tiếp
+                    - cell "Mới" [ref=e745]:
+                      - generic [ref=e746]: Mới
+                    - cell "Còn 10 ngày LV" [ref=e748]:
+                      - generic "0% thời hạn đã dùng" [ref=e749]: Còn 10 ngày LV
+                    - cell "17/04/2026 14:57" [ref=e750]
+                    - cell "eye" [ref=e751]:
+                      - button "eye" [ref=e754] [cursor=pointer]:
+                        - img "eye" [ref=e756]:
+                          - img [ref=e757]
+                  - row "HD-20260417-005 QA-R2 HD-013 Reject Test Hành chính QA Auto Trực tiếp Đang xử lý Còn 10 ngày LV 17/04/2026 14:55 eye" [ref=e759]:
+                    - cell "HD-20260417-005" [ref=e760]:
+                      - link "HD-20260417-005" [ref=e761] [cursor=pointer]:
+                        - /url: /hoi-dap/2ed3cc6d-edbb-4131-adae-8a693a776d7a
+                    - cell "QA-R2 HD-013 Reject Test" [ref=e762]:
+                      - generic [ref=e763]: QA-R2 HD-013 Reject Test
+                    - cell "Hành chính" [ref=e764]
+                    - cell "QA Auto" [ref=e765]
+                    - cell "Trực tiếp" [ref=e766]:
+                      - generic [ref=e767]: Trực tiếp
+                    - cell "Đang xử lý" [ref=e768]:
+                      - generic [ref=e769]: Đang xử lý
+                    - cell "Còn 10 ngày LV" [ref=e771]:
+                      - generic "0% thời hạn đã dùng" [ref=e772]: Còn 10 ngày LV
+                    - cell "17/04/2026 14:55" [ref=e773]
+                    - cell "eye" [ref=e774]:
+                      - button "eye" [ref=e777] [cursor=pointer]:
+                        - img "eye" [ref=e779]:
+                          - img [ref=e780]
+                  - row "HD-20260417-004 QA-R2 Batch Approve B Hành chính QA Auto Trực tiếp Đã duyệt Còn 10 ngày LV 17/04/2026 14:53 eye" [ref=e782]:
+                    - cell "HD-20260417-004" [ref=e783]:
+                      - link "HD-20260417-004" [ref=e784] [cursor=pointer]:
+                        - /url: /hoi-dap/952f4c02-9a0c-4da3-8a01-936110ee9758
+                    - cell "QA-R2 Batch Approve B" [ref=e785]:
+                      - generic [ref=e786]: QA-R2 Batch Approve B
+                    - cell "Hành chính" [ref=e787]
+                    - cell "QA Auto" [ref=e788]
+                    - cell "Trực tiếp" [ref=e789]:
+                      - generic [ref=e790]: Trực tiếp
+                    - cell "Đã duyệt" [ref=e791]:
+                      - generic [ref=e792]: Đã duyệt
+                    - cell "Còn 10 ngày LV" [ref=e794]:
+                      - generic "0% thời hạn đã dùng" [ref=e795]: Còn 10 ngày LV
+                    - cell "17/04/2026 14:53" [ref=e796]
+                    - cell "eye" [ref=e797]:
+                      - button "eye" [ref=e800] [cursor=pointer]:
+                        - img "eye" [ref=e802]:
+                          - img [ref=e803]
+                  - row "HD-20260417-003 QA-R2 Batch Approve A Hành chính QA Auto Trực tiếp Đã duyệt Còn 10 ngày LV 17/04/2026 14:53 eye" [ref=e805]:
+                    - cell "HD-20260417-003" [ref=e806]:
+                      - link "HD-20260417-003" [ref=e807] [cursor=pointer]:
+                        - /url: /hoi-dap/1fe9da34-5d65-442c-aee7-79923092d180
+                    - cell "QA-R2 Batch Approve A" [ref=e808]:
+                      - generic [ref=e809]: QA-R2 Batch Approve A
+                    - cell "Hành chính" [ref=e810]
+                    - cell "QA Auto" [ref=e811]
+                    - cell "Trực tiếp" [ref=e812]:
+                      - generic [ref=e813]: Trực tiếp
+                    - cell "Đã duyệt" [ref=e814]:
+                      - generic [ref=e815]: Đã duyệt
+                    - cell "Còn 10 ngày LV" [ref=e817]:
+                      - generic "0% thời hạn đã dùng" [ref=e818]: Còn 10 ngày LV
+                    - cell "17/04/2026 14:53" [ref=e819]
+                    - cell "eye" [ref=e820]:
+                      - button "eye" [ref=e823] [cursor=pointer]:
+                        - img "eye" [ref=e825]:
+                          - img [ref=e826]
+                  - 'row "HD-20260417-002 QA-R2 HD-003: Câu hỏi test tạo mới hợp lệ Hành chính Nguyễn Văn A Trực tiếp Đã duyệt Còn 10 ngày LV 17/04/2026 14:50 eye" [ref=e828]':
+                    - cell "HD-20260417-002" [ref=e829]:
+                      - link "HD-20260417-002" [ref=e830] [cursor=pointer]:
+                        - /url: /hoi-dap/babd1c5c-ad91-41f7-a534-1c5301ad203d
+                    - 'cell "QA-R2 HD-003: Câu hỏi test tạo mới hợp lệ" [ref=e831]':
+                      - generic [ref=e832]: "QA-R2 HD-003: Câu hỏi test tạo mới hợp lệ"
+                    - cell "Hành chính" [ref=e833]
+                    - cell "Nguyễn Văn A" [ref=e834]
+                    - cell "Trực tiếp" [ref=e835]:
+                      - generic [ref=e836]: Trực tiếp
+                    - cell "Đã duyệt" [ref=e837]:
+                      - generic [ref=e838]: Đã duyệt
+                    - cell "Còn 10 ngày LV" [ref=e840]:
+                      - generic "0% thời hạn đã dùng" [ref=e841]: Còn 10 ngày LV
+                    - cell "17/04/2026 14:50" [ref=e842]
+                    - cell "eye" [ref=e843]:
+                      - button "eye" [ref=e846] [cursor=pointer]:
+                        - img "eye" [ref=e848]:
+                          - img [ref=e849]
+                  - row "HD-20260417-001 Lao động Đất đai - Trực tiếp Mới Còn 10 ngày LV 17/04/2026 11:35 eye" [ref=e851]:
+                    - cell "HD-20260417-001" [ref=e852]:
+                      - link "HD-20260417-001" [ref=e853] [cursor=pointer]:
+                        - /url: /hoi-dap/8f373901-84ce-4c48-9041-931bc6398ea6
+                    - cell "Lao động" [ref=e854]:
+                      - generic [ref=e855]: Lao động
+                    - cell "Đất đai" [ref=e856]
+                    - cell "-" [ref=e857]
+                    - cell "Trực tiếp" [ref=e858]:
+                      - generic [ref=e859]: Trực tiếp
+                    - cell "Mới" [ref=e860]:
+                      - generic [ref=e861]: Mới
+                    - cell "Còn 10 ngày LV" [ref=e863]:
+                      - generic "0% thời hạn đã dùng" [ref=e864]: Còn 10 ngày LV
+                    - cell "17/04/2026 11:35" [ref=e865]
+                    - cell "eye" [ref=e866]:
+                      - button "eye" [ref=e869] [cursor=pointer]:
+                        - img "eye" [ref=e871]:
+                          - img [ref=e872]
+                  - row "HD-20260416-004 QA-R2 Test tạo câu hỏi mới về quy trình đăng ký doanh nghiệp Hành chính Nguyễn Văn QA Test Trực tiếp Tiếp nhận Còn 10 ngày LV 17/04/2026 01:15 eye" [ref=e874]:
+                    - cell "HD-20260416-004" [ref=e875]:
+                      - link "HD-20260416-004" [ref=e876] [cursor=pointer]:
+                        - /url: /hoi-dap/da61f511-53d5-4316-b1e1-902c446521ba
+                    - cell "QA-R2 Test tạo câu hỏi mới về quy trình đăng ký doanh nghiệp" [ref=e877]:
+                      - generic [ref=e878]: QA-R2 Test tạo câu hỏi mới về quy trình đăng ký doanh nghiệp
+                    - cell "Hành chính" [ref=e879]
+                    - cell "Nguyễn Văn QA Test" [ref=e880]
+                    - cell "Trực tiếp" [ref=e881]:
+                      - generic [ref=e882]: Trực tiếp
+                    - cell "Tiếp nhận" [ref=e883]:
+                      - generic [ref=e884]: Tiếp nhận
+                    - cell "Còn 10 ngày LV" [ref=e886]:
+                      - generic "0% thời hạn đã dùng" [ref=e887]: Còn 10 ngày LV
+                    - cell "17/04/2026 01:15" [ref=e888]
+                    - cell "eye" [ref=e889]:
+                      - button "eye" [ref=e892] [cursor=pointer]:
+                        - img "eye" [ref=e894]:
+                          - img [ref=e895]
+            - list [ref=e897]:
+              - listitem [ref=e898]: 1-20 / 26 mục
+              - listitem "Trang Trước" [ref=e899]:
+                - button "left" [disabled] [ref=e900]:
+                  - img "left" [ref=e901]:
+                    - img [ref=e902]
+              - listitem "1" [ref=e904] [cursor=pointer]:
+                - generic [ref=e905]: "1"
+              - listitem "2" [ref=e906] [cursor=pointer]:
+                - generic [ref=e907]: "2"
+              - listitem "Trang Kế" [ref=e908] [cursor=pointer]:
+                - button "right" [ref=e909]:
+                  - img "right" [ref=e910]:
+                    - img [ref=e911]
+              - listitem [ref=e913]:
+                - generic [ref=e914]:
+                  - generic "20 / trang" [ref=e915]:
+                    - text: 20 / trang
+                    - combobox "kích thước trang" [ref=e916]
+                  - img "down" [ref=e918]:
+                    - img [ref=e919]

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chi tiết DN — PM hỗ trợ pháp lý doanh nghiệp</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/design-system.css"><link rel="stylesheet" href="../css/layout.css"><link rel="stylesheet" href="../css/components.css">
+  <script src="../js/shell.js" defer></script><script src="../js/app.js" defer></script>
+  <meta name="description" content="Chi tiết doanh nghiệp được hỗ trợ">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Bỏ qua đến nội dung chính</a>
+<div class="viewport-warning"><span class="icon">🖥️</span><div class="message">Yêu cầu ≥ 1024px</div></div>
+<div class="app-shell">
+  <aside class="sidebar" data-shell></aside><header class="topbar" data-shell></header>
+  <main class="content" id="main-content">
+    <nav class="breadcrumb" aria-label="Breadcrumb"><a href="../dashboard.html">Trang chủ</a><span class="separator">›</span><a href="danh-sach.html">Doanh nghiệp</a><span class="separator">›</span><span class="current">CTCP ABC Solutions</span></nav>
+    <div class="page-header"><h1 class="page-title">CTCP ABC Solutions</h1><div class="page-actions"><button class="btn btn-secondary btn-sm">Sửa</button></div></div>
+    <div class="tabs">
+      <div class="tab active">Thông tin cơ bản</div>
+      <div class="tab">Hồ sơ pháp lý doanh nghiệp <span class="count">3</span></div>
+      <div class="tab">Lịch sử hỗ trợ <span class="count">5</span></div>
+    </div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:16px">
+      <div class="card"><div class="card-header"><span class="card-title">Thông tin doanh nghiệp</span></div><div class="card-body">
+        <div class="detail-grid" style="grid-template-columns:1fr 1fr">
+          <div class="detail-field"><div class="field-label">Mã doanh nghiệp</div><div class="field-value" style="font-weight:600">DN-HNI-00145</div></div>
+          <div class="detail-field"><div class="field-label">Mã số thuế</div><div class="field-value">0108765432</div></div>
+          <div class="detail-field"><div class="field-label">Loại doanh nghiệp</div><div class="field-value">Công ty Cổ phần</div></div>
+          <div class="detail-field"><div class="field-label">Quy mô</div><div class="field-value"><span class="badge" style="background:#FEF3C7;color:#D97706">Nhỏ</span></div></div>
+          <div class="detail-field"><div class="field-label">Ngành nghề</div><div class="field-value">Thương mại</div></div>
+          <div class="detail-field"><div class="field-label">Số lao động</div><div class="field-value">35 người</div></div>
+          <div class="detail-field"><div class="field-label">Doanh thu/năm</div><div class="field-value">12.500.000.000 đ</div></div>
+          <div class="detail-field"><div class="field-label">Doanh nghiệp do phụ nữ làm chủ</div><div class="field-value">● Có</div></div>
+        </div>
+      </div></div>
+      <div class="card"><div class="card-header"><span class="card-title">Người đại diện</span></div><div class="card-body">
+        <div class="detail-grid" style="grid-template-columns:1fr 1fr">
+          <div class="detail-field"><div class="field-label">Họ tên</div><div class="field-value" style="font-weight:500">Nguyễn Thị Mai</div></div>
+          <div class="detail-field"><div class="field-label">Chức vụ</div><div class="field-value">Giám đốc</div></div>
+          <div class="detail-field"><div class="field-label">Email</div><div class="field-value">mai.nt@abc.vn</div></div>
+          <div class="detail-field"><div class="field-label">Số điện thoại</div><div class="field-value">0987 654 321</div></div>
+          <div class="detail-field" style="grid-column:span 2"><div class="field-label">Địa chỉ</div><div class="field-value">45 Lý Thường Kiệt, Hoàn Kiếm, Hà Nội</div></div>
+        </div>
+      </div></div>
+    </div>
+    <!-- KPI Cards -->
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:16px">
+      <div class="card" style="text-align:center;padding:16px"><div style="font-size:28px;font-weight:700;color:var(--color-primary)">5</div><div style="font-size:12px;color:var(--color-text-secondary)">Tổng vụ việc</div></div>
+      <div class="card" style="text-align:center;padding:16px"><div style="font-size:28px;font-weight:700;color:var(--color-success)">4</div><div style="font-size:12px;color:var(--color-text-secondary)">Vụ việc hoàn thành</div></div>
+      <div class="card" style="text-align:center;padding:16px"><div style="font-size:28px;font-weight:700;color:var(--color-primary)">8.500.000 đ</div><div style="font-size:12px;color:var(--color-text-secondary)">Tổng chi phí</div></div>
+    </div>
+    <div class="card"><div class="card-header"><span class="card-title">Vụ việc liên kết</span></div><div class="card-body" style="padding:0">
+      <table class="data-table"><thead><tr><th>Mã vụ việc</th><th>Tiêu đề</th><th>Lĩnh vực</th><th>Trạng thái</th><th>Tư vấn viên</th><th>Ngày</th></tr></thead>
+        <tbody>
+          <tr><td style="font-weight:500">VV-HNI-20260315-012</td><td>Tư vấn HĐ lao động</td><td>Lao động</td><td><span class="badge badge-success">Hoàn thành</span></td><td>LS. Nguyễn Văn An</td><td>15/03/2026</td></tr>
+          <tr><td style="font-weight:500">VV-HNI-20260220-008</td><td>Tranh chấp quyền sở hữu</td><td>Đất đai</td><td><span class="badge badge-success">Hoàn thành</span></td><td>TS. Phạm Ngọc Bích</td><td>20/02/2026</td></tr>
+        </tbody>
+      </table>
+    </div></div>
+  </main>
+</div>
+</body></html>

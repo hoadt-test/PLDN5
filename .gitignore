@@ -1,0 +1,89 @@
+# ============================================================
+# Secrets & credentials
+# ============================================================
+**/users.csv
+**/*.env
+**/*.env.*
+!**/*.env.example
+**/secrets.*
+**/credentials.*
+**/*.pem
+**/*.key
+**/*.pfx
+
+# ============================================================
+# Claude Code / agent runtime (per-machine state, không share)
+# ============================================================
+.claude/
+.agents/
+.gstack/
+.playwright-mcp/
+agent-skills/
+agentbmad/
+antigravity-testing-kit/
+
+# ============================================================
+# QA artifacts (screenshots, traces — quá lớn cho git)
+# ============================================================
+verify-screenshots/
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.webp
+*.mp4
+*.webm
+*.zip
+*.har
+trace.zip
+playwright-report/
+test-results/
+
+# ============================================================
+# OS / editor
+# ============================================================
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+**/.DS_Store
+__MACOSX/
+**/__MACOSX/
+._*
+**/._*
+*.swp
+*~
+.vscode/
+.idea/
+*.iml
+
+# ============================================================
+# Python
+# ============================================================
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ============================================================
+# Node
+# ============================================================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# ============================================================
+# Logs / tmp
+# ============================================================
+*.log
+logs/
+tmp/
+temp/

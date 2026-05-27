@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quản lý khóa học — PM hỗ trợ pháp lý doanh nghiệp</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/design-system.css">
+  <link rel="stylesheet" href="../css/layout.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <script src="../js/shell.js" defer></script>
+  <script src="../js/app.js" defer></script>
+  <meta name="description" content="Quản lý khóa học đào tạo">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Bỏ qua đến nội dung chính</a>
+  <div class="viewport-warning"><span class="icon">🖥️</span><div class="message">Yêu cầu ≥ 1024px</div></div>
+  <div class="app-shell">
+    <aside class="sidebar" data-shell></aside>
+    <header class="topbar" data-shell></header>
+    <main class="content" id="main-content">
+      <!-- Breadcrumb (C01) — §MH-03.2 Thành phần 1 -->
+      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="../dashboard.html">Trang chủ</a><span class="separator">›</span><a href="#">Đào tạo</a><span class="separator">›</span><span class="current">Khóa học</span></nav>
+
+      <!-- Page Header — §MH-03.2 Thành phần 2 -->
+      <div class="page-header">
+        <h1 class="page-title">Quản lý khóa học</h1>
+        <div class="page-actions">
+          <button class="btn btn-ghost btn-sm">Làm mới</button>
+          <button class="btn btn-secondary btn-sm">Xuất Excel</button>
+          <button class="btn btn-primary">+ Thêm mới</button>
+        </div>
+      </div>
+
+      <!-- Filter Bar — §MH-03.2 Thành phần 3 -->
+      <div class="filter-bar">
+        <div class="filter-group" style="flex:1.5"><label>Tìm kiếm</label><input type="text" class="form-control search" placeholder="Tên hoặc mã khóa học..."></div>
+        <div class="filter-group"><label>Chương trình đào tạo</label><select class="form-control"><option>Tất cả</option><option>CTDT-BTP-2026-001 — Nâng cao hỗ trợ pháp lý</option><option>CTDT-BTP-2026-002 — Tập huấn tư vấn viên</option></select></div>
+        <div class="filter-group"><label>Hình thức</label><select class="form-control"><option>Tất cả</option><option>Trực tuyến</option><option>Trực tiếp</option></select></div>
+        <div class="filter-group"><label>Trạng thái</label><select class="form-control"><option>Tất cả</option><option>Dự thảo</option><option>Chờ duyệt</option><option>Đã duyệt</option><option>Đã công khai</option><option>Đang diễn ra</option><option>Đã kết thúc</option><option>Chờ duyệt KQ</option><option>Hoàn thành</option><option>Đã hủy</option><option>Từ chối</option></select></div>
+        <div class="filter-group"><label>Giảng viên</label><select class="form-control"><option>Tất cả</option><option>TS. Phạm Ngọc Bích</option><option>ThS. Trần Hương</option><option>LS. Nguyễn Văn An</option></select></div>
+        <div class="filter-group"><label>Từ ngày</label><input type="date" class="form-control" value="2026-01-01"></div>
+        <div class="filter-group"><label>Đến ngày</label><input type="date" class="form-control" value="2026-04-03"></div>
+        <div class="filter-group" style="align-self:flex-end"><button class="btn btn-primary btn-sm">Tìm kiếm</button></div>
+        <div class="filter-group" style="align-self:flex-end"><button class="btn btn-ghost btn-sm">↻ Xóa bộ lọc</button></div>
+      </div>
+
+      <!-- Data Table — §MH-03.2 Thành phần 4 -->
+      <div class="card">
+        <div class="data-table-wrapper">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th class="table-checkbox"><input type="checkbox"></th>
+                <th>Mã khóa học</th>
+                <th style="min-width:200px">Tên khóa học</th>
+                <th>Chương trình đào tạo</th>
+                <th>Hình thức</th>
+                <th>Giảng viên</th>
+                <th>Thời gian</th>
+                <th>Số học viên</th>
+                <th>Trạng thái</th>
+                <th>Hành động</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="table-checkbox"><input type="checkbox"></td>
+                <td style="font-weight:500">KH-20260201-001</td>
+                <td><a href="chi-tiet.html">Luật DN 2020 — Căn bản</a></td>
+                <td>CTDT-BTP-2026-001</td>
+                <td><span class="badge" style="background:#DBEAFE;color:#1D4ED8;font-size:11px">Trực tuyến</span></td>
+                <td>TS. Phạm N. Bích</td>
+                <td>01/02 – 15/02/2026</td>
+                <td>28/30</td>
+                <td><span class="badge" style="background:#DCFCE7;color:#166534">Hoàn thành</span></td>
+                <td class="cell-actions"><a href="#" class="action-btn">Xem</a></td>
+              </tr>
+              <tr>
+                <td class="table-checkbox"><input type="checkbox"></td>
+                <td style="font-weight:500">KH-20260301-002</td>
+                <td><a href="chi-tiet.html">Luật Lao động 2019 — Nâng cao</a></td>
+                <td>CTDT-BTP-2026-001</td>
+                <td><span class="badge" style="background:#DCFCE7;color:#166534;font-size:11px">Trực tiếp</span></td>
+                <td>LS. Nguyễn V. An</td>
+                <td>01/03 – 20/03/2026</td>
+                <td>22/25</td>
+                <td><span class="badge" style="background:#DCFCE7;color:#166534">Hoàn thành</span></td>
+                <td class="cell-actions"><a href="#" class="action-btn">Xem</a></td>
+              </tr>
+              <tr>
+                <td class="table-checkbox"><input type="checkbox"></td>
+                <td style="font-weight:500">KH-20260401-003</td>
+                <td><a href="chi-tiet.html">Thuế TNDN — Ưu đãi DN nhỏ</a></td>
+                <td>CTDT-BTP-2026-001</td>
+                <td><span class="badge" style="background:#DBEAFE;color:#1D4ED8;font-size:11px">Trực tuyến</span></td>
+                <td>TS. Phạm N. Bích</td>
+                <td>01/04 – 15/04/2026</td>
+                <td>15/30</td>
+                <td><span class="badge" style="background:#DBEAFE;color:#1D4ED8">Đang diễn ra</span></td>
+                <td class="cell-actions"><a href="#" class="action-btn">Xem</a><button class="action-btn">Sửa</button></td>
+              </tr>
+              <tr>
+                <td class="table-checkbox"><input type="checkbox"></td>
+                <td style="font-weight:500">KH-20260501-004</td>
+                <td><a href="chi-tiet.html">Quyền sử dụng đất — DN KCN</a></td>
+                <td>CTDT-BTP-2026-001</td>
+                <td><span class="badge" style="background:#DCFCE7;color:#166534;font-size:11px">Trực tiếp</span></td>
+                <td>PGS.TS. Lê T. Hoa</td>
+                <td>01/05 – 15/05/2026</td>
+                <td>0/30</td>
+                <td><span class="badge" style="background:#E5E7EB;color:#6B7280">Dự thảo</span></td>
+                <td class="cell-actions"><a href="#" class="action-btn">Xem</a><button class="action-btn">Sửa</button><button class="action-btn action-danger">Xóa</button></td>
+              </tr>
+              <tr>
+                <td class="table-checkbox"><input type="checkbox"></td>
+                <td style="font-weight:500">KH-20260415-005</td>
+                <td><a href="chi-tiet.html">Phòng chống rửa tiền — Cơ bản</a></td>
+                <td>CTDT-BTP-2026-003</td>
+                <td><span class="badge" style="background:#DBEAFE;color:#1D4ED8;font-size:11px">Trực tuyến</span></td>
+                <td>ThS. Trần Hương</td>
+                <td>15/04 – 30/04/2026</td>
+                <td>0/25</td>
+                <td><span class="badge" style="background:#FEF3C7;color:#D97706">Chờ duyệt</span></td>
+                <td class="cell-actions"><a href="#" class="action-btn">Xem</a></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <!-- Pagination — §MH-03.2 Thành phần 5 -->
+        <div style="padding:0 24px"><div class="pagination"><div class="pagination-info">Hiển thị 1-5 / 5 kết quả</div><div class="pagination-size"><label>Hiển thị</label><select class="form-control" style="width:auto;display:inline-block;padding:2px 8px;height:28px;font-size:12px"><option>10</option><option selected>20</option><option>50</option><option>100</option></select><span>/ trang</span></div><div class="pagination-pages"><button class="page-btn" disabled>‹</button><button class="page-btn active">1</button><button class="page-btn">›</button></div></div></div>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

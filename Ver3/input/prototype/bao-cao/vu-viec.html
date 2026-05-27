@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Báo cáo thống kê — PM hỗ trợ pháp lý doanh nghiệp</title>
+  <meta name="description" content="Báo cáo thống kê">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/design-system.css">
+  <link rel="stylesheet" href="../css/layout.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <script src="../js/shell.js" defer></script>
+  <script src="../js/app.js" defer></script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Bỏ qua đến nội dung chính</a>
+  <div class="viewport-warning"><span class="icon">🖥️</span><div class="message">Hệ thống yêu cầu màn hình tối thiểu 1024px.<br>Vui lòng sử dụng máy tính.</div></div>
+  <div class="app-shell">
+    <aside class="sidebar" data-shell></aside>
+    <header class="topbar" data-shell></header>
+    <main class="content" id="main-content">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../dashboard.html">Trang chủ</a><span class="separator">›</span>
+        <a href="#">Báo cáo vụ việc hỗ trợ pháp lý</a><span class="separator">›</span>
+        <span class="current">Báo cáo vụ việc hỗ trợ pháp lý</span>
+      </nav>
+      <div class="page-header">
+        <h1 class="page-title">Báo cáo vụ việc hỗ trợ pháp lý</h1>
+        <div class="page-actions">
+          <button class="btn btn-secondary btn-sm">Xuất Excel (.xlsx)</button>
+          <button class="btn btn-secondary btn-sm">Xuất Word (.docx)</button>
+        </div>
+      </div>
+      <div class="filter-bar"><div class="filter-group"><label>Tìm kiếm</label><input type="text" class="form-control search" placeholder="Tìm kiếm..."></div><div class="filter-group"><label>Kỳ báo cáo</label><select class="form-control"><option>Tất cả</option><option>Tháng</option><option>Quý</option><option>Năm</option></select></div><div class="filter-group"><label>Đơn vị</label><select class="form-control"><option>Tất cả</option><option>Sở TP Hà Nội</option><option>Sở TP TP.HCM</option><option>Cục BTTP</option></select></div><div class="filter-group"><label>Kênh tiếp nhận</label><select class="form-control"><option>Tất cả</option><option>DVC</option><option>Trực tiếp</option><option>Hệ thống khác</option></select></div><div class="filter-group"><label>Lĩnh vực pháp lý</label><select class="form-control"><option>Tất cả</option><option>Luật DN</option><option>Luật LĐ</option><option>Luật ĐĐ</option></select></div><div class="filter-group"><label>Từ ngày</label><input type="date" class="form-control"></div><div class="filter-group"><label>Đến ngày</label><input type="date" class="form-control"></div><div class="filter-group" style="align-self:flex-end"><button class="btn btn-primary btn-sm">Tìm kiếm</button></div><div class="filter-group" style="align-self:flex-end"><button class="btn btn-ghost btn-sm">↻ Xóa bộ lọc</button></div></div>
+      <!-- KPI Summary -->
+      <div class="kpi-grid kpi-grid-4" style="margin-bottom:24px">
+        <div class="kpi-card kpi-card-flat"><div class="kpi-value">589</div><div class="kpi-label">Tổng vụ việc</div></div>
+        <div class="kpi-card kpi-card-flat"><div class="kpi-value">124</div><div class="kpi-label">Đang xử lý</div></div>
+        <div class="kpi-card kpi-card-flat"><div class="kpi-value">412</div><div class="kpi-label">Hoàn thành</div></div>
+        <div class="kpi-card kpi-card-flat"><div class="kpi-value">85.2%</div><div class="kpi-label">Tuân thủ TH</div></div>
+      </div>
+      <!-- Chart placeholder -->
+      <div class="dash-charts-grid" style="margin-bottom:24px">
+        <div class="chart-placeholder">
+          <div class="chart-title">Số vụ việc tiếp nhận theo tháng</div>
+          <div class="chart-area" style="height:200px;display:flex;align-items:center;justify-content:center;color:var(--color-text-secondary)">
+            <svg viewBox="0 0 400 180" width="100%" style="max-height:180px">
+              <rect x="20" y="30" width="40" height="120" fill="#86EFAC" rx="3"/>
+              <rect x="80" y="50" width="40" height="100" fill="#4ADE80" rx="3"/>
+              <rect x="140" y="20" width="40" height="130" fill="#22C55E" rx="3"/>
+              <rect x="200" y="60" width="40" height="90" fill="#86EFAC" rx="3"/>
+              <rect x="260" y="40" width="40" height="110" fill="#4ADE80" rx="3"/>
+              <rect x="320" y="10" width="40" height="140" fill="#22C55E" rx="3"/>
+              <text x="40" y="170" text-anchor="middle" font-size="10" fill="#6B7280">T1</text>
+              <text x="100" y="170" text-anchor="middle" font-size="10" fill="#6B7280">T2</text>
+              <text x="160" y="170" text-anchor="middle" font-size="10" fill="#6B7280">T3</text>
+              <text x="220" y="170" text-anchor="middle" font-size="10" fill="#6B7280">T4</text>
+              <text x="280" y="170" text-anchor="middle" font-size="10" fill="#6B7280">T5</text>
+              <text x="340" y="170" text-anchor="middle" font-size="10" fill="#6B7280">T6</text>
+            </svg>
+          </div>
+        </div>
+        <div class="chart-placeholder">
+          <div class="chart-title">Phân bổ theo kênh tiếp nhận</div>
+          <div class="chart-area" style="height:200px;display:flex;align-items:center;justify-content:center">
+            <svg viewBox="0 0 200 200" width="180" height="180">
+              <circle cx="100" cy="100" r="70" fill="none" stroke="#E5E7EB" stroke-width="25"/>
+              <circle cx="100" cy="100" r="70" fill="none" stroke="#3B82F6" stroke-width="25" stroke-dasharray="180 440" stroke-dashoffset="0" transform="rotate(-90 100 100)"/>
+              <circle cx="100" cy="100" r="70" fill="none" stroke="#059669" stroke-width="25" stroke-dasharray="110 440" stroke-dashoffset="-180" transform="rotate(-90 100 100)"/>
+              <circle cx="100" cy="100" r="70" fill="none" stroke="#F59E0B" stroke-width="25" stroke-dasharray="90 440" stroke-dashoffset="-290" transform="rotate(-90 100 100)"/>
+              <circle cx="100" cy="100" r="70" fill="none" stroke="#EF4444" stroke-width="25" stroke-dasharray="60 440" stroke-dashoffset="-380" transform="rotate(-90 100 100)"/>
+            </svg><div class="chart-legend" style="display:flex;gap:16px;margin-top:12px;font-size:11px;color:var(--color-text-secondary);flex-wrap:wrap;justify-content:center"><span style="display:inline-flex;align-items:center;gap:4px"><span style="width:10px;height:10px;border-radius:50%;background:#3B82F6;display:inline-block"></span>DVC (52%)</span> <span style="display:inline-flex;align-items:center;gap:4px"><span style="width:10px;height:10px;border-radius:50%;background:#059669;display:inline-block"></span>Trực tiếp (28%)</span> <span style="display:inline-flex;align-items:center;gap:4px"><span style="width:10px;height:10px;border-radius:50%;background:#F59E0B;display:inline-block"></span>HT khác (20%)</span></div></div></div></div>
+
+      <!-- Data Table -->
+      <div class="table-wrapper">
+        <table class="data-table">
+          <thead><tr><th>STT</th><th>Đơn vị</th><th>Tổng VV</th><th>Đang XL</th><th>Hoàn thành</th><th>Tuân thủ TH</th></tr></thead>
+          <tbody>
+            <tr><td>1</td><td>Sở TP Hà Nội</td><td>156</td><td>28</td><td>112</td><td>87.5%</td></tr>
+            <tr><td>2</td><td>Sở TP TP.HCM</td><td>198</td><td>45</td><td>132</td><td>82.1%</td></tr>
+            <tr><td>3</td><td>Sở TP Đà Nẵng</td><td>67</td><td>12</td><td>48</td><td>90.2%</td></tr>
+            <tr><td>4</td><td>Cục BTTP — BTP</td><td>168</td><td>39</td><td>120</td><td>84.3%</td></tr>
+            <tr style="font-weight:700;background:#F9FAFB"><td></td><td>Tổng cộng</td><td>589</td><td>124</td><td>412</td><td>85.2%</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="pagination">
+        <span class="pagination-info">Hiển thị 1-4 / 4 đơn vị</span>
+        <div class="pagination-pages">
+          <button class="btn btn-sm" disabled>‹</button>
+          <button class="btn btn-sm btn-primary">1</button>
+          <button class="btn btn-sm">›</button>
+        </div>
+        <div class="pagination-size"><span>Hiển thị</span><select class="form-control" style="width:auto"><option>10/trang</option><option selected>20/trang</option><option>50/trang</option><option>100/trang</option></select><span>/ trang</span></div>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

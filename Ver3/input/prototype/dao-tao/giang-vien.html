@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quản lý giảng viên / trợ giảng — PM hỗ trợ pháp lý doanh nghiệp</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/design-system.css">
+  <link rel="stylesheet" href="../css/layout.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <script src="../js/shell.js" defer></script>
+  <script src="../js/app.js" defer></script>
+  <meta name="description" content="Quản lý giảng viên">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Bỏ qua đến nội dung chính</a>
+  <div class="viewport-warning"><span class="icon">🖥️</span><div class="message">Yêu cầu ≥ 1024px</div></div>
+  <div class="app-shell">
+    <aside class="sidebar" data-shell></aside>
+    <header class="topbar" data-shell></header>
+    <main class="content" id="main-content">
+      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="../dashboard.html">Trang chủ</a><span class="separator">›</span><a href="#">Đào tạo</a><span class="separator">›</span><span class="current">Giảng viên</span></nav>
+      <div class="page-header">
+        <h1 class="page-title">Quản lý giảng viên / trợ giảng</h1>
+        <div class="page-actions"><button class="btn btn-primary">+ Thêm mới</button></div>
+      </div>
+      <div class="filter-bar">
+        <div class="filter-group" style="flex:1"><label>Tìm kiếm</label><input type="text" class="form-control search" placeholder="Họ tên, chuyên môn..."></div>
+        <div class="filter-group"><label>Vai trò</label><select class="form-control"><option>Tất cả</option><option>Giảng viên</option><option>Trợ giảng</option></select></div>
+        <div class="filter-group"><label>Chuyên môn</label><select class="form-control"><option>Tất cả</option><option>Lao động</option><option>Đất đai</option><option>Thuế</option><option>DN</option></select></div>
+        <div class="filter-group"><label>Trạng thái</label><select class="form-control"><option>Tất cả</option><option>Đang giảng dạy</option><option>Tạm dừng</option></select></div>
+        <div class="filter-group" style="align-self:flex-end"><button class="btn btn-primary btn-sm">Tìm kiếm</button></div>
+        <div class="filter-group" style="align-self:flex-end"><button class="btn btn-ghost btn-sm">↻ Xóa bộ lọc</button></div>
+      </div>
+      <!-- Card grid view -->
+      <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:16px">
+        <div class="card" style="overflow:hidden">
+          <div style="padding:16px;display:flex;gap:12px;align-items:flex-start">
+            <div style="width:48px;height:48px;background:var(--color-primary);color:#fff;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:18px;flex-shrink:0">PB</div>
+            <div style="flex:1">
+              <div style="font-weight:600;font-size:14px">TS. Phạm Ngọc Bích</div>
+              <div style="font-size:12px;color:var(--color-text-secondary)">Giảng viên chính</div>
+              <div style="display:flex;gap:4px;margin-top:6px;flex-wrap:wrap">
+                <span style="font-size:10px;padding:1px 6px;background:#DBEAFE;color:#1D4ED8;border-radius:4px">Thuế</span>
+                <span style="font-size:10px;padding:1px 6px;background:#DCFCE7;color:#166534;border-radius:4px">DN</span>
+              </div>
+            </div>
+            <span class="badge badge-success" style="font-size:11px;flex-shrink:0">Đang giảng dạy</span>
+          </div>
+          <div style="padding:0 16px 12px;display:flex;gap:16px;font-size:12px;color:var(--color-text-secondary)">
+            <span>8 khóa</span><span>4.8/5</span><span>245 HV</span>
+          </div>
+          <div style="border-top:1px solid var(--color-border);padding:8px 16px;display:flex;gap:8px;justify-content:flex-end">
+            <button class="btn btn-ghost btn-sm" style="font-size:11px">⊙ Xem</button>
+            <button class="btn btn-ghost btn-sm" style="font-size:11px">Sửa</button>
+          </div>
+        </div>
+        <div class="card" style="overflow:hidden">
+          <div style="padding:16px;display:flex;gap:12px;align-items:flex-start">
+            <div style="width:48px;height:48px;background:var(--color-text-secondary);color:#fff;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:18px;flex-shrink:0">TH</div>
+            <div style="flex:1">
+              <div style="font-weight:600;font-size:14px">ThS. Trần Hương</div>
+              <div style="font-size:12px;color:var(--color-text-secondary)">Trợ giảng</div>
+              <div style="display:flex;gap:4px;margin-top:6px;flex-wrap:wrap">
+                <span style="font-size:10px;padding:1px 6px;background:#DBEAFE;color:#1D4ED8;border-radius:4px">Thuế</span>
+              </div>
+            </div>
+            <span class="badge badge-success" style="font-size:11px;flex-shrink:0">Đang giảng dạy</span>
+          </div>
+          <div style="padding:0 16px 12px;display:flex;gap:16px;font-size:12px;color:var(--color-text-secondary)">
+            <span>3 khóa</span><span>4.5/5</span><span>90 HV</span>
+          </div>
+          <div style="border-top:1px solid var(--color-border);padding:8px 16px;display:flex;gap:8px;justify-content:flex-end">
+            <button class="btn btn-ghost btn-sm" style="font-size:11px">⊙ Xem</button>
+            <button class="btn btn-ghost btn-sm" style="font-size:11px">Sửa</button>
+          </div>
+        </div>
+        <div class="card" style="overflow:hidden">
+          <div style="padding:16px;display:flex;gap:12px;align-items:flex-start">
+            <div style="width:48px;height:48px;background:#D97706;color:#fff;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:18px;flex-shrink:0">VA</div>
+            <div style="flex:1">
+              <div style="font-weight:600;font-size:14px">LS. Nguyễn Văn An</div>
+              <div style="font-size:12px;color:var(--color-text-secondary)">Giảng viên</div>
+              <div style="display:flex;gap:4px;margin-top:6px;flex-wrap:wrap">
+                <span style="font-size:10px;padding:1px 6px;background:#FEF3C7;color:#D97706;border-radius:4px">Lao động</span>
+                <span style="font-size:10px;padding:1px 6px;background:#FEE2E2;color:#DC2626;border-radius:4px">Hình sự</span>
+              </div>
+            </div>
+            <span class="badge badge-success" style="font-size:11px;flex-shrink:0">Đang giảng dạy</span>
+          </div>
+          <div style="padding:0 16px 12px;display:flex;gap:16px;font-size:12px;color:var(--color-text-secondary)">
+            <span>5 khóa</span><span>4.6/5</span><span>150 HV</span>
+          </div>
+          <div style="border-top:1px solid var(--color-border);padding:8px 16px;display:flex;gap:8px;justify-content:flex-end">
+            <button class="btn btn-ghost btn-sm" style="font-size:11px">⊙ Xem</button>
+            <button class="btn btn-ghost btn-sm" style="font-size:11px">Sửa</button>
+          </div>
+        </div>
+        <div class="card" style="overflow:hidden">
+          <div style="padding:16px;display:flex;gap:12px;align-items:flex-start">
+            <div style="width:48px;height:48px;background:#7C3AED;color:#fff;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:18px;flex-shrink:0">LH</div>
+            <div style="flex:1">
+              <div style="font-weight:600;font-size:14px">PGS.TS. Lê Thị Hoa</div>
+              <div style="font-size:12px;color:var(--color-text-secondary)">Giảng viên chính</div>
+              <div style="display:flex;gap:4px;margin-top:6px;flex-wrap:wrap">
+                <span style="font-size:10px;padding:1px 6px;background:#DCFCE7;color:#166534;border-radius:4px">Đất đai</span>
+              </div>
+            </div>
+            <span class="badge" style="background:#FEF3C7;color:#D97706;font-size:11px;flex-shrink:0">Tạm dừng</span>
+          </div>
+          <div style="padding:0 16px 12px;display:flex;gap:16px;font-size:12px;color:var(--color-text-secondary)">
+            <span>6 khóa</span><span>4.9/5</span><span>180 HV</span>
+          </div>
+          <div style="border-top:1px solid var(--color-border);padding:8px 16px;display:flex;gap:8px;justify-content:flex-end">
+            <button class="btn btn-ghost btn-sm" style="font-size:11px">⊙ Xem</button>
+            <button class="btn btn-ghost btn-sm" style="font-size:11px">Sửa</button>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Danh sách Biểu mẫu — Hỗ trợ pháp lý doanh nghiệp</title>
+  <meta name="description" content="Danh sách biểu mẫu trong thư mục">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/design-system.css">
+  <link rel="stylesheet" href="../css/layout.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <script src="../js/shell.js" defer></script>
+  <script src="../js/app.js" defer></script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Bỏ qua đến nội dung chính</a>
+  <div class="viewport-warning"><span class="icon">🖥️</span><div class="message">Yêu cầu ≥ 1024px</div></div>
+  <div class="app-shell">
+    <aside class="sidebar" data-shell></aside>
+    <header class="topbar" data-shell></header>
+    <main class="content" id="main-content">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../dashboard.html">Trang chủ</a><span class="separator">›</span>
+        <a href="thu-muc.html">Thư viện biểu mẫu</a><span class="separator">›</span>
+        <span class="current">Quản lý biểu mẫu</span>
+      </nav>
+
+      <div class="page-header">
+        <h1 class="page-title">Quản lý biểu mẫu</h1>
+        <div class="page-actions">
+          <button class="btn btn-ghost btn-sm">Làm mới</button>
+          <button class="btn btn-secondary btn-sm">Xuất Excel</button>
+          <button class="btn btn-primary">+ Thêm mới</button>
+        </div>
+      </div>
+
+      <div class="filter-bar">
+        <div class="filter-group"><label>Tìm kiếm</label><input type="text" class="form-control search" placeholder="Tên, mã biểu mẫu..."></div>
+        <div class="filter-group"><label>Trạng thái</label><select class="form-control"><option>Tất cả</option><option>Đang áp dụng</option><option>Ngừng áp dụng</option><option>Bản nháp</option></select></div>
+        <div class="filter-group"><label>Loại</label><select class="form-control"><option>Tất cả</option><option>Đơn/Tờ khai</option><option>Phiếu</option><option>Biên bản</option><option>Công văn</option></select></div>
+        <div class="filter-group" style="align-self:flex-end"><button class="btn btn-primary btn-sm">Tìm kiếm</button></div>
+        <div class="filter-group" style="align-self:flex-end"><button class="btn btn-ghost btn-sm">↻ Xóa bộ lọc</button></div>
+      </div>
+
+      <div class="data-table-wrapper">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th class="table-checkbox"><input type="checkbox"></th>
+              <th>Mã biểu mẫu</th>
+              <th>Tên biểu mẫu</th>
+              <th>Phiên bản</th>
+              <th>Trạng thái</th>
+              <th>Ngày cập nhật</th>
+              <th>Người cập nhật</th>
+              <th>Hành động</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="table-checkbox"><input type="checkbox"></td>
+              <td><a href="chi-tiet.html" style="font-weight:500">BM-HD-001</a></td>
+              <td>Mẫu tiếp nhận hỏi đáp pháp luật</td>
+              <td>v2.1</td>
+              <td><span class="badge badge-success">Đang áp dụng</span></td>
+              <td>28/03/2026</td>
+              <td>Nguyễn Văn A</td>
+              <td class="cell-actions">
+                <a href="chi-tiet.html" class="action-btn">Xem</a>
+                <button class="action-btn">Sửa</button>
+                <button class="action-btn action-danger">Xóa</button>
+              </td>
+            </tr>
+            <tr>
+              <td class="table-checkbox"><input type="checkbox"></td>
+              <td><a href="chi-tiet.html" style="font-weight:500">BM-HD-002</a></td>
+              <td>Phiếu trả lời hỏi đáp</td>
+              <td>v1.3</td>
+              <td><span class="badge badge-success">Đang áp dụng</span></td>
+              <td>25/03/2026</td>
+              <td>Trần Thị B</td>
+              <td class="cell-actions">
+                <a href="chi-tiet.html" class="action-btn">Xem</a>
+                <button class="action-btn">Sửa</button>
+                <button class="action-btn action-danger">Xóa</button>
+              </td>
+            </tr>
+            <tr>
+              <td class="table-checkbox"><input type="checkbox"></td>
+              <td><a href="chi-tiet.html" style="font-weight:500">BM-HD-003</a></td>
+              <td>Biên bản ghi nhận hỏi đáp trực tiếp</td>
+              <td>v1.0</td>
+              <td><span class="badge badge-success">Đang áp dụng</span></td>
+              <td>20/03/2026</td>
+              <td>Lê Văn C</td>
+              <td class="cell-actions">
+                <a href="chi-tiet.html" class="action-btn">Xem</a>
+                <button class="action-btn">Sửa</button>
+                <button class="action-btn action-danger">Xóa</button>
+              </td>
+            </tr>
+            <tr>
+              <td class="table-checkbox"><input type="checkbox"></td>
+              <td><a href="chi-tiet.html" style="font-weight:500">BM-HD-004</a></td>
+              <td>Công văn phúc đáp hỏi đáp</td>
+              <td>v2.0</td>
+              <td><span class="badge badge-warning">Bản nháp</span></td>
+              <td>15/03/2026</td>
+              <td>Phạm Thị D</td>
+              <td class="cell-actions">
+                <a href="chi-tiet.html" class="action-btn">Xem</a>
+                <button class="action-btn">Sửa</button>
+                <button class="action-btn action-danger">Xóa</button>
+              </td>
+            </tr>
+            <tr>
+              <td class="table-checkbox"><input type="checkbox"></td>
+              <td><a href="chi-tiet.html" style="font-weight:500">BM-HD-005</a></td>
+              <td>Mẫu báo cáo tổng hợp hỏi đáp</td>
+              <td>v1.2</td>
+              <td><span class="badge badge-success">Đang áp dụng</span></td>
+              <td>10/03/2026</td>
+              <td>Nguyễn Văn A</td>
+              <td class="cell-actions">
+                <a href="chi-tiet.html" class="action-btn">Xem</a>
+                <button class="action-btn">Sửa</button>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="pagination">
+        <div class="pagination-info">Hiển thị 1-5 / 18 bản ghi</div>
+        <div class="pagination-size"><label>Hiển thị</label><select class="form-control" style="width:auto;display:inline-block;padding:2px 8px;height:28px;font-size:12px"><option>10</option><option selected>20</option><option>50</option><option>100</option></select><span>/ trang</span></div>
+        <div class="pagination-pages">
+          <button class="page-btn" disabled>‹</button>
+          <button class="page-btn active">1</button>
+          <button class="page-btn">›</button>
+        </div>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

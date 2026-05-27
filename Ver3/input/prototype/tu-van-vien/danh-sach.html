@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quản lý Tư vấn viên — PM hỗ trợ pháp lý doanh nghiệp</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/design-system.css">
+  <link rel="stylesheet" href="../css/layout.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <script src="../js/shell.js" defer></script>
+  <script src="../js/app.js" defer></script>
+  <meta name="description" content="Quản lý danh sách chuyên gia / tư vấn viên">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Bỏ qua đến nội dung chính</a>
+  <div class="viewport-warning"><span class="icon">🖥️</span><div class="message">Yêu cầu ≥ 1024px</div></div>
+  <div class="app-shell">
+    <aside class="sidebar" data-shell></aside>
+    <header class="topbar" data-shell></header>
+    <main class="content" id="main-content">
+      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="../dashboard.html">Trang chủ</a><span class="separator">›</span><span class="current">Quản lý chuyên gia / tư vấn viên</span></nav>
+      <div class="page-header">
+        <h1 class="page-title">Quản lý chuyên gia / tư vấn viên</h1>
+        <div class="page-actions">
+          <button class="btn btn-secondary btn-sm">Xuất Excel</button>
+          <button class="btn btn-primary">+ Thêm mới</button>
+        </div>
+      </div>
+      <!-- Tabs SM-TVV -->
+      <div class="tabs">
+        <div class="tab active">Đang hoạt động <span class="count">86</span></div>
+        <div class="tab">Tạm dừng <span class="count">12</span></div>
+        <div class="tab">Mới đăng ký <span class="count" style="background:var(--color-danger);color:#fff;padding:1px 6px;border-radius:10px;">8</span></div>
+        <div class="tab">Chờ thẩm định <span class="count">5</span></div>
+        <div class="tab">Chờ phê duyệt <span class="count">3</span></div>
+      </div>
+      <!-- Filter -->
+      <div class="filter-bar">
+        <div class="filter-group" style="flex:1.5"><label>Tìm kiếm</label><input type="text" class="form-control search" placeholder="Tìm theo tên, mã tư vấn viên hoặc CMND/CCCD..."></div>
+        <div class="filter-group"><label>Lĩnh vực pháp lý</label><select class="form-control"><option>Tất cả</option><option>Lao động</option><option>Đất đai</option><option>Thuế</option><option>Doanh nghiệp</option><option>Hình sự</option></select></div>
+        <div class="filter-group"><label>Địa bàn</label><select class="form-control"><option>Tất cả</option><option>Hà Nội</option><option>TP.HCM</option><option>Đà Nẵng</option></select></div>
+        <div class="filter-group"><label>Tổ chức</label><select class="form-control"><option>Tất cả</option><option>Cục BTTP — BTP</option><option>Trung tâm TVPL — HN</option><option>Văn phòng LS Minh Quang</option></select></div>
+        <div class="filter-group"><label>Từ ngày công nhận</label><input type="date" class="form-control"></div>
+        <div class="filter-group"><label>Đến ngày công nhận</label><input type="date" class="form-control"></div>
+        <div class="filter-group" style="align-self:flex-end"><button class="btn btn-primary btn-sm">Tìm kiếm</button></div>
+        <div class="filter-group" style="align-self:flex-end"><button class="btn btn-ghost btn-sm">↻ Xóa bộ lọc</button></div>
+      </div>
+      <!-- Table -->
+      <div class="card">
+        <div class="data-table-wrapper">
+          <table class="data-table">
+            <thead><tr>
+              <th class="table-checkbox"><input type="checkbox"></th>
+              <th style="width:40px"></th>
+              <th>Mã tư vấn viên</th>
+              <th style="min-width:160px">Họ tên</th>
+              <th>Loại</th>
+              <th>Lĩnh vực</th>
+              <th>Tổ chức</th>
+              <th>Điểm đánh giá</th>
+              <th>Trạng thái</th>
+              <th>Ngày công nhận</th>
+              <th>Hành động</th>
+            </tr></thead>
+            <tbody>
+              <tr>
+                <td class="table-checkbox"><input type="checkbox"></td>
+                <td><div style="width:36px;height:36px;background:var(--color-primary);color:#fff;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:600;font-size:13px">PB</div></td>
+                <td style="font-weight:500">TVV-BTP-001</td>
+                <td><a href="chi-tiet.html" style="font-weight:500">TS. Phạm Ngọc Bích</a></td>
+                <td><span class="badge" style="background:#DBEAFE;color:#1D4ED8;font-size:11px">Tư vấn viên</span></td>
+                <td><span style="font-size:11px;padding:1px 6px;background:#DBEAFE;color:#1D4ED8;border-radius:4px;margin-right:2px">Thuế</span><span style="font-size:11px;padding:1px 6px;background:#DCFCE7;color:#166534;border-radius:4px">DN</span></td>
+                <td>Cục BTTP — BTP</td>
+                <td style="font-weight:600">8.5</td>
+                <td><span class="badge badge-success">Đang hoạt động</span></td>
+                <td>15/03/2024</td>
+                <td class="cell-actions"><a href="chi-tiet.html" class="action-btn">Xem</a><button class="action-btn">Sửa</button></td>
+              </tr>
+              <tr>
+                <td class="table-checkbox"><input type="checkbox"></td>
+                <td><div style="width:36px;height:36px;background:#D97706;color:#fff;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:600;font-size:13px">VA</div></td>
+                <td style="font-weight:500">TVV-HNI-003</td>
+                <td><a href="chi-tiet.html" style="font-weight:500">LS. Nguyễn Văn An</a></td>
+                <td><span class="badge" style="background:#DBEAFE;color:#1D4ED8;font-size:11px">Tư vấn viên</span></td>
+                <td><span style="font-size:11px;padding:1px 6px;background:#FEF3C7;color:#D97706;border-radius:4px;margin-right:2px">Lao động</span><span style="font-size:11px;padding:1px 6px;background:#FEE2E2;color:#DC2626;border-radius:4px">+1</span></td>
+                <td>Trung tâm TVPL — HN</td>
+                <td style="font-weight:600">7.8</td>
+                <td><span class="badge badge-success">Đang hoạt động</span></td>
+                <td>20/06/2023</td>
+                <td class="cell-actions"><a href="chi-tiet.html" class="action-btn">Xem</a><button class="action-btn">Sửa</button></td>
+              </tr>
+              <tr>
+                <td class="table-checkbox"><input type="checkbox"></td>
+                <td><div style="width:36px;height:36px;background:#7C3AED;color:#fff;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:600;font-size:13px">LH</div></td>
+                <td style="font-weight:500">TVV-DNG-005</td>
+                <td><a href="chi-tiet.html" style="font-weight:500">PGS.TS. Lê Thị Hoa</a></td>
+                <td><span class="badge" style="background:#F3E8FF;color:#7C3AED;font-size:11px">Chuyên gia</span></td>
+                <td><span style="font-size:11px;padding:1px 6px;background:#DCFCE7;color:#166534;border-radius:4px">Đất đai</span></td>
+                <td>VP LS Hoa Phượng</td>
+                <td style="font-weight:600">9.2</td>
+                <td><span class="badge badge-success">Đang hoạt động</span></td>
+                <td>01/01/2022</td>
+                <td class="cell-actions"><a href="chi-tiet.html" class="action-btn">Xem</a><button class="action-btn">Sửa</button></td>
+              </tr>
+              <tr>
+                <td class="table-checkbox"><input type="checkbox"></td>
+                <td><div style="width:36px;height:36px;background:var(--color-text-secondary);color:#fff;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:600;font-size:13px">TH</div></td>
+                <td style="font-weight:500">TVV-HCM-012</td>
+                <td><a href="chi-tiet.html" style="font-weight:500">ThS. Trần Hương</a></td>
+                <td><span class="badge" style="background:#DCFCE7;color:#166534;font-size:11px">Người hỗ trợ</span></td>
+                <td><span style="font-size:11px;padding:1px 6px;background:#DBEAFE;color:#1D4ED8;border-radius:4px">Thuế</span></td>
+                <td>Sở TP TP.HCM</td>
+                <td style="font-weight:600">6.5</td>
+                <td><span class="badge badge-success">Đang hoạt động</span></td>
+                <td>10/09/2024</td>
+                <td class="cell-actions"><a href="chi-tiet.html" class="action-btn">Xem</a><button class="action-btn">Sửa</button></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div style="padding:0 24px"><div class="pagination"><div class="pagination-info">Hiển thị 1-20 / 86 kết quả</div><div class="pagination-size"><label>Hiển thị</label><select class="form-control" style="width:auto;display:inline-block;padding:2px 8px;height:28px;font-size:12px"><option>10</option><option selected>20</option><option>50</option><option>100</option></select><span>/ trang</span></div><div class="pagination-pages"><button class="page-btn" disabled>‹</button><button class="page-btn active">1</button><button class="page-btn">2</button><button class="page-btn">...</button><button class="page-btn">5</button><button class="page-btn">›</button></div></div></div>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

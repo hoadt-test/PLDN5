@@ -1,0 +1,273 @@
+{
+  "timestamp": "2026-04-21T08:19:33.454Z",
+  "firstName": "Auto TVV tabmdk 1776757901318",
+  "firstHref": "/chuyen-gia-tvv/a3c546eb-aed8-46ba-9389-298e4c42c53e",
+  "detailUrl": "http://103.172.236.130:3000/chuyen-gia-tvv/a3c546eb-aed8-46ba-9389-298e4c42c53e",
+  "beforeTabClick": {
+    "badges": [
+      "Mới đăng ký",
+      "Dân sự"
+    ],
+    "tabs": [
+      "Hồ sơ",
+      "Thẩm định",
+      "Năng lực",
+      "Lịch sử hỗ trợ",
+      "HĐ tư vấn",
+      "Đánh giá"
+    ]
+  },
+  "afterTabClick": {
+    "url": "http://103.172.236.130:3000/chuyen-gia-tvv/a3c546eb-aed8-46ba-9389-298e4c42c53e",
+    "badges": [
+      "Mới đăng ký",
+      "Dân sự"
+    ]
+  },
+  "form": {
+    "paneText": "Nhóm 1 — Pháp lý (bắt buộc)\nBằng cấp hợp lệ\nChứng chỉ hành nghề\nThẻ hành nghề còn hiệu lực\nKhông có vi phạm đạo đức nghề nghiệp\nKết luận Pháp lý\nĐạt\nKhông đạt\nNhóm 2 — Năng lực chuyên môn\nĐiểm (0–10)\n0\n5\n10\nNhận xét\nNhóm 3 — Hiệu quả & uy tín\nN/A — TVV mới, chưa có lịch sử hỗ trợ\nĐiểm (0–10)\n0\n5\n10\nNhận xét\nNhóm 4 — Mạng lưới\nCó tham gia mạng lưới tư vấn pháp luật\nNhận xét\nKết luận thẩm định\nĐẠT\nKHÔNG ĐẠT\nYÊU CẦU BỔ SUNG\nHủy\nLưu nháp\nGửi KQ\nTrình duyệt",
+    "inputs": [
+      {
+        "tag": "INPUT",
+        "type": "text",
+        "id": "",
+        "placeholder": "",
+        "role": "",
+        "ariaLabel": "",
+        "className": "",
+        "value": "",
+        "disabled": false,
+        "checked": false,
+        "min": "",
+        "max": "",
+        "maxlength": -1
+      },
+      {
+        "tag": "INPUT",
+        "type": "radio",
+        "id": "",
+        "placeholder": "",
+        "role": "",
+        "ariaLabel": "",
+        "className": "ant-radio-input",
+        "value": "DAT",
+        "disabled": false,
+        "checked": false,
+        "min": "",
+        "max": "",
+        "maxlength": -1
+      },
+      {
+        "tag": "INPUT",
+        "type": "radio",
+        "id": "",
+        "placeholder": "",
+        "role": "",
+        "ariaLabel": "",
+        "className": "ant-radio-input",
+        "value": "KHONG_DAT",
+        "disabled": false,
+        "checked": false,
+        "min": "",
+        "max": "",
+        "maxlength": -1
+      },
+      {
+        "tag": "TEXTAREA",
+        "type": "textarea",
+        "id": "nhom2NhanXet",
+        "placeholder": "Nhận xét về năng lực chuyên môn...",
+        "role": "",
+        "ariaLabel": "",
+        "className": "ant-input css-dev-only-do-not-override-ch9ese ant-input-outlined css-var-_r_0_ ant-input-css-var",
+        "value": "",
+        "disabled": false,
+        "min": "",
+        "max": "",
+        "maxlength": 500
+      },
+      {
+        "tag": "INPUT",
+        "type": "checkbox",
+        "id": "",
+        "placeholder": "",
+        "role": "",
+        "ariaLabel": "",
+        "className": "ant-checkbox-input",
+        "value": "on",
+        "disabled": false,
+        "checked": false,
+        "min": "",
+        "max": "",
+        "maxlength": -1
+      },
+      {
+        "tag": "TEXTAREA",
+        "type": "textarea",
+        "id": "nhom3NhanXet",
+        "placeholder": "Nhận xét về hiệu quả & uy tín...",
+        "role": "",
+        "ariaLabel": "",
+        "className": "ant-input css-dev-only-do-not-override-ch9ese ant-input-outlined css-var-_r_0_ ant-input-css-var",
+        "value": "",
+        "disabled": false,
+        "min": "",
+        "max": "",
+        "maxlength": 500
+      },
+      {
+        "tag": "INPUT",
+        "type": "checkbox",
+        "id": "nhom4ThamGia",
+        "placeholder": "",
+        "role": "",
+        "ariaLabel": "",
+        "className": "ant-checkbox-input",
+        "value": "on",
+        "disabled": false,
+        "checked": false,
+        "min": "",
+        "max": "",
+        "maxlength": -1
+      },
+      {
+        "tag": "TEXTAREA",
+        "type": "textarea",
+        "id": "nhom4NhanXet",
+        "placeholder": "Nhận xét về mạng lưới...",
+        "role": "",
+        "ariaLabel": "",
+        "className": "ant-input css-dev-only-do-not-override-ch9ese ant-input-outlined css-var-_r_0_ ant-input-css-var",
+        "value": "",
+        "disabled": false,
+        "min": "",
+        "max": "",
+        "maxlength": 500
+      },
+      {
+        "tag": "INPUT",
+        "type": "radio",
+        "id": "",
+        "placeholder": "",
+        "role": "",
+        "ariaLabel": "",
+        "className": "ant-radio-input",
+        "value": "DAT",
+        "disabled": false,
+        "checked": false,
+        "min": "",
+        "max": "",
+        "maxlength": -1
+      },
+      {
+        "tag": "INPUT",
+        "type": "radio",
+        "id": "",
+        "placeholder": "",
+        "role": "",
+        "ariaLabel": "",
+        "className": "ant-radio-input",
+        "value": "KHONG_DAT",
+        "disabled": false,
+        "checked": false,
+        "min": "",
+        "max": "",
+        "maxlength": -1
+      },
+      {
+        "tag": "INPUT",
+        "type": "radio",
+        "id": "",
+        "placeholder": "",
+        "role": "",
+        "ariaLabel": "",
+        "className": "ant-radio-input",
+        "value": "YEU_CAU_BO_SUNG",
+        "disabled": false,
+        "checked": false,
+        "min": "",
+        "max": "",
+        "maxlength": -1
+      }
+    ],
+    "labels": [
+      "Kết luận Pháp lý",
+      "Kết luận Pháp lý",
+      "Đạt",
+      "Không đạt",
+      "Điểm (0–10)",
+      "Điểm (0–10)",
+      "Nhận xét",
+      "Nhận xét",
+      "N/A — TVV mới, chưa có lịch sử hỗ trợ",
+      "Điểm (0–10)",
+      "Điểm (0–10)",
+      "Nhận xét",
+      "Nhận xét",
+      "Có tham gia mạng lưới tư vấn pháp luật",
+      "Nhận xét",
+      "Nhận xét",
+      "Kết luận thẩm định",
+      "Kết luận thẩm định",
+      "ĐẠT",
+      "KHÔNG ĐẠT",
+      "YÊU CẦU BỔ SUNG"
+    ],
+    "buttons": [
+      {
+        "text": "Hủy",
+        "disabled": false,
+        "cls": "ant-btn css-dev-only-do-not-override-ch9ese css-var-_r_0_ ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+      },
+      {
+        "text": "Lưu nháp",
+        "disabled": false,
+        "cls": "ant-btn css-dev-only-do-not-override-ch9ese css-var-_r_0_ ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+      },
+      {
+        "text": "Gửi KQ",
+        "disabled": false,
+        "cls": "ant-btn css-dev-only-do-not-override-ch9ese css-var-_r_0_ ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+      },
+      {
+        "text": "Trình duyệt",
+        "disabled": true,
+        "cls": "ant-btn css-dev-only-do-not-override-ch9ese css-var-_r_0_ ant-btn-primary ant-btn-color-primary ant-btn-variant-solid"
+      }
+    ],
+    "radios": [
+      {
+        "text": "Đạt",
+        "checked": false
+      },
+      {
+        "text": "Không đạt",
+        "checked": false
+      },
+      {
+        "text": "ĐẠT",
+        "checked": false
+      },
+      {
+        "text": "KHÔNG ĐẠT",
+        "checked": false
+      },
+      {
+        "text": "YÊU CẦU BỔ SUNG",
+        "checked": false
+      }
+    ],
+    "checkboxes": [
+      {
+        "text": "N/A — TVV mới, chưa có lịch sử hỗ trợ",
+        "checked": false
+      },
+      {
+        "text": "Có tham gia mạng lưới tư vấn pháp luật",
+        "checked": false
+      }
+    ],
+    "headings": [],
+    "paneHTML": "<form autocomplete=\"off\" class=\"ant-form ant-form-vertical css-var-_r_0_ ant-form-css-var css-dev-only-do-not-override-ch9ese ant-pro-form css-dev-only-do-not-override-ch9ese\"><input type=\"text\" style=\"display: none;\"><div style=\"margin-bottom: 24px; padding: 16px; border: 1px solid rgb(240, 240, 240); border-radius: 8px;\"><h5 class=\"ant-typography css-dev-only-do-not-override-ch9ese css-var-_r_0_\">Nhóm 1 — Pháp lý (bắt buộc)</h5><div class=\"ant-space css-dev-only-do-not-override-ch9ese ant-space-vertical ant-space-gap-row-small ant-space-gap-col-small css-var-_r_0_\" style=\"margin-bottom: 12px;\"><div class=\"ant-space-item\"><div class=\"ant-space css-dev-only-do-not-override-ch9ese ant-space-horizontal ant-space-align-center ant-space-gap-row-small ant-space-gap-col-small css-var-_r_0_\"><div class=\"ant-space-item\"><span role=\"img\" aria-label=\"check-square\" class=\"anticon anticon-check-square\" style=\"color: rgb(82, 196, 26);\"><svg viewBox=\"64 64 896 896\" focusable=\"false\" data-icon=\"check-square\" width=\"1em\" height=\"1em\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M433.1 657.7a31.8 31.8 0 0051.7 0l210.6-292c3.8-5.3 0-12.7-6.5-12.7H642c-10.2 0-19.9 4.9-25.9 13.3L459 584.3l-71.2-98.8c-6-8.3-15.6-13.3-25.9-13.3H315c-6.5 0-10.3 7.4-6.5 12.7l124.6 172.8z\"></path><path d=\"M880 112H144c-17.7 0-32 14.3-32 32v736c0 17.7 14.3 32 32 32h736c17.7 0 32-14.3 32-32V144c0-17.7-14.3-32-32-32zm-40 728H184V184h656v656z\"></path></svg></span></div><div class=\"ant-space-item\"><span>Bằng cấp hợp lệ</span></div></div></div><div class=\"ant-space-item\"><div class=\"ant-space css-dev-only-do-not-override-ch9ese ant-space-horizontal ant-space-align-center ant-space-gap-row-small ant-space-gap-col-small css-var-_r_0_\"><div class=\"ant-space-item\"><span role=\"img\" aria-label=\"check-square\" class=\"anticon anticon-check-square\" style=\"color: rgb(82, 196, 26);\"><svg viewBox=\"64 64 896 896\" focusable=\"false\" data-icon=\"check-square\" width=\"1em\" height=\"1em\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M433.1 657.7a31.8 31.8 0 0051.7 0l210.6-292c3.8-5.3 0-12.7-6.5-12.7H642c-10.2 0-19.9 4.9-25.9 13.3L459 584.3l-71.2-98.8c-6-8.3-15.6-13.3-25.9-13.3H315c-6.5 0-10.3 7.4-6.5 12.7l124.6 172.8z\"></path><path d=\"M880 112H144c-17.7 0-32 14.3-32 32v736c0 17.7 14.3 32 32 32h736c17.7 0 32-14.3 32-32V144c0-17.7-14.3-32-32-32zm-40 728H184V184h656v656z\"></path></svg></span></div><div class=\"ant-space-item\"><span>Chứng chỉ hành nghề</span></div></div></div><div class=\"ant-space-item\"><div class=\"ant-space css-dev-only-do-not-override-ch9ese ant-space-horizontal ant-space-align-center ant-space-gap-row-small ant-space-gap-col-small css-var-_r_0_\"><div class=\"ant-space-item\"><span role=\"img\" aria-label=\"check-square\" class=\"anticon anticon-check-square\" style=\"color: rgb(82, 196, 26);\"><svg viewBox=\"64 64 896 896\" focusable=\"false\" data-icon=\"check-square\" width=\"1em\" height=\"1em\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M433.1 657.7a31.8 31.8 0 0051.7 0l210.6-292c3.8-5.3 0-12.7-6.5-12.7H642c-10.2 0-19.9 4.9-25.9 13.3L459 584.3l-71.2-98.8c-6-8.3-15.6-13.3-25.9-13.3H315c-6.5 0-10.3 7.4-6.5 12.7l124.6 172.8z\"></path><path d=\"M880 112H144c-17.7 0-32 14.3-32 32v736c0 17.7 14.3 32 32 32h736c17.7 0 32-14.3 32-32V144c0-17.7-14.3-32-32-32zm-40 728H184V184h656v656z\"></path></svg></span></div><div class=\"ant-space-item\"><span>Thẻ hành nghề còn hiệu lực</span></div></div></div><div class=\"ant-space-item\"><div class=\"ant-space css-dev-only-do-not-override-ch9ese ant-space-horizontal ant-space-align-center ant-space-gap-row-small ant-space-gap-col-small css-var-_r_0_\"><div class=\"ant-space-item\"><span role=\"img\" aria-label=\"check-square\" class=\"anticon anticon-check-square\" style=\"color: rgb(82, 196, 26);\"><svg viewBox=\"64 64 896 896\" focusable=\"false\" data-icon=\"check-square\" width=\"1em\" height=\"1em\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M433.1 657.7a31.8 31.8 0 0051.7 0l210.6-292c3.8-5.3 0-12.7-6.5-12.7H642c-10.2 0-19.9 4.9-25.9 13.3L459 584.3l-71.2-98.8c-6-8.3-15.6-13.3-25.9-13.3H315c-6.5 0-10.3 7.4-6.5 12.7l124.6 172.8z\"></path><path d=\"M880 112H144c-17.7 0-32 14.3-32 32v736c0 17.7 14.3 32 32 32h736c17.7 0 32-14.3 32-32V144c0-17.7-14.3-32-32-32zm-40 728H184V184h656v656z\"></path></svg></span></div><div class=\"ant-space-item\"><span>Không có vi phạm đạo đức nghề nghiệp</span></div></div></div></div><div class=\"ant-form-item css-var-_r_0_ ant-form-css-var css-dev-only-do-not-override-ch9ese ant-form-item-vertical\"><div class=\"ant-row ant-form-item-row css-dev-only-do-not-override-ch9ese css-var-_r_0_\"><div class=\"ant-col ant-form-item-label css-dev-only-do-not-override-ch9ese css-var-_r_0_\"><label for=\"nhom1KetQua\" class=\"ant-form-item-required\" title=\"Kết luận Pháp lý\">Kết luận Pháp lý</label></div><div class=\"ant-col ant-form-item-control css-dev-only-do-not-override-ch9ese css-var-_r_0_\"><div class=\"ant-form-item-control-input\"><div class=\"ant-form-item-control-input-content\"><div aria-required=\"true\" role=\"radiogroup\" class=\"ant-radio-group ant-radio-group-outline css-dev-only-do-not-override-ch9ese css-var-_r_0_ ant-radio-css-var\" id=\"nhom1KetQua\"><label class=\"ant-radio-wrapper ant-radio-wrapper-in-form-item css-dev-only-do-not-override-ch9ese css-var-_r_0_ ant-radio-css-var\"><span class=\"ant-radio ant-wave-target\"><input class=\"ant-radio-input\" type=\"radio\" value=\"DAT\" name=\"nhom1KetQua\"></span><span class=\"ant-radio-label\">Đạt</span></label><label class=\"ant-radio-wrapper ant-radio-wrapper-in-form-item css-dev-only-do-not-override-ch9ese css-var-_r_0_ ant-radio-css-var\"><span class=\"ant-radio ant-wave-target\"><input class=\"ant-radio-input\" type=\"radio\" value=\"KHONG_DAT\" name=\"nhom1KetQua\"></span><span class=\"ant-radio-label\">Không đạt</span></label></div></div></div></div></div></div></div><div style=\"margin-bottom: 24px; padding: 16px; border: 1px solid rgb(240, 240, 240); border-radius: 8px;\"><h5 class=\"ant-typography css-dev-only-do-not-override-ch9ese css-var-_r_0_\">Nhóm 2 — Năng lực chuyên môn</h5><div class=\"ant-form-item css-var-_r_0_ ant-form-css-var css-dev-only-do-not-override-ch9ese ant-form-item-vertical\"><div class=\"ant-row ant-form-item-row css-dev-only-do-not-override-ch9ese css-var-_r_0_\"><div class=\"ant-col ant-form-item-label css-dev-only-do-not-override-ch9ese css-var-_r_0_\"><label for=\"nhom2Diem\" class=\"ant-form-item-required\" title=\"Điểm (0–10)\">Điểm (0–10)</label></div><div class=\"ant-col ant-form-item-control css-dev-only-do-not-override-ch9ese css-var-_r_0_\"><div class=\"ant-form-item-control-input\"><div class=\"ant-form-item-control-input-content\"><div class=\"ant-slider css-dev-only-do-not-override-ch9ese css-var-_r_0_ ant-slider-horizontal ant-slider-with-marks\" id=\"nhom2Diem\"><div class=\"ant-slider-rail\"></div><div class=\"ant-slider-track\" style=\"left: 0%; width: 50%;\"></div><div class=\"ant-slider-step\"><span class=\"ant-slider-dot ant-slider-dot-active\" style=\"left: 0%; transform: translateX(-50%);\"></span><span class=\"ant-slider-dot ant-slider-dot-active\" style=\"left: 50%; transform: translateX(-50%);\"></span><span class=\"ant-slider-dot\" style=\"left: 100%; transform: translateX(-50%);\"></span></div><div class=\"ant-slider-handle\" tabindex=\"0\" role=\"slider\" aria-valuemin=\"0\" aria-valuemax=\"10\" aria-valuenow=\"5\" aria-disabled=\"false\" aria-orientation=\"horizontal\" style=\"left: 50%; transform: translateX(-50%);\"></div><div class=\"ant-slider-mark\"><span class=\"ant-slider-mark-text ant-slider-mark-text-active\" style=\"left: 0%; transform: translateX(-50%);\">0</span><span class=\"ant-slider-mark-text ant-slider-mark-text-active\" style=\"left: 50%; transform: translateX(-50%);\">5</span><span class=\"ant-slider-mark-text\" style=\"left: 100%; transform: translateX(-50%);\">10</span></div></div></div></div></div></div></div><div class=\"ant-form-item css-var-_r_0_ ant-form-css-var css-dev-only-do-not-override-ch9ese ant-form-item-vertical\"><div class=\"ant-row ant-form-item-row css-dev-only-do-not-override-ch9ese css-var-_r_0_\"><div class=\"ant-col ant-form-item-label css-dev-only-do-not-override-ch9ese css-var-_r_0_\"><label for=\"nhom2NhanXet\" class=\"\" title=\"Nhận xét\">Nhận xét</label></div><div class=\"ant-col ant-form-item-control css-dev-only-do-not-override-ch9ese css-var-_r_0_\"><div class=\"ant-form-item-control-input\"><div class=\"ant-form-item-control-input-content\"><textarea rows=\"3\" placeholder=\"Nhận xét về năng lực chuyên môn...\" id=\"nhom2NhanXet\" maxlength=\"500\" class=\"ant-input css-dev-only-do-not-override-ch9ese ant-input-outlined css-var-_r_0_ ant-input-css-var\"></textarea></div></div></div></div></div></div><div style=\"margin-bottom: 24px; padding: 16px; border: 1px solid rgb(240, 240, 240); border-radius: 8px;\"><h5 class=\"ant-typography css-dev-only-do-not-override-ch9ese css-var-_r_0_\">Nhóm 3 — Hiệu quả &amp; uy tín</h5><label class=\"ant-checkbox-wrapper css-var-_r_0_ ant-checkbox-css-var css-dev-only-do-not-override-ch9ese\" style=\"margin-bottom: 8px;\"><span class=\"ant-checkbox ant-wave-target css-dev-only-do-not-override-ch9ese\"><input class=\"ant-checkbox-input\" type=\"checkbox\"></span><span class=\"ant-checkbox-label\">N/A — TVV mới, chưa có lịch sử hỗ trợ</span></label><div class=\"ant-form-item css-var-_r_0_ ant-form-css-var css-dev-only-do-not-override-ch9ese ant-form-item-vertical\"><div class=\"ant-row ant-form-item-row css-dev-only-do-not-override-ch9ese css-var-_r_0_\"><div class=\"ant-col ant-form-item-label css-dev-only-do-not-override-ch9ese css-var-_r_0_\"><label for=\"nhom3Diem\" class=\"ant-form-item-required\" title=\"Điểm (0–10)\">Điểm (0–10)</label></div><div class=\"ant-col ant-form-item-control css-dev-only-do-not-override-ch9ese css-var-_r_0_\"><div class=\"ant-form-item-control-input\"><div class=\"ant-form-item-control-input-content\"><div class=\"ant-slider css-dev-only-do-not-override-ch9ese css-var-_r_0_ ant-slider-horizontal ant-slider-with-marks\" id=\"nhom3Diem\"><div class=\"ant-slider-rail\"></div><div class=\"ant-slider-track\" style=\"left: 0%; width: 50%;\"></div><div class=\"ant-slider-step\"><span class=\"ant-slider-dot ant-sli"
+  }
+}

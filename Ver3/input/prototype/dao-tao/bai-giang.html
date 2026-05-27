@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kho tài liệu & bài giảng — PM hỗ trợ pháp lý doanh nghiệp</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/design-system.css">
+  <link rel="stylesheet" href="../css/layout.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <script src="../js/shell.js" defer></script>
+  <script src="../js/app.js" defer></script>
+  <meta name="description" content="Quản lý bài giảng đào tạo">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Bỏ qua đến nội dung chính</a>
+  <div class="viewport-warning"><span class="icon">🖥️</span><div class="message">Yêu cầu ≥ 1024px</div></div>
+  <div class="app-shell">
+    <aside class="sidebar" data-shell></aside>
+    <header class="topbar" data-shell></header>
+    <main class="content" id="main-content">
+      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="../dashboard.html">Trang chủ</a><span class="separator">›</span><a href="#">Đào tạo</a><span class="separator">›</span><span class="current">Kho tài liệu</span></nav>
+      <div class="page-header">
+        <h1 class="page-title">Kho tài liệu & bài giảng</h1>
+        <div class="page-actions"><button class="btn btn-secondary btn-sm">Xuất Excel</button><button class="btn btn-primary">+ Thêm mới</button></div>
+      </div>
+      <div class="filter-bar">
+        <div class="filter-group" style="flex:1.5"><label>Tìm kiếm</label><input type="text" class="form-control search" placeholder="Tên bài giảng..."></div>
+        <div class="filter-group"><label>Loại</label><select class="form-control"><option>Tất cả</option><option> Slide</option><option> PDF</option><option>🎬 Video</option></select></div>
+        <div class="filter-group"><label>Lĩnh vực</label><select class="form-control"><option>Tất cả</option><option>Lao động</option><option>Đất đai</option><option>Thuế</option><option>DN</option></select></div>
+        <div class="filter-group"><label>Công khai</label><select class="form-control"><option>Tất cả</option><option>Đã công khai</option><option>Chưa công khai</option></select></div>
+        <div class="filter-group" style="align-self:flex-end"><button class="btn btn-primary btn-sm">Tìm kiếm</button></div>
+        <div class="filter-group" style="align-self:flex-end"><button class="btn btn-ghost btn-sm">↻ Xóa bộ lọc</button></div>
+      </div>
+      <div class="card">
+        <div class="data-table-wrapper">
+          <table class="data-table">
+            <thead><tr><th style="width:48px"></th><th style="min-width:250px">Tên bài giảng</th><th>Loại</th><th>Lĩnh vực</th><th>Kích thước</th><th>Công khai</th><th>Người tạo</th><th>Ngày tạo</th><th>Hành động</th></tr></thead>
+            <tbody>
+              <tr>
+                <td><div style="width:40px;height:40px;background:#DBEAFE;border-radius:4px;display:flex;align-items:center;justify-content:center">⊳</div></td>
+                <td><a href="#" style="font-weight:500">Ưu đãi thuế TNDN cho DN siêu nhỏ</a></td>
+                <td><span class="badge" style="background:#DBEAFE;color:#1D4ED8;font-size:11px"> Slide</span></td>
+                <td><span style="font-size:11px;padding:2px 6px;background:var(--color-bg-page);border-radius:4px">Thuế</span></td>
+                <td>3.2 MB</td>
+                <td><label style="position:relative;display:inline-block;width:36px;height:20px"><input type="checkbox" checked style="opacity:0;width:0;height:0"><span style="position:absolute;cursor:pointer;top:0;left:0;right:0;bottom:0;background:#22C55E;border-radius:10px;transition:.3s"></span></label></td>
+                <td>Phạm N. Bích</td>
+                <td>20/03/2026</td>
+                <td class="cell-actions"><a href="#" class="action-btn">Xem</a><button class="action-btn">Tải về</button><button class="action-btn">Sửa</button><button class="action-btn action-danger">Xóa</button></td>
+              </tr>
+              <tr>
+                <td><div style="width:40px;height:40px;background:#FEE2E2;border-radius:4px;display:flex;align-items:center;justify-content:center">⊳</div></td>
+                <td><a href="#" style="font-weight:500">NĐ 39/2018 — Phân loại DN nhỏ và vừa</a></td>
+                <td><span class="badge" style="background:#FEE2E2;color:#DC2626;font-size:11px"> PDF</span></td>
+                <td><span style="font-size:11px;padding:2px 6px;background:var(--color-bg-page);border-radius:4px">DN</span></td>
+                <td>1.8 MB</td>
+                <td><label style="position:relative;display:inline-block;width:36px;height:20px"><input type="checkbox" checked style="opacity:0;width:0;height:0"><span style="position:absolute;cursor:pointer;top:0;left:0;right:0;bottom:0;background:#22C55E;border-radius:10px;transition:.3s"></span></label></td>
+                <td>Nguyễn Admin</td>
+                <td>15/03/2026</td>
+                <td class="cell-actions"><a href="#" class="action-btn">Xem</a><button class="action-btn">Tải về</button><button class="action-btn">Sửa</button><button class="action-btn action-danger">Xóa</button></td>
+              </tr>
+              <tr>
+                <td><div style="width:40px;height:40px;background:#F3E8FF;border-radius:4px;display:flex;align-items:center;justify-content:center">🎬</div></td>
+                <td><a href="#" style="font-weight:500">Hướng dẫn kê khai thuế TNDN online</a></td>
+                <td><span class="badge" style="background:#F3E8FF;color:#7C3AED;font-size:11px">🎬 Video</span></td>
+                <td><span style="font-size:11px;padding:2px 6px;background:var(--color-bg-page);border-radius:4px">Thuế</span></td>
+                <td>—</td>
+                <td><label style="position:relative;display:inline-block;width:36px;height:20px"><input type="checkbox" style="opacity:0;width:0;height:0"><span style="position:absolute;cursor:pointer;top:0;left:0;right:0;bottom:0;background:#D1D5DB;border-radius:10px;transition:.3s"></span></label></td>
+                <td>Trần Hương</td>
+                <td>10/03/2026</td>
+                <td class="cell-actions"><a href="#" class="action-btn">Xem</a><button class="action-btn">Sửa</button><button class="action-btn action-danger">Xóa</button></td>
+              </tr>
+              <tr>
+                <td><div style="width:40px;height:40px;background:#DBEAFE;border-radius:4px;display:flex;align-items:center;justify-content:center">⊳</div></td>
+                <td><a href="#" style="font-weight:500">Luật Lao động 2019 — Các điểm mới</a></td>
+                <td><span class="badge" style="background:#DBEAFE;color:#1D4ED8;font-size:11px"> Slide</span></td>
+                <td><span style="font-size:11px;padding:2px 6px;background:var(--color-bg-page);border-radius:4px">Lao động</span></td>
+                <td>5.1 MB</td>
+                <td><label style="position:relative;display:inline-block;width:36px;height:20px"><input type="checkbox" checked style="opacity:0;width:0;height:0"><span style="position:absolute;cursor:pointer;top:0;left:0;right:0;bottom:0;background:#22C55E;border-radius:10px;transition:.3s"></span></label></td>
+                <td>Nguyễn V. An</td>
+                <td>05/02/2026</td>
+                <td class="cell-actions"><a href="#" class="action-btn">Xem</a><button class="action-btn">Tải về</button><button class="action-btn">Sửa</button><button class="action-btn action-danger">Xóa</button></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div style="padding:0 24px"><div class="pagination"><div class="pagination-info">Hiển thị 1-4 / 18 tài liệu</div><div class="pagination-size"><label>Hiển thị</label><select class="form-control" style="width:auto;display:inline-block;padding:2px 8px;height:28px;font-size:12px"><option>10</option><option selected>20</option><option>50</option><option>100</option></select><span>/ trang</span></div><div class="pagination-pages"><button class="page-btn" disabled>‹</button><button class="page-btn active">1</button><button class="page-btn">2</button><button class="page-btn">›</button></div></div></div>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

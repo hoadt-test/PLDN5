@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chi tiết Khóa học KH-20260401-003 — PM hỗ trợ pháp lý doanh nghiệp</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/design-system.css">
+  <link rel="stylesheet" href="../css/layout.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <script src="../js/shell.js" defer></script>
+  <script src="../js/app.js" defer></script>
+  <meta name="description" content="Chi tiết khóa học đào tạo">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Bỏ qua đến nội dung chính</a>
+  <div class="viewport-warning"><span class="icon">🖥️</span><div class="message">Yêu cầu ≥ 1024px</div></div>
+  <div class="app-shell">
+    <aside class="sidebar" data-shell></aside>
+    <header class="topbar" data-shell></header>
+    <main class="content" id="main-content">
+      <!-- Breadcrumb (C01) — fixed: added "Khóa học" level -->
+      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="../dashboard.html">Trang chủ</a><span class="separator">›</span><a href="#">Đào tạo</a><span class="separator">›</span><a href="khoa-hoc.html">Khóa học</a><span class="separator">›</span><span class="current">KH-20260401-003</span></nav>
+
+      <!-- Page Header -->
+      <div class="page-header">
+        <div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap">
+          <a href="khoa-hoc.html" class="btn btn-ghost btn-sm">← Quay lại</a>
+          <h1 class="page-title" style="margin:0">Thuế TNDN — Ưu đãi DN nhỏ</h1>
+          <span class="badge" style="background:#DBEAFE;color:#1D4ED8">Đang diễn ra</span>
+        </div>
+        <div class="page-actions">
+          <button class="btn btn-secondary btn-sm">Sửa</button>
+          <button class="btn btn-primary btn-sm">Công khai</button>
+        </div>
+      </div>
+
+      <!-- Stepper SM-KHOAHOC -->
+      <div class="stepper" style="margin-bottom:24px;">
+        <div class="step completed"><div class="step-indicator">✓</div><div class="step-label">Dự thảo</div></div>
+        <div class="step-line completed"></div>
+        <div class="step completed"><div class="step-indicator">✓</div><div class="step-label">Chờ duyệt</div></div>
+        <div class="step-line completed"></div>
+        <div class="step completed"><div class="step-indicator">✓</div><div class="step-label">Đã duyệt</div></div>
+        <div class="step-line completed"></div>
+        <div class="step completed"><div class="step-indicator">✓</div><div class="step-label">Đã công khai</div></div>
+        <div class="step-line completed"></div>
+        <div class="step active"><div class="step-indicator">5</div><div class="step-label">Đang diễn ra</div></div>
+        <div class="step-line"></div>
+        <div class="step"><div class="step-indicator">6</div><div class="step-label">Đã kết thúc</div></div>
+        <div class="step-line"></div>
+        <div class="step"><div class="step-indicator">7</div><div class="step-label">Chờ duyệt KQ</div></div>
+        <div class="step-line"></div>
+        <div class="step"><div class="step-indicator">8</div><div class="step-label">Hoàn thành</div></div>
+      </div>
+
+      <!-- 7-Tab Bar — §MH-03.2 spec: 7 tabs for Khóa học chi tiết -->
+      <div class="tabs" style="margin-bottom:16px;">
+        <div class="tab active" data-tab="tab-info">Thông tin</div>
+        <div class="tab" data-tab="tab-schedule">Lịch học</div>
+        <div class="tab" data-tab="tab-students">Học viên <span class="count">15</span></div>
+        <div class="tab" data-tab="tab-attendance">Điểm danh</div>
+        <div class="tab" data-tab="tab-results">Kết quả kiểm tra</div>
+        <div class="tab" data-tab="tab-lessons">Bài giảng <span class="count">3</span></div>
+        <div class="tab" data-tab="tab-certs" style="opacity:0.5" title="Chỉ hiện khi khóa HOÀN THÀNH">Chứng nhận</div>
+      </div>
+
+      <!-- Tab 1: Thông tin -->
+      <div class="card" style="margin-bottom:12px">
+        <div class="card-header" style="cursor:pointer" onclick="this.parentElement.classList.toggle('collapsed')"><span class="card-title">Thông tin</span><span style="color:var(--color-text-secondary)">▼</span></div>
+        <div class="card-body">
+          <div class="detail-grid">
+            <div class="detail-field"><div class="field-label">Mã khóa học</div><div class="field-value">KH-20260401-003</div></div>
+            <div class="detail-field"><div class="field-label">Chương trình đào tạo</div><div class="field-value"><a href="#">CTDT-BTP-2026-001</a> — Nâng cao năng lực hỗ trợ pháp lý</div></div>
+            <div class="detail-field"><div class="field-label">Hình thức</div><div class="field-value"><span class="badge" style="background:#DBEAFE;color:#1D4ED8">Trực tuyến</span></div></div>
+            <div class="detail-field"><div class="field-label">Thời gian</div><div class="field-value">01/04/2026 — 15/04/2026</div></div>
+            <div class="detail-field"><div class="field-label">Đối tượng</div><div class="field-value">Cán bộ nghiệp vụ Sở Tư pháp, tư vấn viên trên toàn quốc</div></div>
+            <div class="detail-field"><div class="field-label">Địa điểm</div><div class="field-value">Nền tảng E-Learning (Zoom + LMS)</div></div>
+            <div class="detail-field"><div class="field-label">Số học viên đăng ký / Tối đa</div><div class="field-value"><span style="font-weight:600">15 / 30</span></div></div>
+            <div class="detail-field"><div class="field-label">Lĩnh vực</div><div class="field-value">Thuế</div></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Giảng viên -->
+      <div class="card" style="margin-bottom:12px">
+        <div class="card-header"><span class="card-title">Giảng viên</span></div>
+        <div class="card-body">
+          <div style="display:flex;gap:16px;flex-wrap:wrap">
+            <div style="padding:12px 16px;border:1px solid var(--color-border);border-radius:var(--border-radius-md);display:flex;gap:12px;align-items:center;min-width:280px">
+              <div style="width:40px;height:40px;background:var(--color-primary);color:#fff;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:600">PB</div>
+              <div><div style="font-weight:500">TS. Phạm Ngọc Bích</div><div style="font-size:12px;color:var(--color-text-secondary)">Giảng viên chính — Luật Thuế</div></div>
+            </div>
+            <div style="padding:12px 16px;border:1px solid var(--color-border);border-radius:var(--border-radius-md);display:flex;gap:12px;align-items:center;min-width:280px">
+              <div style="width:40px;height:40px;background:var(--color-text-secondary);color:#fff;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:600">TH</div>
+              <div><div style="font-weight:500">ThS. Trần Hương</div><div style="font-size:12px;color:var(--color-text-secondary)">Trợ giảng</div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tab 6: Bài giảng -->
+      <div class="card" style="margin-bottom:12px">
+        <div class="card-header"><span class="card-title">Bài giảng</span></div>
+        <div class="card-body">
+          <table class="data-table" style="font-size:13px">
+            <thead><tr><th>Tên bài giảng</th><th>Loại</th><th>Kích thước</th><th>Công khai</th><th>Hành động</th></tr></thead>
+            <tbody>
+              <tr><td style="font-weight:500">Ưu đãi thuế TNDN cho DN siêu nhỏ — Slide</td><td><span class="badge" style="background:#DBEAFE;color:#1D4ED8;font-size:11px">Slide</span></td><td>3.2 MB</td><td>✓</td><td><button class="action-btn" title="Xem">Xem</button><button class="action-btn" title="Tải">Tải</button></td></tr>
+              <tr><td style="font-weight:500">NĐ 39/2018 — Phân loại DN nhỏ và vừa</td><td><span class="badge" style="background:#FEE2E2;color:#DC2626;font-size:11px">PDF</span></td><td>1.8 MB</td><td>✓</td><td><button class="action-btn" title="Xem">Xem</button><button class="action-btn" title="Tải">Tải</button></td></tr>
+              <tr><td style="font-weight:500">Video: Hướng dẫn kê khai thuế TNDN online</td><td><span class="badge" style="background:#F3E8FF;color:#7C3AED;font-size:11px">Video</span></td><td>—</td><td>✕</td><td><button class="action-btn" title="Xem">Xem</button></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- Tab 3: Học viên -->
+      <div class="card" style="margin-bottom:12px">
+        <div class="card-header"><span class="card-title">Danh sách Học viên (15/30)</span></div>
+        <div class="card-body">
+          <table class="data-table" style="font-size:13px">
+            <thead><tr><th>#</th><th>Họ tên</th><th>Đơn vị</th><th>Email</th><th>Ngày ĐK</th><th>Trạng thái</th></tr></thead>
+            <tbody>
+              <tr><td>1</td><td>Nguyễn Thị Mai</td><td>Sở TP Hà Nội</td><td>mai.nt@sotpha.gov.vn</td><td>02/04/2026</td><td><span class="badge badge-success" style="font-size:11px">Đã duyệt</span></td></tr>
+              <tr><td>2</td><td>Lê Hoàng Nam</td><td>Sở TP TP.HCM</td><td>nam.lh@sottphcm.gov.vn</td><td>01/04/2026</td><td><span class="badge badge-success" style="font-size:11px">Đã duyệt</span></td></tr>
+              <tr><td>3</td><td>Vũ Minh Quân</td><td>Sở TP Đà Nẵng</td><td>quan.vm@sotpdn.gov.vn</td><td>01/04/2026</td><td><span class="badge badge-success" style="font-size:11px">Đã duyệt</span></td></tr>
+              <tr><td colspan="6" style="text-align:center;color:var(--color-text-secondary);font-size:12px">... và 12 học viên khác</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- Lịch sử xử lý -->
+      <div class="card">
+        <div class="card-header"><span class="card-title">Lịch sử</span></div>
+        <div class="card-body" style="padding-bottom:0">
+          <div class="timeline">
+            <div class="timeline-item"><div class="timeline-marker" style="background:var(--color-info)"></div><div class="timeline-content"><div class="timeline-title">Khóa học bắt đầu</div><div class="timeline-desc">Auto-transition: DA_CONG_KHAI → DANG_DIEN_RA</div><div class="timeline-time">01/04/2026 00:00</div></div></div>
+            <div class="timeline-item"><div class="timeline-marker" style="background:var(--color-success)"></div><div class="timeline-content"><div class="timeline-title">Công khai lên Cổng PLQG</div><div class="timeline-desc">CB NV đã công khai thông tin khóa học. API push thành công.</div><div class="timeline-time">28/03/2026 16:00</div></div></div>
+            <div class="timeline-item"><div class="timeline-marker" style="background:var(--color-success)"></div><div class="timeline-content"><div class="timeline-title">Phê duyệt khóa học</div><div class="timeline-desc">CB PD Nguyễn Admin đã phê duyệt.</div><div class="timeline-time">27/03/2026 10:00</div></div></div>
+            <div class="timeline-item"><div class="timeline-marker" style="background:var(--color-warning)"></div><div class="timeline-content"><div class="timeline-title">Gửi phê duyệt (AT-01)</div><div class="timeline-desc">CB NV gửi phê duyệt. Thông báo email + in-app cho CB PD.</div><div class="timeline-time">25/03/2026 14:00</div></div></div>
+            <div class="timeline-item"><div class="timeline-marker" style="background:var(--color-info)"></div><div class="timeline-content"><div class="timeline-title">Tạo khóa học</div><div class="timeline-desc">Khóa học KH-20260401-003 được tạo dưới CTDT-BTP-2026-001.</div><div class="timeline-time">20/03/2026 09:00</div></div></div>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,117 @@
+{
+  "timestamp": "2026-04-21T08:17:44.135Z",
+  "list_canbo_tw": {
+    "accountKey": "canbo_tw",
+    "url": "http://103.172.236.130:3000/dashboard",
+    "listUrl": "http://103.172.236.130:3000/chuyen-gia-tvv/danh-sach",
+    "tabs": [
+      "Đang hoạt động",
+      "Tạm dừng",
+      "Mới đăng ký\n30",
+      "Chờ thẩm định",
+      "Chờ phê duyệt"
+    ],
+    "tab_Đang hoạt động": {
+      "rowCount": 1,
+      "firstLink": "/chuyen-gia-tvv/268fa2bc-a8b2-4e91-9d41-01002c3924c6"
+    },
+    "tab_Tạm dừng": {
+      "rowCount": 0,
+      "firstLink": null
+    },
+    "tab_Mới đăng ký": {
+      "rowCount": 20,
+      "firstLink": "/chuyen-gia-tvv/a3c546eb-aed8-46ba-9389-298e4c42c53e"
+    },
+    "tab_Chờ thẩm định": {
+      "rowCount": 0,
+      "firstLink": null
+    },
+    "tab_Chờ phê duyệt": {
+      "rowCount": 0,
+      "firstLink": null
+    }
+  },
+  "list_canbo_tinh": {
+    "accountKey": "canbo_tinh",
+    "url": "http://103.172.236.130:3000/dashboard",
+    "listUrl": "http://103.172.236.130:3000/chuyen-gia-tvv/danh-sach",
+    "tabs": [
+      "Đang hoạt động",
+      "Tạm dừng",
+      "Mới đăng ký\n30",
+      "Chờ thẩm định",
+      "Chờ phê duyệt"
+    ],
+    "tab_Đang hoạt động": {
+      "rowCount": 1,
+      "firstLink": "/chuyen-gia-tvv/268fa2bc-a8b2-4e91-9d41-01002c3924c6"
+    },
+    "tab_Tạm dừng": {
+      "rowCount": 0,
+      "firstLink": null
+    },
+    "tab_Mới đăng ký": {
+      "rowCount": 20,
+      "firstLink": "/chuyen-gia-tvv/a3c546eb-aed8-46ba-9389-298e4c42c53e"
+    },
+    "tab_Chờ thẩm định": {
+      "rowCount": 0,
+      "firstLink": null
+    },
+    "tab_Chờ phê duyệt": {
+      "rowCount": 0,
+      "firstLink": null
+    }
+  },
+  "list_canbo_bn": {
+    "accountKey": "canbo_bn",
+    "url": "http://103.172.236.130:3000/dashboard",
+    "listUrl": "http://103.172.236.130:3000/chuyen-gia-tvv/danh-sach",
+    "tabs": [
+      "Đang hoạt động",
+      "Tạm dừng",
+      "Mới đăng ký\n30",
+      "Chờ thẩm định",
+      "Chờ phê duyệt"
+    ],
+    "tab_Đang hoạt động": {
+      "rowCount": 1,
+      "firstLink": "/chuyen-gia-tvv/268fa2bc-a8b2-4e91-9d41-01002c3924c6"
+    },
+    "tab_Tạm dừng": {
+      "rowCount": 0,
+      "firstLink": null
+    },
+    "tab_Mới đăng ký": {
+      "rowCount": 20,
+      "firstLink": "/chuyen-gia-tvv/a3c546eb-aed8-46ba-9389-298e4c42c53e"
+    },
+    "tab_Chờ thẩm định": {
+      "rowCount": 0,
+      "firstLink": null
+    },
+    "tab_Chờ phê duyệt": {
+      "rowCount": 0,
+      "firstLink": null
+    }
+  },
+  "targetAccount": "canbo_tw",
+  "targetTab": "tab_Mới đăng ký",
+  "targetLink": "/chuyen-gia-tvv/a3c546eb-aed8-46ba-9389-298e4c42c53e",
+  "detail": {
+    "detailUrl": "http://103.172.236.130:3000/chuyen-gia-tvv/a3c546eb-aed8-46ba-9389-298e4c42c53e",
+    "atUrl": "http://103.172.236.130:3000/login",
+    "header": {
+      "tabs": [],
+      "badges": [],
+      "buttons": [
+        "Đăng nhập",
+        "Đăng nhập bằng VNeID"
+      ],
+      "h1": ""
+    },
+    "thamDinhTabMissing": true,
+    "allTabsHere": []
+  }
+}

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quản lý danh mục — PM hỗ trợ pháp lý doanh nghiệp</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/design-system.css"><link rel="stylesheet" href="../css/layout.css"><link rel="stylesheet" href="../css/components.css">
+  <script src="../js/shell.js" defer></script><script src="../js/app.js" defer></script>
+  <meta name="description" content="Quản trị danh mục dùng chung">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Bỏ qua đến nội dung chính</a>
+<div class="viewport-warning"><span class="icon">🖥️</span><div class="message">Yêu cầu ≥ 1024px</div></div>
+<div class="app-shell">
+  <aside class="sidebar" data-shell></aside><header class="topbar" data-shell></header>
+  <main class="content" id="main-content">
+    <nav class="breadcrumb" aria-label="Breadcrumb"><a href="../dashboard.html">Trang chủ</a><span class="separator">›</span><span class="current">Quản trị > Danh mục</span></nav>
+    <div class="page-header"><h1 class="page-title">Quản lý danh mục</h1></div>
+    <div style="display:grid;grid-template-columns:240px 1fr;gap:16px">
+      <!-- Left: Side tabs (14 tabs) -->
+      <div class="card" style="align-self:start">
+       <div class="card-body" style="padding:0">
+          <div style="padding:10px 16px;background:var(--color-primary);color:#fff;font-weight:500;font-size:13px;cursor:pointer">Lĩnh vực pháp lý</div>
+          <div style="padding:8px 16px;font-size:13px;cursor:pointer;border-bottom:1px solid var(--color-border)">Loại hình hỗ trợ</div>
+          <div style="padding:8px 16px;font-size:13px;cursor:pointer;border-bottom:1px solid var(--color-border)">Chương trình hỗ trợ</div>
+          <div style="padding:8px 16px;font-size:13px;cursor:pointer;border-bottom:1px solid var(--color-border)">Tình trạng vụ việc</div>
+          <div style="padding:8px 16px;font-size:13px;cursor:pointer;border-bottom:1px solid var(--color-border)">Cơ quan Đơn vị</div>
+          <div style="padding:8px 16px;font-size:13px;cursor:pointer;border-bottom:1px solid var(--color-border)">Tổ chức tư vấn</div>
+          <div style="padding:8px 16px;font-size:13px;cursor:pointer;border-bottom:1px solid var(--color-border)">Loại doanh nghiệp</div>
+          <div style="padding:8px 16px;font-size:13px;cursor:pointer;border-bottom:1px solid var(--color-border)">Hồ sơ đề nghị hỗ trợ</div>
+          <div style="padding:8px 16px;font-size:13px;cursor:pointer;border-bottom:1px solid var(--color-border)">Hồ sơ đề nghị thanh toán</div>
+          <div style="padding:8px 16px;font-size:13px;cursor:pointer;border-bottom:1px solid var(--color-border)">Tiêu chí đánh giá hiệu quả</div>
+          <div style="padding:8px 16px;font-size:13px;cursor:pointer;border-bottom:1px solid var(--color-border)">Tiêu chí đánh giá chi phí</div>
+          <div style="padding:8px 16px;font-size:13px;cursor:pointer;border-bottom:1px solid var(--color-border)">Loại tài khoản</div>
+          <div style="padding:8px 16px;font-size:13px;cursor:pointer;border-bottom:1px solid var(--color-border)">Loại hình tiếp nhận</div>
+          <div style="padding:8px 16px;font-size:13px;cursor:pointer">Kênh tiếp nhận</div>
+        </div>
+      </div>
+      <!-- Right: CRUD table -->
+      <div>
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px">
+          <div style="display:flex;gap:8px;align-items:center"><input type="text" class="form-control" placeholder="Tìm theo mã hoặc tên..." style="width:280px"><button class="btn btn-primary btn-sm">Tìm kiếm</button></div>
+          <button class="btn btn-primary">+ Thêm mới</button>
+        </div>
+        <div class="card">
+          <div class="data-table-wrapper">
+            <table class="data-table">
+              <thead><tr><th>Mã</th><th style="min-width:200px">Tên</th><th>Mô tả</th><th>Thứ tự</th><th>Trạng thái</th><th>Hành động</th></tr></thead>
+              <tbody>
+                <tr><td style="font-weight:500">LVPL_LAODONG</td><td>Pháp luật Lao động</td><td>BLLĐ 2019 và các NĐ hướng dẫn</td><td>1</td><td><label style="position:relative;display:inline-block;width:36px;height:20px"><input type="checkbox" checked style="opacity:0;width:0;height:0"><span style="position:absolute;cursor:pointer;top:0;left:0;right:0;bottom:0;background:#22C55E;border-radius:10px"></span></label></td><td class="cell-actions"><button class="action-btn">Sửa</button><button class="action-btn action-danger">Xóa</button></td></tr>
+                <tr><td style="font-weight:500">LVPL_DATDAI</td><td>Pháp luật Đất đai</td><td>Luật Đất đai 2024 + NĐ hướng dẫn</td><td>2</td><td><label style="position:relative;display:inline-block;width:36px;height:20px"><input type="checkbox" checked style="opacity:0;width:0;height:0"><span style="position:absolute;cursor:pointer;top:0;left:0;right:0;bottom:0;background:#22C55E;border-radius:10px"></span></label></td><td class="cell-actions"><button class="action-btn">Sửa</button><button class="action-btn action-danger">Xóa</button></td></tr>
+                <tr><td style="font-weight:500">LVPL_THUE</td><td>Pháp luật Thuế</td><td>Luật QL thuế, Luật Thuế TNDN</td><td>3</td><td><label style="position:relative;display:inline-block;width:36px;height:20px"><input type="checkbox" checked style="opacity:0;width:0;height:0"><span style="position:absolute;cursor:pointer;top:0;left:0;right:0;bottom:0;background:#22C55E;border-radius:10px"></span></label></td><td class="cell-actions"><button class="action-btn">Sửa</button><button class="action-btn action-danger">Xóa</button></td></tr>
+                <tr><td style="font-weight:500">LVPL_DN</td><td>Pháp luật Doanh nghiệp</td><td>LDN 2020, Luật Đầu tư</td><td>4</td><td><label style="position:relative;display:inline-block;width:36px;height:20px"><input type="checkbox" checked style="opacity:0;width:0;height:0"><span style="position:absolute;cursor:pointer;top:0;left:0;right:0;bottom:0;background:#22C55E;border-radius:10px"></span></label></td><td class="cell-actions"><button class="action-btn">Sửa</button><button class="action-btn action-danger">Xóa</button></td></tr>
+                <tr><td style="font-weight:500">LVPL_HINHSU</td><td>Pháp luật Hình sự</td><td>BLHS 2015 sửa đổi 2017</td><td>5</td><td><label style="position:relative;display:inline-block;width:36px;height:20px"><input type="checkbox" style="opacity:0;width:0;height:0"><span style="position:absolute;cursor:pointer;top:0;left:0;right:0;bottom:0;background:#D1D5DB;border-radius:10px"></span></label></td><td class="cell-actions"><button class="action-btn">Sửa</button><button class="action-btn action-danger">Xóa</button></td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+</div>
+</body></html>

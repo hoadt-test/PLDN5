@@ -1,0 +1,72 @@
+{
+  "generatedAt": "2026-04-19T07:37:05.943Z",
+  "sections": [
+    {
+      "label": "linhVuc-options",
+      "options": [
+        "Dân sự",
+        "Hình sự",
+        "Hành chính",
+        "Lao động",
+        "Đất đai",
+        "Hôn nhân gia đình",
+        "Kinh doanh thương mại",
+        "Khiếu nại tố cáo",
+        "Thuế",
+        "Sở hữu trí tuệ"
+      ]
+    },
+    {
+      "label": "nguoiXuLy-options",
+      "options": [
+        "Lãnh đạo TW",
+        "QT Hệ thống BN",
+        "QT Hệ thống ĐP",
+        "Phạm Văn GV",
+        "QT Hệ thống TW",
+        "Cán bộ BN",
+        "Nguyễn Văn NHT",
+        "Cán bộ Tỉnh",
+        "Trần Văn TVV",
+        "Lê Văn CG"
+      ]
+    },
+    {
+      "label": "edit-drawer",
+      "editDrawerTitle": "Chỉnh sửa cấu hình phân công",
+      "editFields": {
+        "uuTien": "1"
+      }
+    },
+    {
+      "label": "delete-confirm",
+      "popconfirm": {
+        "class": "ant-popover ant-popover-css-var css-dev-only-do-not-override-ch9ese css-var-_r_0_ css-dev-only-do-not-override-ch9ese css-var-_r_0_ ant-popconfirm ant-popover-placement-top",
+        "text": "Xóa cấu hình phân công?\nBạn có chắc muốn xóa cấu hình này không?\nHủy\nXóa",
+        "buttons": [
+          "Hủy",
+          "Xóa"
+        ]
+      }
+    },
+    {
+      "label": "poweroff-confirm",
+      "popconfirm": {
+        "class": "ant-popover ant-popover-hidden ant-popover-css-var css-dev-only-do-not-override-ch9ese css-var-_r_0_ css-dev-only-do-not-override-ch9ese css-var-_r_0_ ant-popconfirm ant-popover-placement-top",
+        "text": "Xóa cấu hình phân công?Bạn có chắc muốn xóa cấu hình này không?HủyXóa",
+        "buttons": [
+          "Hủy",
+          "Xóa"
+        ]
+      }
+    },
+    {
+      "label": "canbo_tw-access-admin-url",
+      "url": "http://103.172.236.130:3000/login",
+      "h1": "",
+      "hasTable": false,
+      "hasAddBtn": false,
+      "pageText": ""
+    }
+  ]
+}

@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tổng quan — PM hỗ trợ pháp lý doanh nghiệp</title>
+  <meta name="description" content="Tổng quan hệ thống hỗ trợ pháp lý doanh nghiệp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/design-system.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <script src="js/shell.js" defer></script>
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Bỏ qua đến nội dung chính</a>
+  <div class="viewport-warning">
+    <span class="icon">🖥️</span>
+    <div class="message">Hệ thống yêu cầu màn hình tối thiểu 1024px.<br>Vui lòng sử dụng máy tính.</div>
+  </div>
+
+  <div class="app-shell">
+    <aside class="sidebar" data-shell></aside>
+    <header class="topbar" data-shell></header>
+
+    <main class="content" id="main-content">
+      <!-- Breadcrumb (C01) -->
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="dashboard.html">Trang chủ</a>
+        <span class="separator">›</span>
+        <span class="current">Tổng quan</span>
+      </nav>
+
+      <!-- Page Header (C02) -->
+      <div class="page-header">
+        <h1 class="page-title">Tổng quan hệ thống</h1>
+        <div class="page-actions">
+          <span class="dash-update-time">Cập nhật lúc 16:35</span>
+          <button class="btn btn-secondary btn-sm"><svg class="btn-icon-svg" viewBox="0 0 16 16"><path d="M13.65 2.35A8 8 0 1 0 16 8h-2a6 6 0 1 1-1.76-4.24L10 6h6V0l-2.35 2.35z" fill="currentColor"/></svg> Làm mới</button>
+        </div>
+      </div>
+
+      <!-- Filter Bar — §MH-01 -->
+      <div class="filter-bar dash-filter">
+        <div class="filter-group">
+          <label>Năm</label>
+          <select class="form-control" id="dash-year">
+            <option selected>2026</option>
+            <option>2025</option>
+            <option>2024</option>
+          </select>
+        </div>
+        <div class="filter-group">
+          <label>Từ ngày</label>
+          <input type="date" class="form-control" value="2026-01-01">
+        </div>
+        <div class="filter-group">
+          <label>Đến ngày</label>
+          <input type="date" class="form-control" value="2026-04-03">
+        </div>
+        <div class="filter-group">
+          <label>Đơn vị</label>
+          <select class="form-control">
+            <option>Tất cả (Toàn quốc)</option>
+            <option>Sở Tư pháp Hà Nội</option>
+            <option>Sở Tư pháp TP.HCM</option>
+            <option>Sở Tư pháp Đà Nẵng</option>
+            <option>Cục Bổ trợ tư pháp — Bộ Tư pháp</option>
+          </select>
+        </div>
+        <div class="filter-group" style="align-self:flex-end">
+          <button class="btn btn-primary btn-sm">Áp dụng</button>
+        </div>
+        <div class="filter-group" style="align-self:flex-end">
+          <button class="btn btn-ghost btn-sm">↻ Xóa bộ lọc</button>
+        </div>
+      </div>
+
+      <!-- KPI Cards — §MH-01 Thành phần 3-5 — Compact 2-row layout -->
+      <div style="display:grid;grid-template-columns:repeat(5,1fr);gap:12px">
+        <div class="kpi-card" style="padding:12px" onclick="location.href='hoi-dap/danh-sach.html'">
+          <div style="display:flex;align-items:center;gap:8px">
+            <div class="kpi-icon kpi-icon-blue" style="width:32px;height:32px;flex-shrink:0"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" style="width:16px;height:16px"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div>
+            <div><div style="font-size:20px;font-weight:700;line-height:1">247</div><div style="font-size:10px;color:var(--color-text-secondary);margin-top:2px">Hỏi đáp pháp lý mới</div></div>
+          </div>
+          <div class="kpi-trend up" style="margin-top:6px;font-size:10px">↑ +32 so với cùng kỳ</div>
+        </div>
+        <div class="kpi-card" style="padding:12px" onclick="location.href='vu-viec/danh-sach.html'">
+          <div style="display:flex;align-items:center;gap:8px">
+            <div class="kpi-icon kpi-icon-blue" style="width:32px;height:32px;flex-shrink:0"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" style="width:16px;height:16px"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/></svg></div>
+            <div><div style="font-size:20px;font-weight:700;line-height:1">386</div><div style="font-size:10px;color:var(--color-text-secondary);margin-top:2px">Vụ việc tiếp nhận</div></div>
+          </div>
+          <div class="kpi-trend up" style="margin-top:6px;font-size:10px">↑ +28 so với cùng kỳ</div>
+        </div>
+        <div class="kpi-card" style="padding:12px" onclick="location.href='vu-viec/danh-sach.html'">
+          <div style="display:flex;align-items:center;gap:8px">
+            <div class="kpi-icon kpi-icon-amber" style="width:32px;height:32px;flex-shrink:0"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" style="width:16px;height:16px"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></div>
+            <div><div style="font-size:20px;font-weight:700;line-height:1">142</div><div style="font-size:10px;color:var(--color-text-secondary);margin-top:2px">Vụ việc đang xử lý</div></div>
+          </div>
+          <div class="kpi-trend down" style="margin-top:6px;font-size:10px">↓ −8 so với cùng kỳ</div>
+        </div>
+        <div class="kpi-card" style="padding:12px" onclick="location.href='vu-viec/danh-sach.html'">
+          <div style="display:flex;align-items:center;gap:8px">
+            <div class="kpi-icon kpi-icon-green" style="width:32px;height:32px;flex-shrink:0"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" style="width:16px;height:16px"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="M22 4L12 14.01l-3-3"/></svg></div>
+            <div><div style="font-size:20px;font-weight:700;line-height:1">244</div><div style="font-size:10px;color:var(--color-text-secondary);margin-top:2px">Vụ việc hoàn thành</div></div>
+          </div>
+          <div class="kpi-trend up" style="margin-top:6px;font-size:10px">↑ +45 so với cùng kỳ</div>
+        </div>
+        <div class="kpi-card" style="padding:12px" onclick="location.href='tu-van-vien/danh-sach.html'">
+          <div style="display:flex;align-items:center;gap:8px">
+            <div class="kpi-icon kpi-icon-blue" style="width:32px;height:32px;flex-shrink:0"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" style="width:16px;height:16px"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/></svg></div>
+            <div><div style="font-size:20px;font-weight:700;line-height:1">152</div><div style="font-size:10px;color:var(--color-text-secondary);margin-top:2px">Chuyên gia / Tư vấn viên</div></div>
+          </div>
+          <div class="kpi-trend up" style="margin-top:6px;font-size:10px">↑ +5 so với cùng kỳ</div>
+        </div>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:12px">
+        <div class="kpi-card" style="padding:12px" onclick="location.href='dao-tao/danh-sach.html'">
+          <div style="display:flex;align-items:center;gap:8px">
+            <div class="kpi-icon kpi-icon-indigo" style="width:32px;height:32px;flex-shrink:0"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" style="width:16px;height:16px"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg></div>
+            <div><div style="font-size:20px;font-weight:700;line-height:1">12</div><div style="font-size:10px;color:var(--color-text-secondary);margin-top:2px">Khóa học đang diễn ra</div></div>
+          </div>
+          <div class="kpi-trend up" style="margin-top:6px;font-size:10px">↑ +3 khóa mới</div>
+        </div>
+        <div class="kpi-card" style="padding:12px" onclick="location.href='dao-tao/danh-sach.html'">
+          <div style="display:flex;align-items:center;gap:8px">
+            <div class="kpi-icon kpi-icon-emerald" style="width:32px;height:32px;flex-shrink:0"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" style="width:16px;height:16px"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="M22 4L12 14.01l-3-3"/></svg></div>
+            <div><div style="font-size:20px;font-weight:700;line-height:1">8</div><div style="font-size:10px;color:var(--color-text-secondary);margin-top:2px">Khóa học hoàn thành</div></div>
+          </div>
+          <div class="kpi-trend up" style="margin-top:6px;font-size:10px">↑ +2 so với cùng kỳ</div>
+        </div>
+        <div class="kpi-card kpi-card-flat" style="padding:12px">
+          <div style="display:flex;align-items:center;gap:8px">
+            <div class="kpi-icon kpi-icon-rose" style="width:32px;height:32px;flex-shrink:0"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" style="width:16px;height:16px"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/></svg></div>
+            <div><div style="font-size:18px;font-weight:700;line-height:1">12.5<span style="font-size:11px;font-weight:500">%</span></div><div style="font-size:10px;color:var(--color-text-secondary);margin-top:2px">Tỷ lệ hồ sơ phải bổ sung</div></div>
+          </div>
+        </div>
+        <div class="kpi-card kpi-card-flat" style="padding:12px">
+          <div style="display:flex;align-items:center;gap:8px">
+            <div class="kpi-icon kpi-icon-amber" style="width:32px;height:32px;flex-shrink:0"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" style="width:16px;height:16px"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></div>
+            <div><div style="font-size:18px;font-weight:700;line-height:1">4.2 <span style="font-size:11px;font-weight:500">ngày LV</span></div><div style="font-size:10px;color:var(--color-text-secondary);margin-top:2px">Thời gian xử lý trung bình</div></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Charts + Task Blocks Row -->
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px">
+        <!-- Chart 1: Dual-axis — Đánh giá hiệu quả -->
+        <div class="chart-placeholder">
+          <div class="chart-title">Đánh giá hiệu quả hỗ trợ pháp lý</div>
+          <div class="chart-area">
+            <svg viewBox="0 0 540 240" width="100%" style="max-height:230px;">
+              <!-- Y-axis left: score 1-5 -->
+              <text x="28" y="38" font-size="9" fill="#6B7280" text-anchor="end">5</text>
+              <text x="28" y="78" font-size="9" fill="#6B7280" text-anchor="end">4</text>
+              <text x="28" y="118" font-size="9" fill="#6B7280" text-anchor="end">3</text>
+              <text x="28" y="158" font-size="9" fill="#6B7280" text-anchor="end">2</text>
+              <text x="28" y="198" font-size="9" fill="#6B7280" text-anchor="end">1</text>
+              <line x1="34" y1="30" x2="34" y2="205" stroke="#E5E7EB" stroke-width="0.5"/>
+              <!-- Y-axis right: % -->
+              <text x="500" y="38" font-size="9" fill="#059669" text-anchor="start">100%</text>
+              <text x="500" y="78" font-size="9" fill="#059669" text-anchor="start">80%</text>
+              <text x="500" y="118" font-size="9" fill="#059669" text-anchor="start">60%</text>
+              <text x="500" y="158" font-size="9" fill="#059669" text-anchor="start">40%</text>
+              <text x="500" y="198" font-size="9" fill="#059669" text-anchor="start">20%</text>
+              <line x1="494" y1="30" x2="494" y2="205" stroke="#D1FAE5" stroke-width="0.5"/>
+              <!-- Grid lines -->
+              <line x1="34" y1="38" x2="494" y2="38" stroke="#F3F4F6" stroke-width="0.5"/>
+              <line x1="34" y1="78" x2="494" y2="78" stroke="#F3F4F6" stroke-width="0.5"/>
+              <line x1="34" y1="118" x2="494" y2="118" stroke="#F3F4F6" stroke-width="0.5"/>
+              <line x1="34" y1="158" x2="494" y2="158" stroke="#F3F4F6" stroke-width="0.5"/>
+              <line x1="34" y1="198" x2="494" y2="198" stroke="#F3F4F6" stroke-width="0.5"/>
+              <!-- X-axis labels -->
+              <text x="80" y="220" font-size="9" fill="#9CA3AF" text-anchor="middle">Hà Nội</text>
+              <text x="157" y="220" font-size="9" fill="#9CA3AF" text-anchor="middle">TP.HCM</text>
+              <text x="234" y="220" font-size="9" fill="#9CA3AF" text-anchor="middle">Đà Nẵng</text>
+              <text x="311" y="220" font-size="9" fill="#9CA3AF" text-anchor="middle">Hải Phòng</text>
+              <text x="388" y="220" font-size="9" fill="#9CA3AF" text-anchor="middle">Cần Thơ</text>
+              <text x="465" y="220" font-size="9" fill="#9CA3AF" text-anchor="middle">Bộ Tư pháp</text>
+              <!-- Bars -->
+              <rect x="65" y="70" width="30" height="128" fill="#93C5FD" rx="3"/>
+              <rect x="142" y="86" width="30" height="112" fill="#93C5FD" rx="3"/>
+              <rect x="219" y="58" width="30" height="140" fill="#60A5FA" rx="3"/>
+              <rect x="296" y="98" width="30" height="100" fill="#93C5FD" rx="3"/>
+              <rect x="373" y="78" width="30" height="120" fill="#60A5FA" rx="3"/>
+              <rect x="450" y="66" width="30" height="132" fill="#3B82F6" rx="3"/>
+              <!-- Bar data labels -->
+              <text x="80" y="85" text-anchor="middle" font-size="10" font-weight="700" fill="#fff">4.2</text>
+              <text x="157" y="101" text-anchor="middle" font-size="10" font-weight="700" fill="#fff">3.8</text>
+              <text x="234" y="73" text-anchor="middle" font-size="10" font-weight="700" fill="#fff">4.5</text>
+              <text x="311" y="113" text-anchor="middle" font-size="10" font-weight="700" fill="#fff">3.5</text>
+              <text x="388" y="93" text-anchor="middle" font-size="10" font-weight="700" fill="#fff">4.0</text>
+              <text x="465" y="81" text-anchor="middle" font-size="10" font-weight="700" fill="#fff">4.3</text>
+              <!-- Line: SLA % -->
+              <polyline points="80,62 157,70 234,46 311,82 388,57 465,54" fill="none" stroke="#059669" stroke-width="2.5" stroke-linejoin="round"/>
+              <circle cx="80" cy="62" r="3.5" fill="#fff" stroke="#059669" stroke-width="2"/>
+              <circle cx="157" cy="70" r="3.5" fill="#fff" stroke="#059669" stroke-width="2"/>
+              <circle cx="234" cy="46" r="3.5" fill="#fff" stroke="#059669" stroke-width="2"/>
+              <circle cx="311" cy="82" r="3.5" fill="#fff" stroke="#059669" stroke-width="2"/>
+              <circle cx="388" cy="57" r="3.5" fill="#fff" stroke="#059669" stroke-width="2"/>
+              <circle cx="465" cy="54" r="3.5" fill="#fff" stroke="#059669" stroke-width="2"/>
+              <!-- Line data labels -->
+              <rect x="62" y="47" width="36" height="12" rx="2" fill="#fff" fill-opacity="0.85"/>
+              <text x="80" y="57" text-anchor="middle" font-size="9" font-weight="600" fill="#059669">85%</text>
+              <rect x="139" y="55" width="36" height="12" rx="2" fill="#fff" fill-opacity="0.85"/>
+              <text x="157" y="65" text-anchor="middle" font-size="9" font-weight="600" fill="#059669">80%</text>
+              <rect x="216" y="31" width="36" height="12" rx="2" fill="#fff" fill-opacity="0.85"/>
+              <text x="234" y="41" text-anchor="middle" font-size="9" font-weight="600" fill="#059669">92%</text>
+              <rect x="293" y="67" width="36" height="12" rx="2" fill="#fff" fill-opacity="0.85"/>
+              <text x="311" y="77" text-anchor="middle" font-size="9" font-weight="600" fill="#059669">65%</text>
+              <rect x="370" y="42" width="36" height="12" rx="2" fill="#fff" fill-opacity="0.85"/>
+              <text x="388" y="52" text-anchor="middle" font-size="9" font-weight="600" fill="#059669">88%</text>
+              <rect x="447" y="39" width="36" height="12" rx="2" fill="#fff" fill-opacity="0.85"/>
+              <text x="465" y="49" text-anchor="middle" font-size="9" font-weight="600" fill="#059669">90%</text>
+              <!-- Axis titles -->
+              <text x="34" y="24" font-size="8" fill="#6B7280">Điểm hài lòng (1-5)</text>
+              <text x="494" y="24" font-size="8" fill="#059669" text-anchor="end">Tuân thủ thời hạn (%)</text>
+            </svg>
+            <!-- Legend -->
+            <div style="display:flex;gap:24px;justify-content:center;margin-top:6px;font-size:11px;color:var(--color-text-secondary)">
+              <div style="display:flex;align-items:center;gap:4px"><span style="display:inline-block;width:12px;height:12px;background:#93C5FD;border-radius:2px"></span>Điểm hài lòng trung bình</div>
+              <div style="display:flex;align-items:center;gap:4px"><span style="display:inline-block;width:16px;height:2px;background:#059669"></span>Tỷ lệ tuân thủ thời hạn (%)</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Chart 2: Donut — Chất lượng ĐT -->
+        <div class="chart-placeholder">
+          <div class="chart-title">Chất lượng đào tạo</div>
+          <div class="chart-area" style="display:flex;align-items:center;gap:24px">
+            <svg viewBox="0 0 220 220" width="180" height="180">
+              <circle cx="110" cy="110" r="78" fill="none" stroke="#E5E7EB" stroke-width="28"/>
+              <circle cx="110" cy="110" r="78" fill="none" stroke="#059669" stroke-width="28"
+                      stroke-dasharray="392 490" stroke-dashoffset="0" transform="rotate(-90 110 110)"/>
+              <circle cx="110" cy="110" r="78" fill="none" stroke="#DC2626" stroke-width="28"
+                      stroke-dasharray="98 490" stroke-dashoffset="-392" transform="rotate(-90 110 110)"/>
+              <text x="110" y="100" text-anchor="middle" font-size="22" font-weight="700" fill="#111827">80%</text>
+              <text x="110" y="118" text-anchor="middle" font-size="9" fill="#6B7280">Tỷ lệ đạt chứng nhận</text>
+              <text x="110" y="136" text-anchor="middle" font-size="10" font-weight="600" fill="#374151">Điểm trung bình: 7.8</text>
+            </svg>
+            <div class="chart-legend">
+              <div class="chart-legend-item"><span class="legend-dot" style="background:#059669"></span>Đạt: 80% (128 học viên)</div>
+              <div class="chart-legend-item"><span class="legend-dot" style="background:#DC2626"></span>Không đạt: 20% (32 học viên)</div>
+              <div class="chart-legend-note">Tổng: 160 học viên, 16 khóa</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Công việc cần làm — 2 task blocks -->
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px">
+        <div class="card" style="padding:0">
+          <div style="padding:16px 20px;border-bottom:1px solid var(--color-border);display:flex;justify-content:space-between;align-items:center">
+            <h3 style="font-size:14px;font-weight:600;margin:0">📋 Hỏi đáp chờ xử lý</h3>
+            <a href="hoi-dap/danh-sach.html" style="font-size:12px;color:var(--color-primary);text-decoration:none">Xem tất cả →</a>
+          </div>
+          <div style="padding:0">
+            <table class="data-table" style="font-size:12px;margin:0">
+              <thead><tr><th>Mã</th><th>Nội dung</th><th>Trạng thái</th><th>Hạn xử lý</th></tr></thead>
+              <tbody>
+                <tr><td style="font-weight:500">HD-015</td><td style="max-width:200px" class="text-truncate">Miễn thuế thu nhập doanh nghiệp cho doanh nghiệp nhỏ và vừa...</td><td><span class="badge badge-info" style="font-size:11px">🔵 Mới</span></td><td>08/04</td></tr>
+                <tr><td style="font-weight:500">HD-014</td><td style="max-width:200px" class="text-truncate">Hợp đồng lao động thời vụ cho người lao động nước ngoài...</td><td><span class="badge badge-warning" style="font-size:11px">🟡 Đang xử lý</span></td><td>05/04</td></tr>
+                <tr><td style="font-weight:500">HD-012</td><td style="max-width:200px" class="text-truncate">Chuyển nhượng quyền sử dụng đất tại khu công nghiệp...</td><td><span class="badge badge-warning" style="font-size:11px">🟡 Đang xử lý</span></td><td>04/04</td></tr>
+                <tr><td style="font-weight:500">HD-010</td><td style="max-width:200px" class="text-truncate">Thủ tục đăng ký sở hữu trí tuệ cho doanh nghiệp...</td><td><span class="badge" style="font-size:11px;background:#FEF3C7;color:#D97706">Chờ phê duyệt</span></td><td>06/04</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+        <div class="card" style="padding:0">
+          <div style="padding:16px 20px;border-bottom:1px solid var(--color-border);display:flex;justify-content:space-between;align-items:center">
+            <h3 style="font-size:14px;font-weight:600;margin:0">⚖️ Vụ việc cần xử lý</h3>
+            <a href="vu-viec/danh-sach.html" style="font-size:12px;color:var(--color-primary);text-decoration:none">Xem tất cả →</a>
+          </div>
+          <div style="padding:0">
+            <table class="data-table" style="font-size:12px;margin:0">
+              <thead><tr><th>Mã</th><th>Nội dung</th><th>Trạng thái</th><th>Thời hạn</th></tr></thead>
+              <tbody>
+                <tr><td style="font-weight:500">VV-081</td><td style="max-width:200px" class="text-truncate">Tranh chấp hợp đồng xuất nhập khẩu hàng hóa...</td><td><span class="badge" style="font-size:11px;background:#FEF3C7;color:#D97706">Chờ tiếp nhận</span></td><td><span class="sla-badge sla-warning" style="font-size:11px">🟡 3 ngày</span></td></tr>
+                <tr><td style="font-weight:500">VV-079</td><td style="max-width:200px" class="text-truncate">Thu hồi đất dự án khu công nghiệp không triển khai...</td><td><span class="badge badge-warning" style="font-size:11px">🟡 Đang xử lý</span></td><td><span class="sla-badge sla-normal" style="font-size:11px">● 10 ngày</span></td></tr>
+                <tr><td style="font-weight:500">VV-075</td><td style="max-width:200px" class="text-truncate">Vi phạm quy định phòng cháy chữa cháy tại nhà xưởng...</td><td><span class="badge badge-warning" style="font-size:11px">🟡 Đang xử lý</span></td><td><span class="sla-badge sla-overdue" style="font-size:11px">🔴 Quá hạn</span></td></tr>
+                <tr><td style="font-weight:500">VV-072</td><td style="max-width:200px" class="text-truncate">Đăng ký nhãn hiệu quốc tế Madrid...</td><td><span class="badge" style="font-size:11px;background:#DBEAFE;color:#1D4ED8">Chờ phê duyệt</span></td><td><span class="sla-badge sla-warning" style="font-size:11px">2 ngày</span></td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,187 @@
+uid=10_0 RootWebArea "Phần mềm Hỗ trợ pháp lý doanh nghiệp" url="http://103.172.236.130:3000/dashboard"
+  uid=12_0 link "Bỏ qua đến nội dung chính" url="http://103.172.236.130:3000/dashboard#main-content"
+    uid=12_1 StaticText "Bỏ qua đến nội dung chính"
+  uid=12_2 complementary
+    uid=12_3 image "Logo HTPLDN" url="http://103.172.236.130:3000/logo.svg"
+    uid=12_4 StaticText "BỘ TƯ PHÁP"
+    uid=12_5 StaticText "Hỗ trợ pháp lý doanh nghiệp"
+    uid=12_6 StaticText "HTPLDN · V1.0"
+    uid=12_7 menu orientation="vertical"
+      uid=12_8 menuitem "dashboard Tổng quan"
+      uid=12_9 menuitem "question-circle Hỏi đáp pháp lý"
+      uid=12_10 menuitem "read Đào tạo, tập huấn" expandable expanded haspopup="menu"
+      uid=12_11 menu orientation="vertical"
+        uid=12_12 menuitem "schedule Kế hoạch đào tạo"
+        uid=12_13 menuitem "folder-open Chương trình đào tạo"
+        uid=12_14 menuitem "read Khóa học"
+        uid=12_15 menuitem "book Kho tài liệu / Bài giảng"
+        uid=12_16 menuitem "database Ngân hàng câu hỏi & Đề kiểm tra"
+        uid=12_17 menuitem "team Giảng viên / Trợ giảng"
+      uid=12_18 menuitem "user-switch Mạng lưới Tư vấn viên" expandable expanded haspopup="menu"
+      uid=12_19 menu orientation="vertical"
+        uid=12_20 menuitem "solution Tư vấn viên / Chuyên gia"
+        uid=12_21 menuitem "apartment Tổ chức tư vấn"
+        uid=12_22 menuitem "customer-service Người hỗ trợ pháp lý"
+      uid=12_23 menuitem "file-search Vụ việc HTPL"
+      uid=12_24 menuitem "wallet Chi trả chi phí"
+      uid=12_25 menuitem "bank Doanh nghiệp"
+      uid=12_26 menuitem "bar-chart Đánh giá hiệu quả"
+      uid=12_27 menuitem "file-text Biểu mẫu" expandable expanded haspopup="menu"
+      uid=12_28 menu orientation="vertical"
+        uid=12_29 menuitem "folder-open Thư mục biểu mẫu"
+        uid=12_30 menuitem "unordered-list Danh sách biểu mẫu"
+      uid=12_31 menuitem "message Tư vấn" expandable expanded haspopup="menu"
+      uid=12_32 menu orientation="vertical"
+        uid=12_33 menuitem "bulb Tư vấn chuyên sâu"
+        uid=12_34 menuitem "container Kho câu hỏi"
+        uid=12_35 menuitem "thunderbolt Tư vấn nhanh"
+      uid=12_36 menuitem "folder-open CT HTPLDN"
+      uid=12_37 menuitem "line-chart Báo cáo thống kê"
+      uid=12_38 menuitem "setting Quản trị hệ thống" expandable expanded haspopup="menu"
+      uid=12_39 menu orientation="vertical"
+        uid=12_40 menuitem "tool Cấu hình hệ thống"
+    uid=12_41 StaticText "Bộ Tư Pháp · Cục Bổ trợ tư pháp"
+  uid=12_42 banner
+    uid=12_43 button "Thu gọn menu điều hướng"
+    uid=12_44 navigation
+      uid=12_45 StaticText "Tổng quan hệ thống"
+    uid=12_46 StaticText "BTP · TW"
+    uid=12_47 button "Thông báo, 40 chưa đọc"
+    uid=12_48 StaticText "4"
+    uid=12_49 StaticText "0"
+    uid=12_50 StaticText "C0"
+    uid=12_51 StaticText "CB Nghiệp vụ TW 08"
+    uid=12_52 StaticText "CB_NV_TW"
+  uid=12_53 main
+    uid=12_54 heading "Tổng quan hệ thống" level="3"
+    uid=12_55 image "environment"
+    uid=12_56 StaticText "Phạm vi: Toàn quốc"
+    uid=12_57 StaticText "Cập nhật lúc "
+    uid=12_58 StaticText "23:09"
+    uid=12_59 button "reload Làm mới"
+    uid=12_60 StaticText "Năm"
+    uid=12_61 StaticText ":"
+    uid=12_62 StaticText "2026"
+    uid=12_63 combobox "Năm" autocomplete="list" expandable haspopup="listbox"
+    uid=12_64 image "down"
+    uid=12_65 StaticText "Tháng"
+    uid=12_61 StaticText ":"
+    uid=12_66 StaticText "Cả năm"
+    uid=12_67 combobox "Tháng" autocomplete="list" expandable haspopup="listbox"
+    uid=12_68 image "down"
+    uid=12_69 StaticText "Cấp đơn vị"
+    uid=12_61 StaticText ":"
+    uid=12_61 StaticText " "
+    uid=12_70 StaticText "Toàn quốc"
+    uid=12_71 combobox "Cấp đơn vị" autocomplete="list" expandable haspopup="listbox"
+    uid=12_72 image "down"
+    uid=12_73 StaticText "Đơn vị"
+    uid=12_61 StaticText ":"
+    uid=12_61 StaticText " "
+    uid=12_74 StaticText "Tất cả"
+    uid=12_75 combobox "Đơn vị" autocomplete="list" expandable haspopup="listbox"
+    uid=12_76 image "down"
+    uid=12_77 button "Áp dụng"
+    uid=12_78 button "Xóa bộ lọc"
+    uid=12_79 button "Hỏi đáp mới: 6 yêu cầu, xem chi tiết"
+    uid=12_80 button "Vụ việc tiếp nhận: 51 vụ việc, xem chi tiết"
+    uid=12_81 button "Vụ việc đang xử lý: 38 vụ việc, xem chi tiết"
+    uid=12_82 button "Vụ việc hoàn thành: 2 vụ việc, xem chi tiết"
+    uid=12_83 button "Đào tạo đang diễn ra: 2 khóa học, xem chi tiết"
+    uid=12_84 button "Đào tạo hoàn thành: 1 khóa học, xem chi tiết"
+    uid=12_85 button "Chuyên gia / Tư vấn viên: 9 người, xem chi tiết"
+    uid=12_86 StaticText "Tỷ lệ hồ sơ bổ sung"
+    uid=12_87 heading "0" level="3"
+    uid=12_88 StaticText "%"
+    uid=12_89 StaticText "Chưa có dữ liệu"
+    uid=12_90 image "minus"
+    uid=12_91 StaticText "Ổn định"
+    uid=12_92 StaticText "Thời gian xử lý trung bình"
+    uid=12_93 heading "3" level="3"
+    uid=12_94 StaticText "ngày"
+    uid=12_95 image "arrow-up"
+    uid=12_96 StaticText "—"
+    uid=12_97 StaticText "Điểm đánh giá hiệu quả hỗ trợ pháp lý"
+    uid=12_98 heading "2.0/100" level="3"
+    uid=12_99 application
+      uid=12_100 group
+      uid=12_101 group
+      uid=12_102 group
+      uid=12_103 group
+      uid=12_104 group
+      uid=12_105 group
+      uid=12_106 group
+      uid=12_107 group
+      uid=12_108 group
+      uid=12_109 group
+      uid=12_110 group
+      uid=12_111 group
+        uid=12_112 StaticText "01/2026"
+        uid=12_113 StaticText "02/2026"
+        uid=12_114 StaticText "03/2026"
+        uid=12_115 StaticText "04/2026"
+        uid=12_116 StaticText "05/2026"
+        uid=12_117 StaticText "0"
+        uid=12_118 StaticText "25"
+        uid=12_119 StaticText "50"
+        uid=12_120 StaticText "75"
+        uid=12_121 StaticText "100"
+    uid=12_122 StaticText "Tỷ lệ tuân thủ thời hạn xử lý"
+    uid=12_123 heading "20.0%" level="3"
+    uid=12_124 application
+      uid=12_125 group
+      uid=12_126 group
+      uid=12_127 group
+      uid=12_128 group
+      uid=12_129 group
+      uid=12_130 group
+      uid=12_131 group
+      uid=12_132 group
+      uid=12_133 group
+      uid=12_134 group
+      uid=12_135 group
+      uid=12_136 group
+        uid=12_137 StaticText "01/2026"
+        uid=12_138 StaticText "02/2026"
+        uid=12_139 StaticText "03/2026"
+        uid=12_140 StaticText "04/2026"
+        uid=12_141 StaticText "05/2026"
+        uid=12_142 StaticText "0%"
+        uid=12_143 StaticText "25%"
+        uid=12_144 StaticText "50%"
+        uid=12_145 StaticText "75%"
+        uid=12_146 StaticText "100%"
+    uid=12_147 StaticText "Chất lượng đào tạo, bồi dưỡng pháp lý"
+    uid=12_148 application
+      uid=12_149 group
+      uid=12_150 group
+      uid=12_151 group
+        uid=12_152 group
+          uid=12_153 group
+            uid=12_154 graphics-symbol
+          uid=12_155 group
+            uid=12_156 graphics-symbol
+      uid=12_157 group
+      uid=12_158 group
+      uid=12_159 group
+      uid=12_160 group
+      uid=12_161 group
+      uid=12_162 group
+      uid=12_163 group
+      uid=12_164 group
+      uid=12_165 group
+    uid=12_166 StaticText "Điểm trung bình"
+    uid=12_167 StaticText "7.4"
+    uid=12_168 StaticText "/10"
+    uid=12_169 StaticText "Tỷ lệ đạt chứng nhận"
+    uid=12_170 StaticText "83.3"
+    uid=12_171 StaticText "%"
+    uid=12_172 StaticText "Đạt "
+    uid=12_173 StaticText "5"
+    uid=12_174 StaticText "Không đạt "
+    uid=12_175 StaticText "1"
+    uid=12_176 StaticText "Tổng học viên"
+    uid=12_177 StaticText "6"
+    uid=12_178 StaticText "Dựa trên "
+    uid=12_179 StaticText "6"
+    uid=12_180 StaticText " học viên"

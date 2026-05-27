@@ -1,0 +1,12 @@
+{
+  "columns": [
+    "",
+    "Họ tên",
+    "Email",
+    "Workload",
+    "Ưu tiên"
+  ],
+  "hasDonVi": false,
+  "hasLinhVucCM": false,
+  "hasEmail": true
+}

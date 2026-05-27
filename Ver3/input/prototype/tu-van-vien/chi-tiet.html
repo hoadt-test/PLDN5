@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hồ sơ chuyên gia / tư vấn viên chi tiết — PM hỗ trợ pháp lý doanh nghiệp</title>
+  <meta name="description" content="Chi tiết hồ sơ tư vấn viên pháp lý">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/design-system.css">
+  <link rel="stylesheet" href="../css/layout.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <script src="../js/shell.js" defer></script>
+  <script src="../js/app.js" defer></script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Bỏ qua đến nội dung chính</a>
+  <div class="viewport-warning"><span class="icon">🖥️</span><div class="message">Yêu cầu ≥ 1024px</div></div>
+  <div class="app-shell">
+    <aside class="sidebar" data-shell></aside>
+    <header class="topbar" data-shell></header>
+    <main class="content" id="main-content">
+      <!-- Breadcrumb -->
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../dashboard.html">Trang chủ</a><span class="separator">›</span>
+        <a href="danh-sach.html">Chuyên gia/Tư vấn viên</a><span class="separator">›</span>
+        <span class="current">Phạm Ngọc Bích</span>
+      </nav>
+
+      <div style="margin-bottom:16px">
+        <a href="danh-sach.html" class="btn btn-ghost btn-sm" style="text-decoration:none">← Quay lại danh sách</a>
+      </div>
+
+      <!-- Header Info Card -->
+      <div class="card" style="margin-bottom:24px">
+        <div class="card-body" style="display:flex;gap:24px;align-items:flex-start">
+          <!-- Avatar -->
+          <div style="width:80px;height:100px;background:#E5E7EB;border-radius:8px;display:flex;align-items:center;justify-content:center;flex-shrink:0">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#9CA3AF" stroke-width="1.5"><circle cx="12" cy="8" r="4"/><path d="M20 21a8 8 0 0 0-16 0"/></svg>
+          </div>
+          <!-- Info -->
+          <div style="flex:1;min-width:0">
+            <div style="display:flex;align-items:center;gap:12px;margin-bottom:8px;flex-wrap:wrap">
+              <h1 style="font-size:20px;font-weight:700;margin:0">Phạm Ngọc Bích</h1>
+              <span class="badge badge-success" style="font-size:12px;padding:4px 12px">● Đang hoạt động</span>
+              <span class="badge badge-info">Tư vấn viên</span>
+            </div>
+            <div style="display:flex;gap:24px;font-size:13px;color:var(--color-text-secondary);flex-wrap:wrap">
+              <span><strong>Mã:</strong> TVV-HNI-001</span>
+              <span><strong>Công nhận:</strong> 15/06/2024</span>
+              <span><strong>Đánh giá:</strong> 8.5/10 (32 đánh giá)</span>
+              <span><strong>Tổ chức:</strong> VP Luật sư Công Lý</span>
+            </div>
+            <div style="display:flex;gap:6px;margin-top:8px;flex-wrap:wrap">
+              <span class="badge badge-primary">Luật Lao động</span>
+              <span class="badge badge-primary">Luật DN</span>
+              <span class="badge badge-primary">Luật Đất đai</span>
+            </div>
+          </div>
+          <!-- Actions -->
+          <div style="display:flex;gap:8px;flex-shrink:0;flex-wrap:wrap">
+            <button class="btn btn-secondary btn-sm">Sửa hồ sơ</button>
+            <button class="btn btn-secondary btn-sm">Cập nhật trạng thái</button>
+            <button class="btn btn-primary btn-sm">Công khai lên Cổng PLQG</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- 5 Tabs (§MH-04.3) -->
+      <div class="tabs" id="tvv-tabs">
+        <div class="tab active" data-tab="tab-hoso">Hồ sơ</div>
+        <div class="tab" data-tab="tab-thamdinh">Thẩm định</div>
+        <div class="tab" data-tab="tab-nangluc">Năng lực</div>
+        <div class="tab" data-tab="tab-lichsu">Lịch sử <span class="count">15</span></div>
+        <div class="tab" data-tab="tab-danhgia">Đánh giá <span class="count">32</span></div>
+      </div>
+
+      <!-- Tab 1: Hồ sơ -->
+      <div class="tab-content" id="tab-hoso">
+        <div class="accordion-item open">
+          <div class="accordion-header"><span>Thông tin cá nhân</span><span class="accordion-icon">▼</span></div>
+          <div class="accordion-body">
+            <div class="detail-grid">
+              <div class="detail-field"><div class="field-label">Họ tên</div><div class="field-value">Phạm Ngọc Bích</div></div>
+              <div class="detail-field"><div class="field-label">Ngày sinh</div><div class="field-value">12/05/1985</div></div>
+              <div class="detail-field"><div class="field-label">Giới tính</div><div class="field-value">Nữ</div></div>
+              <div class="detail-field"><div class="field-label">CMND/CCCD</div><div class="field-value">001085012345</div></div>
+              <div class="detail-field"><div class="field-label">Email</div><div class="field-value">bich.pham@conglylawfirm.vn</div></div>
+              <div class="detail-field"><div class="field-label">Số điện thoại</div><div class="field-value">0912.345.678</div></div>
+              <div class="detail-field"><div class="field-label">Địa chỉ</div><div class="field-value">18 Lê Lợi, Hoàn Kiếm, Hà Nội</div></div>
+            </div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <div class="accordion-header"><span>Thông tin nghề nghiệp</span><span class="accordion-icon">▼</span></div>
+          <div class="accordion-body">
+            <div class="detail-grid">
+              <div class="detail-field"><div class="field-label">Trình độ</div><div class="field-value">Thạc sĩ Luật</div></div>
+              <div class="detail-field"><div class="field-label">Chứng chỉ hành nghề</div><div class="field-value">Luật sư — Số 1245/LS-BTP</div></div>
+              <div class="detail-field"><div class="field-label">Số thẻ hành nghề</div><div class="field-value">LS-HN-001245</div></div>
+              <div class="detail-field"><div class="field-label">Kinh nghiệm</div><div class="field-value">12 năm tư vấn pháp lý doanh nghiệp, chuyên sâu lĩnh vực lao động và doanh nghiệp. Đã tham gia hỗ trợ trên 200 vụ việc.</div></div>
+            </div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <div class="accordion-header"><span>Tổ chức & Mạng lưới</span><span class="accordion-icon">▼</span></div>
+          <div class="accordion-body">
+            <div class="detail-grid">
+              <div class="detail-field"><div class="field-label">Tổ chức chính</div><div class="field-value"><a href="#">VP Luật sư Công Lý</a></div></div>
+              <div class="detail-field"><div class="field-label">Tổ chức đối tác</div><div class="field-value"><span class="badge badge-neutral">Trung tâm TVPL Hà Nội</span> <span class="badge badge-neutral">Hội Luật gia VN</span></div></div>
+              <div class="detail-field"><div class="field-label">Lĩnh vực pháp lý</div><div class="field-value"><span class="badge badge-primary">Luật Lao động</span> <span class="badge badge-primary">Luật DN</span> <span class="badge badge-primary">Luật Đất đai</span></div></div>
+              <div class="detail-field"><div class="field-label">Địa bàn</div><div class="field-value"><span class="badge badge-neutral">Hà Nội</span> <span class="badge badge-neutral">Bắc Ninh</span> <span class="badge badge-neutral">Hải Phòng</span></div></div>
+            </div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <div class="accordion-header"><span>File đính kèm</span><span class="accordion-icon">▼</span></div>
+          <div class="accordion-body">
+            <div style="display:flex;flex-direction:column;gap:8px">
+              <div style="display:flex;align-items:center;gap:12px;padding:8px;border:1px solid var(--color-border);border-radius:6px">
+                <span style="font-size:20px">📄</span>
+                <div style="flex:1"><div style="font-size:13px;font-weight:500">Bang_ThS_Luat_PhamNgocBich.pdf</div><div style="font-size:11px;color:var(--color-text-disabled)">1.2 MB</div></div>
+                <button class="btn btn-ghost btn-sm">Tải về</button>
+              </div>
+              <div style="display:flex;align-items:center;gap:12px;padding:8px;border:1px solid var(--color-border);border-radius:6px">
+                <span style="font-size:20px">📄</span>
+                <div style="flex:1"><div style="font-size:13px;font-weight:500">The_Luat_su_LS-HN-001245.pdf</div><div style="font-size:11px;color:var(--color-text-disabled)">850 KB</div></div>
+                <button class="btn btn-ghost btn-sm">Tải về</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tab 2: Thẩm định (4 nhóm tiêu chí — completed state) -->
+      <div class="tab-content" id="tab-thamdinh" style="display:none">
+        <div class="card" style="margin-bottom:16px;border-color:var(--color-success)">
+          <div class="card-body" style="display:flex;align-items:center;gap:16px;padding:16px">
+            <span style="font-size:32px">✅</span>
+            <div>
+              <div style="font-size:16px;font-weight:600;color:var(--color-success)">Thẩm định: ĐẠT</div>
+              <div style="font-size:13px;color:var(--color-text-secondary)">Thẩm định bởi Trần Minh Tuấn — 10/06/2024. Đã phê duyệt bởi CB PD Lê Văn Nam — 12/06/2024.</div>
+            </div>
+          </div>
+        </div>
+        <!-- 4 nhóm tiêu chí (read-only results) -->
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px">
+          <div class="card"><div class="card-body" style="padding:16px">
+            <div style="font-size:14px;font-weight:600;margin-bottom:8px">Nhóm 1 — Pháp lý</div>
+            <span class="badge badge-success">✓ Đạt</span>
+            <div style="font-size:12px;color:var(--color-text-secondary);margin-top:8px">✅ Bằng cấp hợp lệ · ✅ Chứng chỉ hành nghề · ✅ Thẻ hành nghề · ✅ Không vi phạm</div>
+          </div></div>
+          <div class="card"><div class="card-body" style="padding:16px">
+            <div style="font-size:14px;font-weight:600;margin-bottom:8px">Nhóm 2 — Năng lực chuyên môn</div>
+            <div style="font-size:24px;font-weight:700;color:var(--color-primary)">85<span style="font-size:14px;color:var(--color-text-secondary)">/100</span></div>
+            <div style="font-size:12px;color:var(--color-text-secondary);margin-top:4px">Kinh nghiệm sâu, chuyên môn tốt</div>
+          </div></div>
+          <div class="card"><div class="card-body" style="padding:16px">
+            <div style="font-size:14px;font-weight:600;margin-bottom:8px">Nhóm 3 — Hiệu quả & Uy tín</div>
+            <div style="font-size:24px;font-weight:700;color:var(--color-primary)">90<span style="font-size:14px;color:var(--color-text-secondary)">/100</span></div>
+            <div style="font-size:12px;color:var(--color-text-secondary);margin-top:4px">Đánh giá rất tốt từ DN</div>
+          </div></div>
+          <div class="card"><div class="card-body" style="padding:16px">
+            <div style="font-size:14px;font-weight:600;margin-bottom:8px">Nhóm 4 — Mạng lưới</div>
+            <div style="font-size:24px;font-weight:700;color:var(--color-primary)">78<span style="font-size:14px;color:var(--color-text-secondary)">/100</span></div>
+            <div style="font-size:12px;color:var(--color-text-secondary);margin-top:4px">Tham gia mạng lưới 3 tỉnh</div>
+          </div></div>
+        </div>
+      </div>
+
+      <!-- Tab 3: Năng lực -->
+      <div class="tab-content" id="tab-nangluc" style="display:none">
+        <div class="card" style="margin-bottom:16px">
+          <div class="card-header"><span class="card-title">Bằng cấp</span></div>
+          <div class="card-body">
+            <table class="data-table">
+              <thead><tr><th>Bằng cấp</th><th>Trường / Cơ sở</th><th>Năm tốt nghiệp</th></tr></thead>
+              <tbody>
+                <tr><td>Cử nhân Luật</td><td>ĐH Luật Hà Nội</td><td>2007</td></tr>
+                <tr><td>Thạc sĩ Luật Kinh tế</td><td>ĐH Luật Hà Nội</td><td>2010</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+        <div class="card" style="margin-bottom:16px">
+          <div class="card-header"><span class="card-title">Chứng chỉ</span></div>
+          <div class="card-body">
+            <table class="data-table">
+              <thead><tr><th>Chứng chỉ</th><th>Số hiệu</th><th>Ngày cấp</th><th>Hiệu lực</th></tr></thead>
+              <tbody>
+                <tr><td>Chứng chỉ hành nghề Luật sư</td><td>1245/LS-BTP</td><td>15/03/2012</td><td><span class="badge badge-success">Còn hiệu lực</span></td></tr>
+                <tr><td>Chứng chỉ Hòa giải viên</td><td>HGV-2020-089</td><td>20/08/2020</td><td><span class="badge badge-success">Còn hiệu lực</span></td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-header"><span class="card-title">Tóm tắt năng lực</span><button class="btn btn-secondary btn-sm">Cập nhật năng lực</button></div>
+          <div class="card-body">
+            <p style="font-size:14px;color:var(--color-text-secondary);line-height:1.6;margin:0">
+              Luật sư Phạm Ngọc Bích có 12 năm kinh nghiệm tư vấn pháp lý cho DNNVV, chuyên sâu trong lĩnh vực Luật Lao động, Luật Doanh nghiệp và Luật Đất đai. Đã hỗ trợ thành công hơn 200 vụ việc pháp lý, trong đó 85% được đánh giá xuất sắc. Hiện đang tham gia mạng lưới TVPL tại 3 tỉnh thành: Hà Nội, Bắc Ninh, Hải Phòng.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tab 4: Lịch sử hỗ trợ -->
+      <div class="tab-content" id="tab-lichsu" style="display:none">
+        <!-- KPI mini -->
+        <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:16px">
+          <div class="kpi-card"><div class="kpi-value" style="font-size:24px">15</div><div class="kpi-label">Tổng vụ việc</div></div>
+          <div class="kpi-card"><div class="kpi-value" style="font-size:24px;color:var(--color-success)">12</div><div class="kpi-label">Hoàn thành</div></div>
+          <div class="kpi-card"><div class="kpi-value" style="font-size:24px;color:var(--color-primary)">8.5</div><div class="kpi-label">Điểm đánh giá TB</div></div>
+        </div>
+        <div class="card">
+          <div class="data-table-wrapper">
+            <table class="data-table">
+              <thead><tr><th>Mã vụ việc</th><th>Tên vụ việc</th><th>Doanh nghiệp</th><th>Lĩnh vực</th><th>Vai trò</th><th>Ngày phân công</th><th>Kết quả</th><th>Đánh giá</th></tr></thead>
+              <tbody>
+                <tr><td><a href="../vu-viec/chi-tiet.html">VV-HNI-20260328-012</a></td><td>Tranh chấp HĐ lao động</td><td>Công ty Đại Phát</td><td><span class="badge badge-primary">Lao động</span></td><td>Tư vấn viên</td><td>28/03/2026</td><td><span class="badge badge-processing">Đang xử lý</span></td><td>—</td></tr>
+                <tr><td><a href="../vu-viec/chi-tiet.html">VV-HNI-20260215-005</a></td><td>Tư vấn thành lập chi nhánh</td><td>Công ty ABC</td><td><span class="badge badge-primary">Doanh nghiệp</span></td><td>Tư vấn viên</td><td>15/02/2026</td><td><span class="badge badge-completed">Hoàn thành</span></td><td>9.0</td></tr>
+                <tr><td><a href="../vu-viec/chi-tiet.html">VV-HNI-20260110-003</a></td><td>Giải quyết tranh chấp đất</td><td>Công ty XYZ</td><td><span class="badge badge-primary">Đất đai</span></td><td>Tư vấn viên</td><td>10/01/2026</td><td><span class="badge badge-completed">Hoàn thành</span></td><td>8.5</td></tr>
+                <tr><td><a href="../vu-viec/chi-tiet.html">VV-BNI-20251120-008</a></td><td>BHXH chấm dứt HĐLĐ</td><td>Công ty DEF</td><td><span class="badge badge-primary">Lao động</span></td><td>Tư vấn viên</td><td>20/11/2025</td><td><span class="badge badge-completed">Hoàn thành</span></td><td>9.2</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div style="padding:0 24px">
+            <div class="pagination">
+              <div class="pagination-info">Hiển thị 1-4 / 15 vụ việc</div><div class="pagination-size"><label>Hiển thị</label><select class="form-control" style="width:auto;display:inline-block;padding:2px 8px;height:28px;font-size:12px"><option>10</option><option selected>20</option><option>50</option><option>100</option></select><span>/ trang</span></div><div class="pagination-pages">
+                <button class="page-btn" disabled>‹</button>
+                <button class="page-btn active">1</button>
+                <button class="page-btn">2</button>
+                <button class="page-btn">3</button>
+                <button class="page-btn">4</button>
+                <button class="page-btn">›</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tab 5: Đánh giá -->
+      <div class="tab-content" id="tab-danhgia" style="display:none">
+        <!-- Score summary -->
+        <div class="card" style="margin-bottom:16px">
+          <div class="card-body" style="display:flex;gap:32px;align-items:center;padding:24px">
+            <div style="text-align:center">
+              <div style="font-size:48px;font-weight:700;color:var(--color-primary)">8.5</div>
+              <div style="font-size:13px;color:var(--color-text-secondary)">/ 10 điểm</div>
+              <div style="font-size:20px;margin-top:4px">⭐⭐⭐⭐⭐</div>
+              <div style="font-size:12px;color:var(--color-text-disabled);margin-top:4px">(32 đánh giá)</div>
+            </div>
+            <div style="flex:1">
+              <div style="margin-bottom:12px">
+                <div style="display:flex;justify-content:space-between;font-size:13px;margin-bottom:4px"><span>Chuyên môn</span><span style="font-weight:600">8.8/10</span></div>
+                <div style="background:#E5E7EB;border-radius:4px;height:8px"><div style="background:var(--color-primary);height:100%;border-radius:4px;width:88%"></div></div>
+              </div>
+              <div style="margin-bottom:12px">
+                <div style="display:flex;justify-content:space-between;font-size:13px;margin-bottom:4px"><span>Thái độ</span><span style="font-weight:600">9.0/10</span></div>
+                <div style="background:#E5E7EB;border-radius:4px;height:8px"><div style="background:var(--color-success);height:100%;border-radius:4px;width:90%"></div></div>
+              </div>
+              <div>
+                <div style="display:flex;justify-content:space-between;font-size:13px;margin-bottom:4px"><span>Đúng hạn</span><span style="font-weight:600">7.8/10</span></div>
+                <div style="background:#E5E7EB;border-radius:4px;height:8px"><div style="background:var(--color-warning);height:100%;border-radius:4px;width:78%"></div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Review list -->
+        <div class="card">
+          <div class="card-header"><span class="card-title">Đánh giá từ doanh nghiệp</span></div>
+          <div class="card-body card-body-list">
+            <div class="activity-item" style="flex-direction:column;align-items:flex-start;gap:8px">
+              <div style="display:flex;align-items:center;gap:8px;width:100%">
+                <strong style="font-size:13px">Công ty Đại Phát</strong>
+                <span style="font-size:11px;color:var(--color-text-disabled)">— VV-HNI-20260215-005 — 20/03/2026</span>
+                <span style="margin-left:auto;font-size:13px;font-weight:600;color:var(--color-primary)">9.0</span>
+              </div>
+              <div style="font-size:13px;color:var(--color-text-secondary)">Tư vấn rất chuyên nghiệp, giải quyết nhanh gọn. Rất hài lòng với dịch vụ.</div>
+            </div>
+            <div class="activity-item" style="flex-direction:column;align-items:flex-start;gap:8px">
+              <div style="display:flex;align-items:center;gap:8px;width:100%">
+                <strong style="font-size:13px">Công ty XYZ</strong>
+                <span style="font-size:11px;color:var(--color-text-disabled)">— VV-HNI-20260110-003 — 15/02/2026</span>
+                <span style="margin-left:auto;font-size:13px;font-weight:600;color:var(--color-primary)">8.5</span>
+              </div>
+              <div style="font-size:13px;color:var(--color-text-secondary)">Kiến thức pháp luật sâu rộng, hỗ trợ tận tình. Thời gian xử lý có thể nhanh hơn.</div>
+            </div>
+            <div class="activity-item" style="flex-direction:column;align-items:flex-start;gap:8px">
+              <div style="display:flex;align-items:center;gap:8px;width:100%">
+                <strong style="font-size:13px">Công ty DEF</strong>
+                <span style="font-size:11px;color:var(--color-text-disabled)">— VV-BNI-20251120-008 — 10/01/2026</span>
+                <span style="margin-left:auto;font-size:13px;font-weight:600;color:var(--color-primary)">9.2</span>
+              </div>
+              <div style="font-size:13px;color:var(--color-text-secondary)">Xuất sắc. Luật sư am hiểu sâu về BHXH, giải quyết vượt kỳ vọng.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "notebooklm-mcp": {
+      "command": "C:\\Users\\admin\\AppData\\Local\\Programs\\Python\\Python312\\Scripts\\notebooklm-mcp.EXE"
+    },
+    "playwright": {
+      "command": "npx",
+      "args": ["-y", "@playwright/mcp@latest"]
+    },
+    "chrome-devtools": {
+      "command": "npx",
+      "args": ["-y", "chrome-devtools-mcp@latest"]
+    }
+  }
+}

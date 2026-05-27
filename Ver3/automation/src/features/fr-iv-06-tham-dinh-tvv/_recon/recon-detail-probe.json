@@ -1,0 +1,116 @@
+{
+  "url": "http://103.172.236.130:3000/chuyen-gia-tvv/268fa2bc-a8b2-4e91-9d41-01002c3924c6",
+  "anchorsInFirst3000": [
+    {
+      "text": "Bỏ qua đến nội dung chính",
+      "href": "#main-content",
+      "cls": "skip-to-content"
+    }
+  ],
+  "buttonsFirst20": [
+    {
+      "text": "Tổng quan",
+      "cls": "nav-item"
+    },
+    {
+      "text": "Quản lý hỏi đáp pháp lý",
+      "cls": "nav-item"
+    },
+    {
+      "text": "Quản lý đào tạo, tập huấn\n▶",
+      "cls": "nav-item"
+    },
+    {
+      "text": "Chương trình đào tạo",
+      "cls": "nav-subitem"
+    },
+    {
+      "text": "Khóa học",
+      "cls": "nav-subitem"
+    },
+    {
+      "text": "Ngân hàng câu hỏi",
+      "cls": "nav-subitem"
+    },
+    {
+      "text": "Giảng viên",
+      "cls": "nav-subitem"
+    },
+    {
+      "text": "Quản lý chuyên gia / tư vấn viên",
+      "cls": "nav-item active"
+    },
+    {
+      "text": "Quản lý vụ việc hỗ trợ pháp lý",
+      "cls": "nav-item"
+    },
+    {
+      "text": "Quản lý chi trả chi phí",
+      "cls": "nav-item"
+    },
+    {
+      "text": "Quản lý doanh nghiệp được hỗ trợ",
+      "cls": "nav-item"
+    },
+    {
+      "text": "Đánh giá hiệu quả hỗ trợ pháp lý",
+      "cls": "nav-item"
+    },
+    {
+      "text": "Quản lý thư viện biểu mẫu",
+      "cls": "nav-item"
+    },
+    {
+      "text": "Quản lý tư vấn\n▶",
+      "cls": "nav-item"
+    },
+    {
+      "text": "Tư vấn chuyên sâu",
+      "cls": "nav-subitem"
+    },
+    {
+      "text": "Tư vấn nhanh",
+      "cls": "nav-subitem"
+    },
+    {
+      "text": "Quản lý chương trình hỗ trợ pháp lý doanh nghiệp",
+      "cls": "nav-item"
+    },
+    {
+      "text": "Báo cáo thống kê",
+      "cls": "nav-item"
+    },
+    {
+      "text": "Quản trị hệ thống\n▶",
+      "cls": "nav-item"
+    },
+    {
+      "text": "Danh mục dùng chung",
+      "cls": "nav-subitem disabled"
+    },
+    {
+      "text": "Cấu hình hệ thống",
+      "cls": "nav-subitem disabled"
+    },
+    {
+      "text": "Tài khoản & phân quyền",
+      "cls": "nav-subitem disabled"
+    },
+    {
+      "text": "Nhật ký hệ thống",
+      "cls": "nav-subitem"
+    },
+    {
+      "text": "99+",
+      "cls": "topbar-btn"
+    }
+  ],
+  "breadcrumbs": [
+    {
+      "tag": "NAV",
+      "cls": "sidebar-nav",
+      "text": "Tổng quan\nQuản lý hỏi đáp pháp lý\nQuản lý đào tạo, tập huấn\n▶\nQuản lý chuyên gia / tư vấn viên\nQuản lý vụ việc hỗ trợ pháp lý\nQuản lý chi trả chi phí\nQuản lý doanh nghiệp được hỗ trợ\nĐánh giá hiệu quả"
+    }
+  ],
+  "mainHeadings": []
+}

@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quản lý Chi trả CPTV — PM hỗ trợ pháp lý doanh nghiệp</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/design-system.css">
+  <link rel="stylesheet" href="../css/layout.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <script src="../js/shell.js" defer></script>
+  <script src="../js/app.js" defer></script>
+  <meta name="description" content="Quản lý hồ sơ chi trả chi phí tư vấn">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Bỏ qua đến nội dung chính</a>
+  <div class="viewport-warning"><span class="icon">🖥️</span><div class="message">Yêu cầu ≥ 1024px</div></div>
+  <div class="app-shell">
+    <aside class="sidebar" data-shell></aside>
+    <header class="topbar" data-shell></header>
+    <main class="content" id="main-content">
+      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="../dashboard.html">Trang chủ</a><span class="separator">›</span><a href="#">Chi trả</a><span class="separator">›</span><span class="current">Danh sách hồ sơ</span></nav>
+
+      <div class="page-header">
+        <h1 class="page-title">Hồ sơ đề nghị hỗ trợ chi phí</h1>
+        <div class="page-actions">
+          <button class="btn btn-ghost btn-sm">Làm mới</button>
+          <button class="btn btn-secondary btn-sm">Xuất Excel</button>
+        </div>
+      </div>
+
+      <!-- Tabs SM-CHITRA (§MH-06.1 spec: 5 tabs) -->
+      <div class="tabs">
+        <div class="tab active">Tất cả <span class="count">189</span></div>
+        <div class="tab">Chờ xử lý <span class="count" style="background:var(--color-danger);color:#fff;padding:1px 6px;border-radius:10px;">24</span></div>
+        <div class="tab">Đang đánh giá <span class="count">30</span></div>
+        <div class="tab">Chờ phê duyệt <span class="count">8</span></div>
+        <div class="tab">Đã xử lý <span class="count">127</span></div>
+      </div>
+
+      <!-- Filter Bar -->
+      <div class="filter-bar">
+        <div class="filter-group" style="flex:1.5">
+          <label>Tìm kiếm</label>
+          <input type="text" class="form-control search" placeholder="tên doanh nghiệp, mã hồ sơ...">
+        </div>
+        <div class="filter-group">
+          <label>Trạng thái</label>
+          <select class="form-control"><option>Tất cả</option><option>Chờ tiếp nhận</option><option>Đang kiểm tra</option><option>Yêu cầu bổ sung</option><option>Đang đánh giá</option><option>Đang thẩm định</option><option>Chờ phê duyệt</option><option>Đã duyệt</option><option>Đã thanh toán</option><option>Từ chối</option><option>Hủy</option></select>
+        </div>
+        <div class="filter-group">
+          <label>Quy mô doanh nghiệp</label>
+          <select class="form-control"><option>Tất cả</option><option>Siêu nhỏ</option><option>Nhỏ</option><option>Vừa</option></select>
+        </div>
+        <div class="filter-group">
+          <label>Từ ngày</label>
+          <input type="date" class="form-control" value="2026-01-01">
+        </div>
+        <div class="filter-group">
+          <label>Đến ngày</label>
+          <input type="date" class="form-control" value="2026-04-03">
+        </div>
+        <div class="filter-group" style="align-self:flex-end"><button class="btn btn-primary btn-sm">Tìm kiếm</button></div>
+        <div class="filter-group" style="align-self:flex-end"><button class="btn btn-ghost btn-sm">↻ Xóa bộ lọc</button></div>
+      </div>
+
+      <!-- Data Table -->
+      <div class="card">
+        <div class="data-table-wrapper">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th class="table-checkbox"><input type="checkbox"></th>
+                <th>Mã hồ sơ</th>
+                <th>Tên doanh nghiệp</th>
+                <th>Quy mô doanh nghiệp</th>
+                <th>Số tiền đề nghị</th>
+                <th>Số tiền được duyệt</th>
+                <th>Trạng thái</th>
+                <th>SLA</th>
+                <th>Ngày nộp</th>
+                <th>Hành động</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="table-checkbox"><input type="checkbox"></td>
+                <td><a href="chi-tiet.html" style="font-weight:500">CT-20260403-001</a></td>
+                <td>Công ty TNHH Đại Phát</td>
+                <td><span class="badge badge-info">Siêu nhỏ</span></td>
+                <td style="text-align:right">3.500.000 đ</td>
+                <td style="font-weight:600;text-align:right">3.000.000 đ</td>
+                <td><span class="badge badge-pending">Đang đánh giá</span></td>
+                <td><span class="sla-badge sla-warning">72%</span></td>
+                <td>31/03/2026</td>
+                <td class="cell-actions">
+                  <a href="chi-tiet.html" class="action-btn">Xem</a>
+                  <button class="action-btn" title="Thẩm định">Sửa</button>
+                </td>
+              </tr>
+              <tr>
+                <td class="table-checkbox"><input type="checkbox"></td>
+                <td><a href="chi-tiet.html" style="font-weight:500">CT-20260401-008</a></td>
+                <td>Công ty CP Minh Quang</td>
+                <td><span class="badge badge-neutral">Nhỏ</span></td>
+                <td style="text-align:right">12.000.000 đ</td>
+                <td style="font-weight:600;text-align:right">1.500.000 đ</td>
+                <td><span class="badge badge-pending">Chờ phê duyệt</span></td>
+                <td><span class="sla-badge sla-normal">✓ 45%</span></td>
+                <td>28/03/2026</td>
+                <td class="cell-actions">
+                  <a href="chi-tiet.html" class="action-btn">Xem</a>
+                  <button class="action-btn">Duyệt</button>
+                </td>
+              </tr>
+              <tr>
+                <td class="table-checkbox"><input type="checkbox"></td>
+                <td><a href="chi-tiet.html" style="font-weight:500">CT-20260328-005</a></td>
+                <td>Hộ KD Nguyễn Văn An</td>
+                <td><span class="badge badge-info">Siêu nhỏ</span></td>
+                <td style="text-align:right">2.800.000 đ</td>
+                <td style="font-weight:600;text-align:right">2.800.000 đ</td>
+                <td><span class="badge badge-completed">● Đã xử lý</span></td>
+                <td><span class="sla-badge sla-normal">✓</span></td>
+                <td>15/03/2026</td>
+                <td class="cell-actions">
+                  <a href="chi-tiet.html" class="action-btn">Xem</a>
+                </td>
+              </tr>
+              <tr>
+                <td class="table-checkbox"><input type="checkbox"></td>
+                <td><a href="chi-tiet.html" style="font-weight:500">CT-20260325-003</a></td>
+                <td>Công ty TNHH Vũ Gia</td>
+                <td><span class="badge badge-neutral">Vừa</span></td>
+                <td style="text-align:right">1.500.000 đ</td>
+                <td style="text-align:right">—</td>
+                <td><span class="badge badge-rejected">Từ chối</span></td>
+                <td><span class="sla-badge sla-normal">—</span></td>
+                <td>10/03/2026</td>
+                <td class="cell-actions">
+                  <a href="chi-tiet.html" class="action-btn">Xem</a>
+                </td>
+              </tr>
+              <tr>
+                <td class="table-checkbox"><input type="checkbox"></td>
+                <td><a href="chi-tiet.html" style="font-weight:500">CT-20260320-002</a></td>
+                <td>DNTN Trần Quốc Việt</td>
+                <td><span class="badge badge-info">Siêu nhỏ</span></td>
+                <td style="text-align:right">4.200.000 đ</td>
+                <td style="font-weight:600;text-align:right">3.000.000 đ</td>
+                <td><span class="badge badge-completed">● Đã xử lý</span></td>
+                <td><span class="sla-badge sla-normal">✓</span></td>
+                <td>05/03/2026</td>
+                <td class="cell-actions">
+                  <a href="chi-tiet.html" class="action-btn">Xem</a>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div style="padding:0 24px">
+          <div class="pagination">
+            <div class="pagination-info">Hiển thị 1-20 / 189 kết quả</div><div class="pagination-size"><label>Hiển thị</label><select class="form-control" style="width:auto;display:inline-block;padding:2px 8px;height:28px;font-size:12px"><option>10</option><option selected>20</option><option>50</option><option>100</option></select><span>/ trang</span></div><div class="pagination-pages">
+              <button class="page-btn" disabled>‹</button>
+              <button class="page-btn active">1</button>
+              <button class="page-btn">2</button>
+              <button class="page-btn">...</button>
+              <button class="page-btn">10</button>
+              <button class="page-btn">›</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Summary stats -->
+      <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:16px">
+        <div class="kpi-card">
+          <div class="kpi-value" style="color:var(--color-primary)">189</div>
+          <div class="kpi-label">Tổng hồ sơ chi trả</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-value" style="color:var(--color-success)">120</div>
+          <div class="kpi-label">Đã thanh toán</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-value" style="color:var(--color-warning)">62</div>
+          <div class="kpi-label">Đang xử lý</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-value" style="font-size:18px">458.000.000 đ</div>
+          <div class="kpi-label">Tổng chi trả (2026)</div>
+        </div>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

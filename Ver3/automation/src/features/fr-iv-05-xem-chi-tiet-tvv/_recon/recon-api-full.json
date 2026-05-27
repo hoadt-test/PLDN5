@@ -1,0 +1,422 @@
+{
+  "/api/v1/tu-van-viens": {
+    "success": true,
+    "data": [
+      {
+        "id": "268fa2bc-a8b2-4e91-9d41-01002c3924c6",
+        "maTvv": "TVV-BKH-0001",
+        "hoTen": "Smoke V2 TVV",
+        "loaiTvv": "TVV",
+        "trangThai": "DANG_HOAT_DONG",
+        "ngayCongNhan": "2026-04-20",
+        "diemDanhGiaTb": "7.1",
+        "soVuViecDaXuLy": 0,
+        "ngayTao": "2026-04-20T07:35:08.675Z",
+        "tenToChuc": "Trung tâm trợ giúp pháp lý",
+        "tenTinhTp": null,
+        "linhVucText": "Boundary 1 char",
+        "laCongKhai": false
+      }
+    ],
+    "meta": {
+      "page": 1,
+      "pageSize": 20,
+      "total": 1,
+      "totalPages": 1
+    }
+  },
+  "/api/v1/tu-van-viens/{uuid}": {
+    "success": true,
+    "data": {
+      "id": "268fa2bc-a8b2-4e91-9d41-01002c3924c6",
+      "nguoiTaoId": "31bdf562-8390-48f9-ab65-c7aae424e464",
+      "nguoiCapNhatId": "31bdf562-8390-48f9-ab65-c7aae424e464",
+      "ngayTao": "2026-04-20T07:35:08.675Z",
+      "ngayCapNhat": "2026-04-21T05:10:35.609Z",
+      "isDeleted": false,
+      "deletedAt": null,
+      "deletedBy": null,
+      "donViId": "00000000-0000-4000-8001-000000000001",
+      "seqId": "1",
+      "version": 73,
+      "trangThai": "DANG_HOAT_DONG",
+      "nguoiGuiDuyetId": null,
+      "ngayGuiDuyet": null,
+      "nguoiDuyetId": null,
+      "ngayDuyet": null,
+      "ghiChuPheDuyet": null,
+      "maTvv": "TVV-BKH-0001",
+      "hoTen": "Smoke V2 TVV",
+      "loaiTvv": "TVV",
+      "cccd": "260420143445",
+      "ngaySinh": "1985-01-01",
+      "gioiTinh": "NAM",
+      "dienThoai": "0948189312",
+      "email": "auto_tc030_1776748227986@test.vn",
+      "diaChi": "DC_TC032_1776748235112",
+      "toChucChinhId": "8e09f7ab-2804-43d7-b5fc-2aa4a9fa9da8",
+      "diemDanhGiaTb": "7.1",
+      "soVuViecDaXuLy": 0,
+      "ngayCongNhan": "2026-04-20",
+      "laCongKhai": false,
+      "taiKhoanId": null,
+      "trinhDo": "Cử nhân",
+      "chuyenNganh": null,
+      "soTheHanhNghe": null,
+      "anhChanDungFileId": null,
+      "ghiChu": null,
+      "soQuyetDinh": null,
+      "tinhTpId": null,
+      "soLuongDanhGia": 87,
+      "hoSo": {
+        "id": "05626913-8756-429c-955e-22b6c0712e31",
+        "nguoiTaoId": "31bdf562-8390-48f9-ab65-c7aae424e464",
+        "nguoiCapNhatId": null,
+        "ngayTao": "2026-04-20T07:35:08.675Z",
+        "ngayCapNhat": "2026-04-21T03:21:05.872Z",
+        "isDeleted": false,
+        "deletedAt": null,
+        "deletedBy": null,
+        "donViId": "00000000-0000-4000-8001-000000000001",
+        "seqId": "1",
+        "version": 14,
+        "tuVanVienId": "268fa2bc-a8b2-4e91-9d41-01002c3924c6",
+        "bangCapChiTiet": null,
+        "chungChiChiTiet": null,
+        "kinhNghiemChiTiet": [
+          {
+            "moTa": "perf_1776741665694"
+          }
+        ],
+        "noiDungTomTat": null,
+        "trangThaiThamDinh": "DAT",
+        "ketQuaThamDinh": null
+      },
+      "linhVucIds": [
+        "52fe981b-6d1b-4831-9056-a935f3426ae3"
+      ],
+      "linhVucs": [
+        {
+          "id": "52fe981b-6d1b-4831-9056-a935f3426ae3",
+          "ten": "Boundary 1 char"
+        }
+      ],
+      "diaBans": [
+        {
+          "id": "50b2cbb6-fd94-4126-8816-0fb91352cb8d",
+          "ten": "Hà Nội"
+        }
+      ],
+      "toChucChinh": {
+        "id": "8e09f7ab-2804-43d7-b5fc-2aa4a9fa9da8",
+        "ten": "Trung tâm trợ giúp pháp lý"
+      },
+      "fileDinhKems": [],
+      "thamDinhMoiNhat": {
+        "id": "61689f53-1a37-4c44-b9b3-543db16da2ea",
+        "nhom1KetQua": true,
+        "nhom2Diem": 50,
+        "nhom3Diem": 50,
+        "nhom4ThamGia": false,
+        "ketLuan": "DAT",
+        "lyDo": null,
+        "ngayThamDinh": "2026-04-20T07:36:52.685Z"
+      }
+    },
+    "meta": null
+  },
+  "/api/v1/tu-van-viens/{uuid}/lich-su-ho-tro": {
+    "success": true,
+    "data": [],
+    "meta": {
+      "page": 1,
+      "pageSize": 20,
+      "total": 0
+    }
+  },
+  "/api/v1/hop-dong-tu-vans": {
+    "success": true,
+    "data": [],
+    "meta": {
+      "page": 1,
+      "pageSize": 20,
+      "total": 0,
+      "totalPages": 0
+    }
+  },
+  "/api/v1/tu-van-viens/{uuid}/danh-gia": {
+    "success": true,
+    "data": [
+      {
+        "id": "d729e15e-94c7-479a-a548-f921dc26dee0",
+        "nguoiTaoId": "32796a2a-7ff3-4a2a-98ec-8cc0554fa5d8",
+        "nguoiCapNhatId": null,
+        "ngayTao": "2026-04-21T05:25:50.961Z",
+        "ngayCapNhat": "2026-04-21T05:25:50.961Z",
+        "isDeleted": false,
+        "deletedAt": null,
+        "deletedBy": null,
+        "donViId": "00000000-0000-4000-8002-000000000001",
+        "seqId": "87",
+        "version": 1,
+        "tuVanVienId": "268fa2bc-a8b2-4e91-9d41-01002c3924c6",
+        "nguoiDanhGiaId": "32796a2a-7ff3-4a2a-98ec-8cc0554fa5d8",
+        "vuViecId": null,
+        "diem": "7.7",
+        "diemChuyenMon": "8.0",
+        "diemThaiDo": "7.0",
+        "diemThoiGian": "8.0",
+        "nhanXet": "TC36 audit smoke",
+        "ngayDanhGia": "2026-04-21T05:25:50.961Z",
+        "nguoiDanhGia": {
+          "id": "32796a2a-7ff3-4a2a-98ec-8cc0554fa5d8",
+          "hoTen": "Cán bộ Tỉnh"
+        }
+      },
+      {
+        "id": "14f5545b-2c1f-4578-81ef-9c66b2ba3f66",
+        "nguoiTaoId": "32796a2a-7ff3-4a2a-98ec-8cc0554fa5d8",
+        "nguoiCapNhatId": null,
+        "ngayTao": "2026-04-21T05:24:16.968Z",
+        "ngayCapNhat": "2026-04-21T05:24:16.968Z",
+        "isDeleted": false,
+        "deletedAt": null,
+        "deletedBy": null,
+        "donViId": "00000000-0000-4000-8002-000000000001",
+        "seqId": "86",
+        "version": 1,
+        "tuVanVienId": "268fa2bc-a8b2-4e91-9d41-01002c3924c6",
+        "nguoiDanhGiaId": "32796a2a-7ff3-4a2a-98ec-8cc0554fa5d8",
+        "vuViecId": null,
+        "diem": "10.0",
+        "diemChuyenMon": "10.0",
+        "diemThaiDo": "10.0",
+        "diemThoiGian": "10.0",
+        "nhanXet": null,
+        "ngayDanhGia": "2026-04-21T05:24:16.968Z",
+        "nguoiDanhGia": {
+          "id": "32796a2a-7ff3-4a2a-98ec-8cc0554fa5d8",
+          "hoTen": "Cán bộ Tỉnh"
+        }
+      },
+      {
+        "id": "f93cb69b-a6d0-4a7e-b2e6-29a78d1a576f",
+        "nguoiTaoId": "32796a2a-7ff3-4a2a-98ec-8cc0554fa5d8",
+        "nguoiCapNhatId": null,
+        "ngayTao": "2026-04-21T05:23:54.418Z",
+        "ngayCapNhat": "2026-04-21T05:23:54.418Z",
+        "isDeleted": false,
+        "deletedAt": null,
+        "deletedBy": null,
+        "donViId": "00000000-0000-4000-8002-000000000001",
+        "seqId": "85",
+        "version": 1,
+        "tuVanVienId": "268fa2bc-a8b2-4e91-9d41-01002c3924c6",
+        "nguoiDanhGiaId": "32796a2a-7ff3-4a2a-98ec-8cc0554fa5d8",
+        "vuViecId": null,
+        "diem": "7.0",
+        "diemChuyenMon": "7.0",
+        "diemThaiDo": "7.0",
+        "diemThoiGian": "7.0",
+        "nhanXet": null,
+        "ngayDanhGia": "2026-04-21T05:23:54.418Z",
+        "nguoiDanhGia": {
+          "id": "32796a2a-7ff3-4a2a-98ec-8cc0554fa5d8",
+          "hoTen": "Cán bộ Tỉnh"
+        }
+      },
+      {
+        "id": "92295b8a-a957-4cd3-83c7-b9bf0d4c12b2",
+        "nguoiTaoId": "32796a2a-7ff3-4a2a-98ec-8cc0554fa5d8",
+        "nguoiCapNhatId": null,
+        "ngayTao": "2026-04-21T05:23:41.230Z",
+        "ngayCapNhat": "2026-04-21T05:23:41.230Z",
+        "isDeleted": false,
+        "deletedAt": null,
+        "deletedBy": null,
+        "donViId": "00000000-0000-4000-8002-000000000001",
+        "seqId": "84",
+        "version": 1,
+        "tuVanVienId": "268fa2bc-a8b2-4e91-9d41-01002c3924c6",
+        "nguoiDanhGiaId": "32796a2a-7ff3-4a2a-98ec-8cc0554fa5d8",
+        "vuViecId": null,
+        "diem": "10.0",
+        "diemChuyenMon": "10.0",
+        "diemThaiDo": "10.0",
+        "diemThoiGian": "10.0",
+        "nhanXet": null,
+        "ngayDanhGia": "2026-04-21T05:23:41.230Z",
+        "nguoiDanhGia": {
+          "id": "32796a2a-7ff3-4a2a-98ec-8cc0554fa5d8",
+          "hoTen": "Cán bộ Tỉnh"
+        }
+      },
+      {
+        "id": "84ca5cb0-2635-476a-bc15-df41d427ccda",
+        "nguoiTaoId": "32796a2a-7ff3-4a2a-98ec-8cc0554fa5d8",
+        "nguoiCapNhatId": null,
+        "ngayTao": "2026-04-21T05:22:36.200Z",
+        "ngayCapNhat": "2026-04-21T05:22:36.200Z",
+        "isDeleted": false,
+        "deletedAt": null,
+        "deletedBy": null,
+        "donViId": "00000000-0000-4000-8002-000000000001",
+        "seqId": "83",
+        "version": 1,
+        "tuVanVienId": "268fa2bc-a8b2-4e91-9d41-01002c3924c6",
+        "nguoiDanhGiaId": "32796a2a-7ff3-4a2a-98ec-8cc0554fa5d8",
+        "vuViecId": null,
+        "diem": "9.0",
+        "diemChuyenMon": "9.0",
+        "diemThaiDo": "9.0",
+        "diemThoiGian": "9.0",
+        "nhanXet": null,
+        "ngayDanhGia": "2026-04-21T05:22:36.200Z",
+        "nguoiDanhGia": {
+          "id": "32796a2a-7ff3-4a2a-98ec-8cc0554fa5d8",
+          "hoTen": "Cán bộ Tỉnh"
+        }
+      },
+      {
+        "id": "913e87b2-c44a-4e9f-9248-0e5f31773fac",
+        "nguoiTaoId": "32796a2a-7ff3-4a2a-98ec-8cc0554fa5d8",
+        "nguoiCapNhatId": null,
+        "ngayTao": "2026-04-21T05:22:03.181Z",
+        "ngayCapNhat": "2026-04-21T05:22:03.181Z",
+        "isDeleted": false,
+        "deletedAt": null,
+        "deletedBy": null,
+        "donViId": "00000000-0000-4000-8002-000000000001",
+        "seqId": "82",
+        "version": 1,
+        "tuVanVienId": "268fa2bc-a8b2-4e91-9d41-01002c3924c6",
+        "nguoiDanhGiaId": "32796a2a-7ff3-4a2a-98ec-8cc0554fa5d8",
+        "vuViecId": null,
+        "diem": "8.3",
+        "diemChuyenMon": "9.0",
+        "diemThaiDo": "8.0",
+        "diemThoiGian": "8.0",
+        "nhanXet": "auto_TC12_happy_1776748922952",
+        "ngayDanhGia": "2026-04-21T05:22:03.181Z",
+        "nguoiDanhGia": {
+          "id": "32796a2a-7ff3-4a2a-98ec-8cc0554fa5d8",
+          "hoTen": "Cán bộ Tỉnh"
+        }
+      },
+      {
+        "id": "ab8f95e6-82d8-4cc3-90ff-0beb6efe7ade",
+        "nguoiTaoId": "32796a2a-7ff3-4a2a-98ec-8cc0554fa5d8",
+        "nguoiCapNhatId": null,
+        "ngayTao": "2026-04-21T05:20:50.560Z",
+        "ngayCapNhat": "2026-04-21T05:20:50.560Z",
+        "isDeleted": false,
+        "deletedAt": null,
+        "deletedBy": null,
+        "donViId": "00000000-0000-4000-8002-000000000001",
+        "seqId": "81",
+        "version": 1,
+        "tuVanVienId": "268fa2bc-a8b2-4e91-9d41-01002c3924c6",
+        "nguoiDanhGiaId": "32796a2a-7ff3-4a2a-98ec-8cc0554fa5d8",
+        "vuViecId": null,
+        "diem": "7.7",
+        "diemChuyenMon": "8.0",
+        "diemThaiDo": "7.0",
+        "diemThoiGian": "8.0",
+        "nhanXet": "TC36 audit smoke",
+        "ngayDanhGia": "2026-04-21T05:20:50.560Z",
+        "nguoiDanhGia": {
+          "id": "32796a2a-7ff3-4a2a-98ec-8cc0554fa5d8",
+          "hoTen": "Cán bộ Tỉnh"
+        }
+      },
+      {
+        "id": "520af832-d39e-4b58-b802-4baea5f067f7",
+        "nguoiTaoId": "32796a2a-7ff3-4a2a-98ec-8cc0554fa5d8",
+        "nguoiCapNhatId": null,
+        "ngayTao": "2026-04-21T05:19:17.479Z",
+        "ngayCapNhat": "2026-04-21T05:19:17.479Z",
+        "isDeleted": false,
+        "deletedAt": null,
+        "deletedBy": null,
+        "donViId": "00000000-0000-4000-8002-000000000001",
+        "seqId": "80",
+        "version": 1,
+        "tuVanVienId": "268fa2bc-a8b2-4e91-9d41-01002c3924c6",
+        "nguoiDanhGiaId": "32796a2a-7ff3-4a2a-98ec-8cc0554fa5d8",
+        "vuViecId": null,
+        "diem": "10.0",
+        "diemChuyenMon": "10.0",
+        "diemThaiDo": "10.0",
+        "diemThoiGian": "10.0",
+        "nhanXet": null,
+        "ngayDanhGia": "2026-04-21T05:19:17.479Z",
+        "nguoiDanhGia": {
+          "id": "32796a2a-7ff3-4a2a-98ec-8cc0554fa5d8",
+          "hoTen": "Cán bộ Tỉnh"
+        }
+      },
+      {
+        "id": "f20b0854-8a02-44af-a6b8-0e5335994951",
+        "nguoiTaoId": "32796a2a-7ff3-4a2a-98ec-8cc0554fa5d8",
+        "nguoiCapNhatId": null,
+        "ngayTao": "2026-04-21T05:18:54.563Z",
+        "ngayCapNhat": "2026-04-21T05:18:54.563Z",
+        "isDeleted": false,
+        "deletedAt": null,
+        "deletedBy": null,
+        "donViId": "00000000-0000-4000-8002-000000000001",
+        "seqId": "79",
+        "version": 1,
+        "tuVanVienId": "268fa2bc-a8b2-4e91-9d41-01002c3924c6",
+        "nguoiDanhGiaId": "32796a2a-7ff3-4a2a-98ec-8cc0554fa5d8",
+        "vuViecId": null,
+        "diem": "7.0",
+        "diemChuyenMon": "7.0",
+        "diemThaiDo": "7.0",
+        "diemThoiGian": "7.0",
+        "nhanXet": null,
+        "ngayDanhGia": "2026-04-21T05:18:54.563Z",
+        "nguoiDanhGia": {
+          "id": "32796a2a-7ff3-4a2a-98ec-8cc0554fa5d8",
+          "hoTen": "Cán bộ Tỉnh"
+        }
+      },
+      {
+        "id": "b3168f72-e00e-4288-bbe9-9f771fd6d30a",
+        "nguoiTaoId": "32796a2a-7ff3-4a2a-98ec-8cc0554fa5d8",
+        "nguoiCapNhatId": null,
+        "ngayTao": "2026-04-21T05:18:41.568Z",
+        "ngayCapNhat": "2026-04-21T05:18:41.568Z",
+        "isDeleted": false,
+        "deletedAt": null,
+        "deletedBy": null,
+        "donViId": "00000000-0000-4000-8002-000000000001",
+        "seqId": "78",
+        "version": 1,
+        "tuVanVienId": "268fa2bc-a8b2-4e91-9d41-01002c3924c6",
+        "nguoiDanhGiaId": "32796a2a-7ff3-4a2a-98ec-8cc0554fa5d8",
+        "vuViecId": null,
+        "diem": "10.0",
+        "diemChuyenMon": "10.0",
+        "diemThaiDo": "10.0",
+        "diemThoiGian": "10.0",
+        "nhanXet": null,
+        "ngayDanhGia": "2026-04-21T05:18:41.568Z",
+        "nguoiDanhGia": {
+          "id": "32796a2a-7ff3-4a2a-98ec-8cc0554fa5d8",
+          "hoTen": "Cán bộ Tỉnh"
+        }
+      }
+    ],
+    "meta": {
+      "page": 1,
+      "pageSize": 10,
+      "total": 87,
+      "avgChuyenMon": 6.9,
+      "avgThaiDo": 7.8,
+      "avgThoiGian": 6.7,
+      "diemTb": "7.1",
+      "tongSoDanhGia": 87
+    }
+  }
+}
